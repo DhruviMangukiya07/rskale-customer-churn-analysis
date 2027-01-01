@@ -1,0 +1,1668 @@
+﻿Ticket_ID,Customer_ID,Opened_Date,Resolved_Date,Issue_Category,Priority,Contact_Channel,Ticket_Status,Satisfaction_Rating
+TKT000001,C00816,2026-02-05,2026-02-19,Performance,Critical,Chat,Resolved,
+TKT000002,C00545,2024-03-12,2024-03-29,Performance,Low,Web Form,Resolved,2.0
+TKT000003,C00101,2025-09-09,2025-09-25,Technical Issue,Medium,Web Form,Resolved,2.0
+TKT000004,C00434,2026-01-06,2026-01-15,Billing,High,Phone,Resolved,4.0
+TKT000005,C00691,2025-05-05,2025-05-14,Billing,Low,Email,Resolved,
+TKT000006,C01178,2026-03-18,2023-01-01,Performance,High,Web Form,Open,
+TKT000007,C01171,2024-01-26,2024-02-09,Technical Issue,Critical,Email,Closed,
+TKT000008,C00909,2025-07-10,,Login & Access,Critical,Phone,In Progress,
+TKT000009,C00081,2024-02-13,,Account Management,Low,Web Form,Open,
+TKT000010,C00672,2025-11-23,2025-12-02,Performance,Low,Web Form,Resolved,2.0
+TKT000011,C01051,2025-10-30,2025-11-12,Login & Access,Critical,Web Form,Resolved,2.0
+TKT000012,C00319,2024-01-14,2024-01-28,Account Management,Low,Chat,Resolved,8.0
+TKT000013,C00839,2024-06-12,2024-06-23,Feature Request,Medium,Chat,Resolved,
+TKT000014,C00146,2026-03-19,2026-04-06,Account Management,Medium,Phone,Resolved,3.0
+TKT000015,C00277,2026-06-21,2026-07-08,Billing,Low,Chat,Resolved,
+TKT000016,C00113,2024-04-22,,Feature Request,High,Chat,Open,
+TKT000017,C00990,2024-06-28,2024-07-07,Technical Issue,Critical,Web Form,Closed,2.0
+TKT000018,C01218,2024-04-04,,Feature Request,Medium,Web Form,Open,
+TKT000019,C00562,2025-07-15,2025-07-19,Feature Request,High,Phone,Resolved,
+TKT000020,C00992,2025-06-06,2025-06-24,Feature Request,Medium,Web Form,Resolved,2.0
+TKT000021,C77777,2026-07-06,2026-07-10,Feature Request,Low,Chat,Resolved,2.0
+TKT000022,C00211,2026-05-16,2026-06-01,Feature Request,High,Phone,Resolved,
+TKT000023,C00158,2026-10-14,2026-11-01,Performance,Medium,Email,Resolved,5.0
+TKT000024,C00643,2024-05-26,2024-06-09,Account Management,Critical,Phone,Resolved,1.0
+TKT000025,C01218,2025-06-07,2025-06-12,Billing,Low,Email,Resolved,2.0
+TKT000026,C00573,2024-04-25,2024-05-10,Billing,Low,Web Form,Resolved,2.0
+TKT000027,C00718,2026-04-30,,Technical Issue,Medium,Web Form,Open,
+TKT000028,C00984,2024-02-03,2024-02-14,Feature Request,Critical,Web Form,Resolved,
+TKT000029,C00435,2025-08-28,2025-09-09,Login & Access,Critical,Chat,Resolved,3.0
+TKT000030,C00271,2025-03-02,,Technical Issue,Low,Phone,In Progress,
+TKT000031,C01253,2025-04-03,2025-04-20,Billing,High,Web Form,Resolved,4.0
+TKT000032,C00995,2026-06-01,2026-06-06,Billing,Medium,Phone,Resolved,
+TKT000033,C00909,2024-12-24,,Technical Issue,Medium,Email,In Progress,
+TKT000034,C00278,2024-11-29,2024-12-16,Account Management,Low,Email,Resolved,1.0
+TKT000035,C01148,2026-10-31,2026-11-14,Billing,Medium,Phone,Closed,
+TKT000036,C00565,bad-date,2025-09-29,Feature Request,Critical,Chat,Resolved,
+TKT000037,C01027,2025-04-08,,Login & Access,Medium,Web Form,In Progress,
+TKT000038,C00665,2025-03-30,2025-04-11,Performance,High,Web Form,Resolved,5.0
+TKT000039,C01028,2025-01-29,2025-02-16,Login & Access,Low,Phone,Resolved,1.0
+TKT000040,C00321,2026-03-27,,Feature Request,Critical,Web Form,Open,
+TKT000041,C00781,2026-01-22,2026-01-22,Billing,Low,Chat,Resolved,4.0
+TKT000042,C00057,2025-05-18,2025-05-19,Billing,Critical,Chat,Resolved,
+TKT000043,C01257,2024-10-10,2024-10-18,Account Management,High,Email,Resolved,
+TKT000044,C00479,2024-07-23,2024-07-30,Technical Issue,Critical,Web Form,Resolved,5.0
+TKT000045,C00557,2024-12-07,2024-12-15,Account Management,High,Email,Resolved,2.0
+TKT000046,C00900,2026-10-10,,Feature Request,High,Web Form,In Progress,
+TKT000047,C00679,2026-11-25,,Feature Request,Low,Email,Open,
+TKT000048,C00796,2025-11-05,2025-11-18,Feature Request,Low,Phone,Closed,2.0
+TKT000049,C00337,2025-06-08,2025-06-18,Feature Request,Low,Web Form,Resolved,1.0
+TKT000050,C00590,2026-01-12,2026-01-27,Billing,Critical,Phone,Resolved,4.0
+TKT000051,C00718,2025-05-18,2025-05-23,Performance,Critical,Web Form,Resolved,
+TKT000052,C00520,2024-12-24,2025-01-03,Account Management,Critical,Web Form,Resolved,1.0
+TKT000053,C00285,2024-07-12,2024-07-16,Feature Request,Medium,Phone,Closed,4.0
+TKT000054,C00004,2025-10-16,,Feature Request,Low,Phone,Open,
+TKT000055,C01184,2024-08-02,,Feature Request,Critical,Web Form,Open,
+TKT000056,C00835,2025-03-12,2025-03-29,Technical Issue,Medium,Chat,Resolved,
+TKT000057,C00426,2026-11-11,2026-11-24,Feature Request,Medium,Web Form,Resolved,2.0
+TKT000058,C00193,2024-06-27,2024-07-13,Technical Issue,Low,Web Form,Resolved,
+TKT000059,C00006,2025-08-30,2025-08-30,Feature Request,Medium,Chat,Resolved,5.0
+TKT000060,C00127,2024-05-13,,Technical Issue,High,Chat,Open,
+TKT000061,C00864,2026-01-24,,Billing,Medium,Web Form,Open,
+TKT000062,C01134,2025-01-29,,Account Management,Low,Phone,In Progress,
+TKT000063,C00978,2024-07-24,2024-08-05,Account Management,Critical,Email,Resolved,2.0
+TKT000064,C01246,2024-01-27,2024-02-07,Performance,Medium,Web Form,Resolved,
+TKT000065,C00110,2026-04-04,2026-04-06,Feature Request,Medium,Web Form,Resolved,4.0
+TKT000066,C00490,2025-03-11,2025-03-17,Account Management,Critical,Web Form,Resolved,2.0
+TKT000067,C00194,2024-08-14,2024-08-21,Account Management,Medium,Chat,Closed,1.0
+TKT000068,C00782,2025-12-20,,Account Management,High,Chat,Open,
+TKT000069,C00922,2026-11-08,2026-11-25,Feature Request,High,Phone,Closed,1.0
+TKT000070,C00465,2026-08-19,2026-08-22,Billing,Low,Email,Resolved,3.0
+TKT000071,C00489,2026-09-29,2026-10-04,Account Management,Critical,Email,Resolved,3.0
+TKT000072,C00203,2026-04-24,,Billing,High,Chat,In Progress,
+TKT000073,C00348,2026-07-06,2026-07-09,Account Management,High,Web Form,Resolved,1.0
+TKT000074,C00642,2026-04-18,2026-04-27,Billing,Critical,Web Form,Resolved,2.0
+TKT000075,C00906,2024-08-09,2024-08-17,Technical Issue,High,Phone,Resolved,3.0
+TKT000076,C00542,2024-10-28,2024-11-15,Performance,Critical,Email,Resolved,5.0
+TKT000077,C01171,2026-09-28,2026-10-14,Account Management,Medium,Chat,Resolved,2.0
+TKT000078,C00623,2024-11-17,2024-12-03,Billing,Medium,Chat,Resolved,1.0
+TKT000079,C00854,2024-11-20,2024-11-26,Technical Issue,Critical,Web Form,Resolved,5.0
+TKT000080,C01000,2026-10-13,2026-10-20,Billing,Medium,Phone,Resolved,3.0
+TKT000080,C01000,2026-10-13,2026-10-20,Billing,Medium,Phone,Resolved,3.0
+TKT000082,C01201,2026-06-22,2026-07-08,Technical Issue,Low,Phone,Resolved,4.0
+TKT000083,C00056,2026-08-05,2026-08-21,Account Management,Critical,Web Form,Resolved,5.0
+TKT000084,C00489,2024-07-25,,Account Management,Medium,Web Form,In Progress,
+TKT000085,C00974,2025-08-21,2025-08-27,Performance,Low,Chat,Resolved,2.0
+TKT000086,C00600,2025-07-08,2025-07-09,Performance,Critical,Web Form,Resolved,2.0
+TKT000087,C01139,2024-01-20,2024-02-04,Login & Access,Low,Chat,Resolved,1.0
+TKT000088,C01096,2025-03-01,2025-03-07,Performance,Low,Web Form,Resolved,
+TKT000089,C00063,2025-05-22,2025-06-02,Login & Access,Low,Web Form,Resolved,4.0
+TKT000090,C00922,2025-01-14,2025-01-14,Account Management,Low,Chat,Resolved,4.0
+TKT000091,C00348,2024-07-29,2024-08-14,Technical Issue,Medium,Web Form,Resolved,1.0
+TKT000092,C00446,2024-05-10,2024-05-17,Account Management,Low,Web Form,Resolved,
+TKT000093,C00330,2026-02-11,2026-02-16,Technical Issue,Medium,Email,Resolved,5.0
+TKT000094,C01170,2024-08-02,2024-08-07,Feature Request,Critical,Phone,Resolved,4.0
+TKT000095,C00766,2025-12-05,2025-12-22,Feature Request,Medium,Phone,Resolved,2.0
+TKT000096,C00977,2026-11-05,2026-11-12,Feature Request,Medium,Email,Resolved,3.0
+TKT000097,C01131,2025-11-30,,Technical Issue,Low,Phone,In Progress,
+TKT000098,C00932,2025-10-05,2025-10-11,Feature Request,Medium,Chat,Resolved,5.0
+TKT000099,C00074,2025-05-16,,Account Management,High,Phone,In Progress,
+TKT000100,C00932,2024-11-12,2024-11-23,Performance,High,Chat,Resolved,5.0
+TKT000101,C00242,2024-09-11,,Performance,High,Phone,In Progress,
+TKT000102,C00774,2024-09-02,2024-09-18,Login & Access,Low,Email,Resolved,1.0
+TKT000103,C00319,2024-03-21,2024-03-23,Billing,High,Email,Resolved,5.0
+TKT000104,C00940,2024-10-06,2024-10-23,Technical Issue,Low,Email,Resolved,5.0
+TKT000105,C00009,2024-03-14,,Feature Request,Low,Phone,In Progress,
+TKT000106,C01003,2025-05-22,2025-05-29,Technical Issue,Critical,Email,Resolved,
+TKT000107,C00574,2024-03-23,2024-04-04,Account Management,High,Chat,Resolved,1.0
+TKT000108,C00369,2024-12-24,,Technical Issue,Medium,Phone,In Progress,
+TKT000109,C00609,2025-08-02,2025-08-05,Feature Request,Medium,Web Form,Resolved,2.0
+TKT000110,C00967,2026-06-14,,Billing,Low,Phone,Open,
+TKT000111,C00129,2025-05-24,2025-06-05,Billing,Medium,Email,Resolved,3.0
+TKT000112,C00887,2026-08-26,2026-08-28,Technical Issue,Medium,Phone,Resolved,
+TKT000113,C00467,2025-08-04,,Technical Issue,Low,Phone,Open,
+TKT000114,C00908,2026-03-07,2026-03-12,Billing,Critical,Chat,Resolved,3.0
+TKT000115,C01227,2025-02-20,2025-03-10,Performance,High,Email,Resolved,3.0
+TKT000116,C00554,2026-09-22,2026-10-07,Account Management,Medium,Chat,Resolved,4.0
+TKT000117,C00115,2026-10-31,,Account Management,High,Email,In Progress,
+TKT000118,C01065,2025-07-21,,Account Management,High,Phone,In Progress,
+TKT000119,C01011,2024-09-08,2024-09-20,Account Management,Critical,Phone,Resolved,
+TKT000120,C00391,2026-04-24,2026-04-28,Billing,Low,Web Form,Resolved,5.0
+TKT000121,C00445,2024-06-04,,Login & Access,Medium,Email,In Progress,
+TKT000122,C00675,2026-04-26,2026-05-13,Technical Issue,Low,Chat,Resolved,
+TKT000123,C00465,2025-07-18,2025-07-23,Login & Access,Critical,Web Form,Resolved,4.0
+TKT000124,C01244,2026-04-28,2026-04-29,Billing,Low,Phone,Resolved,2.0
+TKT000125,C00038,2026-07-11,2026-07-17,Account Management,High,Phone,Resolved,1.0
+TKT000126,C01250,2026-10-05,2026-10-08,Technical Issue,Critical,Email,Resolved,3.0
+TKT000127,C00911,2024-05-17,2024-05-19,Technical Issue,Low,Phone,Resolved,
+TKT000128,C00777,2025-09-19,2025-10-01,Feature Request,High,Email,Resolved,2.0
+TKT000129,C00435,2026-09-21,,Feature Request,Critical,Chat,In Progress,
+TKT000130,C00623,2026-06-06,,Account Management,Low,Phone,Open,
+TKT000131,C00946,2025-10-05,2025-10-19,Login & Access,Critical,Chat,Resolved,2.0
+TKT000132,C00219,2024-05-19,2024-05-25,Performance,Low,Chat,Resolved,2.0
+TKT000133,C00313,2024-01-23,2024-02-05,Feature Request,Critical,Chat,Resolved,1.0
+TKT000134,C00789,2025-11-26,2025-12-05,Performance,Low,Chat,Resolved,
+TKT000135,C00834,2025-09-01,2025-09-13,Account Management,Critical,Chat,Resolved,
+TKT000136,C00323,2025-12-30,2026-01-04,Performance,Low,Chat,Resolved,2.0
+TKT000137,C00222,2024-03-16,2024-03-28,Login & Access,Medium,Web Form,Resolved,
+TKT000138,C00382,2025-10-23,2025-10-24,Performance,Critical,Phone,Resolved,
+TKT000139,C00945,2026-09-27,2026-10-09,Technical Issue,High,Phone,Closed,3.0
+TKT000140,C00491,2025-05-29,2025-06-07,Account Management,Low,Phone,Resolved,
+TKT000141,C00996,2024-05-08,,Billing,Critical,Email,In Progress,
+TKT000142,C00991,2026-07-28,2026-08-12,Technical Issue,Medium,Chat,Closed,4.0
+TKT000143,C00428,2026-06-30,2026-07-06,Billing,High,Chat,Resolved,3.0
+TKT000144,C00469,2025-10-19,,Login & Access,High,Chat,Open,
+TKT000145,C00376,2025-08-11,2025-08-23,Technical Issue,Medium,Email,Resolved,2.0
+TKT000146,C00890,2024-11-14,2024-11-26,Account Management,Medium,Web Form,Closed,5.0
+TKT000147,C00005,2026-11-17,2026-11-28,Performance,Medium,Email,Resolved,1.0
+TKT000148,C00450,2026-05-14,2026-05-15,Billing,Medium,Email,Resolved,4.0
+TKT000149,C00974,2025-07-09,2025-07-13,Feature Request,High,Phone,Resolved,
+TKT000150,C01086,2024-08-31,2024-09-17,Account Management,Medium,Phone,Resolved,
+TKT000151,C01026,2025-08-22,2025-09-04,Performance,High,Email,Resolved,2.0
+TKT000152,C00600,2024-06-06,2024-06-16,Login & Access,Critical,Phone,Resolved,
+TKT000153,C00979,2026-05-26,2026-05-26,Technical Issue,Medium,Phone,Resolved,5.0
+TKT000154,C00878,2024-04-12,2024-04-24,Login & Access,High,Phone,Resolved,5.0
+TKT000155,C00730,2026-02-26,,Technical Issue,Medium,Phone,Open,
+TKT000156,C00314,2025-10-29,,Feature Request,Low,Phone,In Progress,
+TKT000157,C01183,2025-01-16,2025-01-19,Billing,High,Web Form,Resolved,
+TKT000158,C00275,2025-11-28,2025-12-10,Billing,Medium,Web Form,Resolved,5.0
+TKT000159,C00106,2024-12-10,2024-12-13,Feature Request,Medium,Phone,Resolved,
+TKT000160,C00424,2026-09-08,2026-09-12,Login & Access,Medium,Email,Resolved,2.0
+TKT000161,C00037,2024-01-06,2024-01-14,Feature Request,Critical,Phone,Closed,4.0
+TKT000162,C00648,2024-11-16,,Account Management,Low,Web Form,In Progress,
+TKT000163,C00470,2024-03-25,2024-04-12,Account Management,High,Chat,Closed,1.0
+TKT000164,C00442,2025-03-25,2025-03-28,Login & Access,High,Web Form,Resolved,3.0
+TKT000165,C00175,2026-01-12,2026-01-23,Login & Access,Low,Web Form,Resolved,3.0
+TKT000166,C01019,2025-10-06,2025-10-19,Feature Request,High,Email,Resolved,1.0
+TKT000167,C00564,2024-11-29,,Performance,Low,Email,Open,
+TKT000168,C00039,2024-01-18,,Technical Issue,Low,Chat,In Progress,
+TKT000169,C00432,2026-01-25,2026-01-31,Technical Issue,Critical,Chat,Resolved,4.0
+TKT000170,C00177,2025-07-02,,Account Management,Low,Phone,Open,
+TKT000171,C00572,2025-11-26,2025-12-09,Feature Request,High,Phone,Closed,4.0
+TKT000172,C00958,2024-04-27,2024-05-01,Feature Request,Low,Phone,Resolved,
+TKT000173,C01044,2024-01-22,2024-02-02,Billing,Medium,Web Form,Resolved,3.0
+TKT000174,C00456,2025-03-01,2025-03-12,Performance,High,Web Form,Resolved,1.0
+TKT000175,C00386,2026-01-08,2026-01-24,Feature Request,Critical,Chat,Resolved,3.0
+TKT000176,C00437,2026-03-12,2026-03-28,Technical Issue,Critical,Email,Resolved,5.0
+TKT000177,C00951,2024-09-08,2024-09-23,Performance,Critical,Web Form,Resolved,5.0
+TKT000178,C01230,2025-08-30,2025-09-11,Login & Access,Low,Chat,Resolved,5.0
+TKT000179,C01199,2025-09-02,2025-09-12,Login & Access,Medium,Phone,Resolved,5.0
+TKT000180,C01253,2026-03-02,2026-03-16,Account Management,Critical,Chat,Closed,
+TKT000181,C00935,2024-05-17,2024-05-22,Feature Request,Medium,Chat,Resolved,
+TKT000182,C00116,2024-04-15,,Feature Request,Medium,Web Form,In Progress,
+TKT000183,C00902,2024-10-18,2024-11-01,Billing,Medium,Phone,Closed,1.0
+TKT000184,C00819,2025-07-21,,Feature Request,Low,Chat,In Progress,
+TKT000185,C00888,2026-09-20,2026-09-30,Feature Request,Medium,Chat,Resolved,1.0
+TKT000186,C00244,2025-06-01,,Feature Request,High,Email,In Progress,
+TKT000187,C00014,2026-05-22,2026-05-27,Technical Issue,Low,Chat,Resolved,4.0
+TKT000188,C00222,2024-12-09,2024-12-27,Account Management,Critical,Email,Resolved,1.0
+TKT000189,C00325,2024-02-03,2024-02-13,Technical Issue,Low,Web Form,Resolved,5.0
+TKT000190,C00675,2026-03-17,2026-03-24,Performance,High,Chat,Resolved,2.0
+TKT000191,C00781,2026-01-18,,Billing,Medium,Phone,Open,
+TKT000192,C00158,2026-06-03,,Feature Request,Medium,Chat,Open,
+TKT000193,C00884,2025-08-23,,Technical Issue,Low,Web Form,In Progress,
+TKT000194,C01008,2025-10-19,2025-10-22,Performance,Critical,Phone,Resolved,5.0
+TKT000195,C00653,2025-10-12,2025-10-12,Feature Request,Critical,Web Form,Resolved,3.0
+TKT000196,C00449,2024-03-30,2024-04-12,Technical Issue,High,Chat,Closed,3.0
+TKT000197,C00806,2025-02-03,2025-02-04,Technical Issue,High,Chat,Resolved,3.0
+TKT000198,C00060,2026-08-08,2026-08-23,Feature Request,Low,Chat,Resolved,4.0
+TKT000199,C00004,2025-04-06,2025-04-19,Billing,Low,Phone,Resolved,
+TKT000200,C00789,2026-06-19,2026-06-21,Account Management,High,Chat,Resolved,
+TKT000201,C00293,2025-06-29,2025-07-05,Feature Request,Medium,Email,Resolved,1.0
+TKT000202,C00703,2026-02-06,2026-02-12,Billing,Medium,Phone,Resolved,5.0
+TKT000203,C01111,2025-01-14,2025-01-20,Account Management,Low,Email,Resolved,
+TKT000204,C00377,2025-09-26,2025-10-01,Performance,Low,Chat,Resolved,4.0
+TKT000205,C00683,2025-09-23,2025-10-10,Performance,High,Email,Resolved,3.0
+TKT000206,C00146,2025-01-21,2025-01-29,Feature Request,Medium,Phone,Resolved,3.0
+TKT000207,C00985,2024-03-04,2024-03-19,Login & Access,Critical,Phone,Resolved,
+TKT000208,C00434,2024-07-16,2024-08-02,Login & Access,High,Chat,Resolved,
+TKT000209,C00921,2025-02-11,2025-02-16,Login & Access,Low,Email,Resolved,3.0
+TKT000210,C00113,2025-04-10,,Feature Request,High,Web Form,Open,
+TKT000211,C00060,2025-08-05,2025-08-21,Feature Request,Critical,Web Form,Resolved,
+TKT000212,C00504,2024-02-07,2024-02-09,Billing,Critical,Phone,Resolved,5.0
+TKT000213,C01201,2026-07-22,2026-08-07,Billing,High,Chat,Resolved,
+TKT000214,C00649,2026-07-12,2026-07-18,Performance,Low,Email,Resolved,3.0
+TKT000215,C00701,2026-01-19,,Login & Access,Low,Phone,In Progress,
+TKT000216,C00988,2026-07-01,2026-07-11,Performance,High,Chat,Resolved,5.0
+TKT000217,C00052,2024-10-18,2024-10-30,Performance,Medium,Chat,Resolved,3.0
+TKT000218,C01032,2024-08-19,,Login & Access,High,Chat,In Progress,
+TKT000219,C00378,2025-12-11,2025-12-14,Performance,Low,Phone,Resolved,5.0
+TKT000220,C00388,2025-02-23,2025-03-12,Login & Access,Low,Chat,Resolved,
+TKT000221,C00313,2024-12-18,,Login & Access,Medium,Phone,Open,
+TKT000222,C00883,2025-07-10,2025-07-10,Login & Access,Critical,Email,Resolved,
+TKT000223,C00599,2024-06-30,,Billing,High,Web Form,Open,
+TKT000224,C01038,2026-03-29,2026-03-31,Login & Access,Critical,Phone,Resolved,
+TKT000225,C01007,2025-01-06,2025-01-18,Billing,Low,Chat,Resolved,2.0
+TKT000226,C00168,2026-06-05,2026-06-12,Account Management,Critical,Email,Resolved,
+TKT000227,C00298,2026-02-17,2026-03-03,Feature Request,Medium,Email,Resolved,2.0
+TKT000228,C00211,2025-08-21,2025-09-01,Performance,Critical,Email,Resolved,1.0
+TKT000229,C01052,2025-12-03,,Feature Request,Critical,Web Form,Open,
+TKT000230,C00697,2024-06-11,2024-06-23,Billing,Medium,Web Form,Resolved,1.0
+TKT000231,C00904,2026-11-06,,Technical Issue,Medium,Web Form,Open,
+TKT000232,C00186,2025-02-14,,Account Management,Low,Email,Open,
+TKT000233,C00985,2024-10-19,,Technical Issue,Critical,Web Form,Open,
+TKT000234,C01239,2026-05-05,,Billing,Medium,Email,Open,
+TKT000235,C01007,2026-01-10,2026-01-10,Technical Issue,Medium,Email,Resolved,5.0
+TKT000236,C00554,2024-08-19,2024-08-21,Account Management,High,Chat,Resolved,
+TKT000237,C01237,2026-08-21,,Billing,Low,Web Form,Open,
+TKT000238,C00582,2024-02-15,2024-02-29,Performance,Medium,Chat,Resolved,2.0
+TKT000239,C00570,2024-12-20,2024-12-22,Login & Access,High,Chat,Resolved,
+TKT000240,C01112,2024-03-09,2024-03-23,Performance,Medium,Chat,Resolved,2.0
+TKT000241,C00863,2025-12-17,,Feature Request,Low,Phone,Open,
+TKT000242,C00887,2025-11-22,2025-11-30,Technical Issue,Medium,Web Form,Resolved,5.0
+TKT000243,C00126,2025-05-30,2025-06-14,Login & Access,High,Email,Resolved,2.0
+TKT000244,C00194,2025-06-05,2025-06-18,Technical Issue,Critical,Email,Closed,1.0
+TKT000245,C00482,2024-02-21,2024-03-05,Feature Request,Low,Web Form,Resolved,2.0
+TKT000246,C01021,2024-06-17,2024-06-27,Account Management,Low,Web Form,Resolved,2.0
+TKT000247,C01202,2025-12-21,2026-01-02,Feature Request,Medium,Chat,Resolved,5.0
+TKT000248,C00617,2024-01-17,2024-01-18,Feature Request,Medium,Web Form,Resolved,
+TKT000249,C00727,2026-03-15,2026-03-31,Feature Request,High,Email,Resolved,
+TKT000250,C00981,2025-06-15,2025-06-17,Billing,High,Phone,Resolved,
+TKT000251,C00406,2024-02-28,2024-03-10,Account Management,Critical,Chat,Closed,5.0
+TKT000252,C00820,2025-08-18,,Login & Access,Low,Web Form,In Progress,
+TKT000253,C00096,2024-08-20,2024-08-25,Account Management,High,Email,Resolved,
+TKT000254,C00725,2024-03-24,,Feature Request,Critical,Email,In Progress,
+TKT000255,C00015,2024-08-06,,Feature Request,High,Email,Open,
+TKT000256,C00582,2025-02-05,2025-02-21,Login & Access,Low,Phone,Resolved,1.0
+TKT000257,C00630,2024-12-07,2024-12-23,Billing,Medium,Email,Resolved,3.0
+TKT000258,C00511,2026-03-02,,Feature Request,High,Chat,In Progress,
+TKT000259,C00424,2026-02-10,2026-02-19,Feature Request,High,Chat,Resolved,2.0
+TKT000260,C00006,2026-07-04,2026-07-13,Login & Access,High,Chat,Resolved,2.0
+TKT000261,C00501,2025-09-01,,Account Management,Medium,Chat,Open,
+TKT000262,C00575,2024-06-17,2024-06-29,Account Management,Low,Web Form,Resolved,5.0
+TKT000263,C00295,2025-11-14,2025-11-14,Technical Issue,High,Email,Resolved,4.0
+TKT000264,C00243,2024-01-13,2024-01-23,Billing,High,Email,Closed,1.0
+TKT000265,C00164,2025-02-21,2025-03-02,Billing,High,Email,Resolved,3.0
+TKT000266,C00190,2026-01-19,2026-01-23,Account Management,Medium,Phone,Resolved,2.0
+TKT000267,C01034,2026-01-04,2026-01-18,Billing,Medium,Email,Resolved,
+TKT000268,C00925,2024-08-27,2024-09-07,Billing,High,Chat,Resolved,4.0
+TKT000269,C01045,2026-01-09,2026-01-21,Login & Access,High,Email,Closed,2.0
+TKT000270,C00497,2026-05-03,2026-05-16,Account Management,Low,Email,Closed,1.0
+TKT000271,C01263,2026-07-26,2026-08-06,Account Management,High,Phone,Resolved,
+TKT000272,C00298,2024-07-12,,Technical Issue,Low,Phone,In Progress,
+TKT000273,C00757,2026-04-09,,Billing,High,Phone,Open,
+TKT000274,C00058,2025-07-03,2025-07-16,Login & Access,Critical,Web Form,Resolved,5.0
+TKT000275,C00667,2026-06-14,2026-06-17,Technical Issue,Medium,Chat,Resolved,3.0
+TKT000276,C00935,2024-08-05,2024-08-23,Feature Request,Critical,Phone,Resolved,4.0
+TKT000277,C00689,2025-05-22,,Billing,Low,Email,In Progress,
+TKT000278,C00340,2025-01-28,2025-02-14,Technical Issue,Medium,Chat,Resolved,5.0
+TKT000279,C00799,2025-08-19,2025-08-21,Billing,Critical,Phone,Resolved,
+TKT000280,C01255,2024-06-25,2024-07-08,Account Management,Low,Web Form,Resolved,1.0
+TKT000281,C01232,2025-08-03,,Feature Request,Critical,Email,In Progress,
+TKT000282,C00463,2024-05-04,2024-05-11,Login & Access,Critical,Chat,Resolved,
+TKT000283,C00362,2024-06-24,2024-07-04,Feature Request,High,Web Form,Resolved,1.0
+TKT000284,C00273,2024-02-20,2024-03-09,Account Management,Critical,Web Form,Resolved,3.0
+TKT000285,C00025,2024-05-21,,Technical Issue,Low,Chat,Open,
+TKT000286,C00456,2024-04-12,,Feature Request,Low,Phone,Open,
+TKT000287,C00219,2026-01-10,2026-01-16,Technical Issue,High,Email,Resolved,4.0
+TKT000288,C00427,2025-04-08,2025-04-14,Account Management,Critical,Phone,Resolved,5.0
+TKT000289,C00592,2026-06-08,2026-06-14,Login & Access,Critical,Chat,Resolved,5.0
+TKT000290,C00248,2024-09-21,2024-09-27,Login & Access,Low,Phone,Resolved,2.0
+TKT000291,C00394,2025-05-25,2025-06-12,Billing,Medium,Web Form,Resolved,
+TKT000292,C00696,2024-11-04,2024-11-16,Billing,Medium,Web Form,Resolved,3.0
+TKT000293,C00412,2024-04-01,2024-04-14,Account Management,Low,Web Form,Resolved,2.0
+TKT000294,C01002,2024-09-25,2024-09-29,Billing,Low,Chat,Resolved,1.0
+TKT000295,C00355,2026-11-21,,Billing,Low,Email,In Progress,
+TKT000296,C00012,2025-01-19,2025-02-02,Feature Request,Medium,Phone,Resolved,3.0
+TKT000297,C00892,2025-08-14,2025-09-01,Login & Access,Critical,Email,Closed,
+TKT000298,C00506,2024-03-28,,Technical Issue,Low,Web Form,In Progress,
+TKT000299,C00218,2024-01-14,2024-01-21,Account Management,Critical,Email,Resolved,3.0
+TKT000300,C00828,2024-08-08,2024-08-16,Account Management,Medium,Email,Resolved,
+TKT000301,C00382,2025-02-16,2025-03-04,Technical Issue,High,Web Form,Resolved,1.0
+TKT000302,C01080,2024-08-19,2024-08-21,Billing,Medium,Phone,Resolved,
+TKT000303,C00363,2026-09-28,2026-10-11,Performance,Low,Chat,Resolved,
+TKT000304,C00288,2026-03-10,,Performance,Critical,Email,In Progress,
+TKT000305,C00589,2024-12-20,2025-01-06,Login & Access,Low,Phone,Resolved,4.0
+TKT000306,C00690,2026-11-13,2026-11-15,Performance,High,Chat,Resolved,2.0
+TKT000307,C01148,2026-08-12,,Technical Issue,Medium,Chat,In Progress,
+TKT000308,C00045,2026-06-20,2026-06-26,Login & Access,Medium,Phone,Resolved,4.0
+TKT000309,C01023,2025-07-09,2025-07-21,Billing,Medium,Chat,Resolved,3.0
+TKT000310,C00031,2025-12-26,,Login & Access,High,Email,In Progress,
+TKT000311,C00263,2024-08-22,2024-08-26,Technical Issue,High,Phone,Resolved,5.0
+TKT000312,C00807,2024-05-17,2024-05-30,Performance,Low,Phone,Resolved,1.0
+TKT000313,C00102,2025-05-10,2025-05-25,Account Management,Low,Chat,Resolved,4.0
+TKT000314,C00455,2025-12-19,2026-01-02,Billing,Low,Email,Resolved,5.0
+TKT000315,C00385,2025-02-05,2025-02-19,Login & Access,Low,Web Form,Resolved,
+TKT000316,C00365,2024-03-10,2024-03-10,Performance,Critical,Web Form,Resolved,5.0
+TKT000317,C01178,2025-11-11,2025-11-17,Billing,Critical,Phone,Resolved,
+TKT000318,C01031,2026-01-09,2026-01-24,Performance,Critical,Phone,Resolved,
+TKT000319,C00624,2025-07-17,2025-07-20,Performance,Critical,Email,Closed,
+TKT000320,C00897,2024-06-27,2024-07-02,Billing,High,Web Form,Closed,
+TKT000321,C00838,2025-01-30,2025-02-12,Feature Request,High,Phone,Resolved,2.0
+TKT000322,C00409,2024-04-29,2024-05-12,Login & Access,Critical,Email,Resolved,
+TKT000323,C00023,2024-10-19,2024-10-19,Account Management,Medium,Web Form,Resolved,3.0
+TKT000324,C00559,2024-07-27,2024-08-11,Login & Access,High,Phone,Resolved,
+TKT000325,C00073,2024-09-08,,Feature Request,Low,Web Form,In Progress,
+TKT000326,C00084,2026-07-31,2026-08-03,Billing,Low,Email,Resolved,1.0
+TKT000327,C00135,2024-10-21,,Account Management,Medium,Web Form,Open,
+TKT000328,C00080,2024-11-03,2024-11-16,Billing,Medium,Chat,Resolved,2.0
+TKT000329,C00746,2026-04-08,2026-04-09,Technical Issue,High,Email,Resolved,3.0
+TKT000330,C00117,2025-11-15,2025-11-22,Feature Request,High,Web Form,Resolved,1.0
+TKT000331,C00244,2024-11-05,2024-11-06,Technical Issue,Medium,Chat,Resolved,1.0
+TKT000332,C00278,2026-09-16,2026-09-23,Billing,Low,Phone,Resolved,2.0
+TKT000333,C00786,2026-02-27,,Billing,Medium,Web Form,Open,
+TKT000334,C00498,2024-06-01,,Login & Access,Critical,Web Form,In Progress,
+TKT000335,C00207,2026-08-22,,Feature Request,Medium,Web Form,Open,
+TKT000336,C01023,2024-09-23,,Billing,High,Phone,In Progress,
+TKT000337,C00789,2026-08-13,,Performance,Critical,Phone,Open,
+TKT000338,C00073,2024-12-11,,Billing,High,Web Form,In Progress,
+TKT000339,C00222,2026-02-12,2026-02-19,Feature Request,Low,Web Form,Resolved,3.0
+TKT000340,C00823,2024-07-10,2024-07-24,Account Management,Critical,Web Form,Resolved,5.0
+TKT000341,C00604,2025-05-29,2025-06-16,Login & Access,Critical,Chat,Closed,
+TKT000342,C00905,2026-05-22,2026-06-03,Performance,Low,Email,Resolved,3.0
+TKT000343,C00981,2026-03-10,2026-03-12,Feature Request,Medium,Chat,Resolved,1.0
+TKT000344,C01108,2026-10-22,2026-10-30,Performance,Medium,Phone,Resolved,1.0
+TKT000345,C01034,2026-03-01,2026-03-07,Billing,Critical,Chat,Resolved,5.0
+TKT000346,C00935,2025-04-30,,Billing,Low,Web Form,In Progress,
+TKT000347,C00488,2026-08-29,2026-09-07,Performance,High,Phone,Resolved,2.0
+TKT000348,C00501,2025-10-14,,Feature Request,High,Email,In Progress,
+TKT000349,C00987,2026-10-26,2026-10-27,Technical Issue,Critical,Chat,Resolved,4.0
+TKT000350,C00092,2025-11-19,2025-12-01,Technical Issue,Critical,Chat,Resolved,3.0
+TKT000351,C00426,2025-08-06,,Technical Issue,Medium,Phone,Open,
+TKT000352,C00824,2025-07-26,2025-08-12,Technical Issue,Medium,Chat,Resolved,4.0
+TKT000353,C00205,2025-01-20,,Login & Access,Low,Email,In Progress,
+TKT000354,C00686,2024-05-12,2024-05-20,Feature Request,Medium,Phone,Resolved,5.0
+TKT000355,C00042,2025-09-01,2025-09-07,Performance,High,Email,Resolved,4.0
+TKT000356,C00482,2025-12-21,2025-12-22,Performance,Medium,Email,Resolved,2.0
+TKT000357,C00410,2026-05-09,2026-05-11,Feature Request,Medium,Web Form,Closed,2.0
+TKT000358,C00455,2025-04-26,,Account Management,High,Chat,Open,
+TKT000359,C00604,2024-06-18,2024-06-18,Account Management,High,Phone,Resolved,5.0
+TKT000360,C00181,2025-04-04,2025-04-08,Technical Issue,Medium,Email,Resolved,4.0
+TKT000361,C00036,2025-12-24,2025-12-25,Performance,Low,Web Form,Resolved,1.0
+TKT000362,C00801,2025-11-18,2025-11-27,Billing,High,Email,Resolved,1.0
+TKT000363,C00386,2024-07-26,2024-07-28,Billing,Low,Web Form,Resolved,
+TKT000364,C00014,2026-09-26,2026-09-30,Technical Issue,High,Phone,Closed,2.0
+TKT000365,C00608,2026-10-11,2026-10-27,Feature Request,Critical,Web Form,Resolved,3.0
+TKT000366,C00642,2024-03-08,,Feature Request,Medium,Phone,Open,
+TKT000367,C00518,2026-08-14,2026-08-22,Login & Access,Medium,Web Form,Resolved,3.0
+TKT000368,C00538,2024-04-16,2024-04-29,Login & Access,High,Email,Resolved,3.0
+TKT000369,C00101,2026-02-11,2026-02-16,Account Management,High,Email,Resolved,1.0
+TKT000370,C00284,2024-10-17,2024-10-24,Account Management,Critical,Web Form,Resolved,
+TKT000371,C00925,2025-03-01,,Performance,High,Chat,Open,
+TKT000372,C01198,2024-05-14,2024-05-26,Billing,Medium,Chat,Resolved,
+TKT000373,C00497,2024-08-10,2024-08-14,Performance,High,Email,Closed,3.0
+TKT000374,C00585,2024-03-10,,Feature Request,High,Chat,Open,
+TKT000375,C00606,2024-03-26,2024-03-31,Feature Request,Critical,Chat,Resolved,4.0
+TKT000376,C00217,2026-05-16,2026-05-27,Login & Access,Medium,Web Form,Resolved,1.0
+TKT000377,C00542,2025-08-07,2025-08-21,Login & Access,High,Chat,Resolved,
+TKT000378,C00460,2026-07-18,,Account Management,Low,Email,In Progress,
+TKT000379,C01146,2026-10-08,2026-10-18,Technical Issue,High,Phone,Resolved,
+TKT000380,C00480,2024-07-08,2024-07-24,Billing,Critical,Email,Resolved,4.0
+TKT000381,C00538,2024-08-04,,Technical Issue,Medium,Email,Open,
+TKT000382,C00014,2026-11-20,2026-11-29,Performance,Low,Phone,Resolved,3.0
+TKT000383,C01208,2025-04-03,2025-04-13,Account Management,Low,Email,Closed,1.0
+TKT000384,C00575,2026-02-11,,Feature Request,High,Phone,Open,
+TKT000385,C00434,2025-05-07,,Billing,High,Web Form,Open,
+TKT000386,C00538,2025-04-15,2025-04-24,Login & Access,Low,Email,Resolved,2.0
+TKT000387,C01035,2024-12-30,2025-01-10,Performance,Low,Phone,Closed,
+TKT000388,C01094,2026-03-29,,Login & Access,Low,Chat,Open,
+TKT000389,C00343,2025-06-20,2025-06-27,Performance,Medium,Chat,Resolved,1.0
+TKT000390,C00018,2025-09-11,2025-09-16,Feature Request,High,Chat,Resolved,5.0
+TKT000391,C01261,2025-07-31,2025-08-11,Feature Request,Medium,Email,Resolved,5.0
+TKT000392,C00489,2024-09-05,,Performance,High,Email,In Progress,
+TKT000393,C01148,2024-03-22,,Billing,Critical,Email,Open,
+TKT000394,C01156,2026-03-15,,Account Management,High,Phone,In Progress,
+TKT000395,C00145,2026-10-06,,Technical Issue,Medium,Phone,Open,
+TKT000396,C00324,2025-11-13,2025-11-19,Feature Request,Low,Web Form,Resolved,5.0
+TKT000397,C00654,2025-10-11,2025-10-13,Technical Issue,High,Chat,Resolved,4.0
+TKT000398,C00822,2024-11-06,,Performance,Critical,Email,Open,
+TKT000399,C01169,2025-08-23,,Technical Issue,High,Phone,In Progress,
+TKT000400,C00337,2024-02-25,,Account Management,High,Web Form,Open,
+TKT000401,C00001,2025-12-03,2025-12-05,Technical Issue,High,Phone,Resolved,
+TKT000402,C01000,2025-08-14,2025-08-14,Performance,High,Email,Resolved,
+TKT000403,C00952,2025-01-28,2025-02-07,Technical Issue,High,Phone,Resolved,2.0
+TKT000404,C00516,2024-11-04,2024-11-14,Feature Request,Critical,Web Form,Resolved,
+TKT000405,C00233,2024-09-30,2024-10-12,Billing,Medium,Phone,Resolved,1.0
+TKT000406,C00283,2024-12-08,,Technical Issue,High,Web Form,In Progress,
+TKT000407,C00267,2025-07-17,2025-07-29,Performance,Critical,Web Form,Closed,
+TKT000408,C00661,2024-06-08,2024-06-21,Billing,Medium,Email,Resolved,2.0
+TKT000409,C01015,2024-11-02,2024-11-05,Technical Issue,High,Phone,Resolved,4.0
+TKT000410,C00349,2024-05-16,2024-06-03,Billing,Critical,Web Form,Resolved,4.0
+TKT000411,C00083,2024-01-06,2024-01-06,Login & Access,Low,Chat,Closed,
+TKT000412,C01164,2025-01-27,2025-02-08,Feature Request,Critical,Web Form,Resolved,
+TKT000413,C00273,2026-03-13,,Account Management,High,Phone,In Progress,
+TKT000414,C01126,2026-11-01,,Technical Issue,Critical,Email,In Progress,
+TKT000415,C00094,2025-02-28,2025-03-10,Login & Access,High,Chat,Resolved,5.0
+TKT000416,C01024,2026-10-13,2026-10-28,Login & Access,Low,Web Form,Resolved,2.0
+TKT000417,C00635,2024-01-21,2024-01-23,Account Management,Medium,Email,Resolved,3.0
+TKT000418,C00286,2024-09-03,2024-09-14,Account Management,Critical,Email,Resolved,
+TKT000419,C00519,2025-02-25,2025-02-26,Billing,High,Web Form,Resolved,5.0
+TKT000420,C01060,2024-05-07,2024-05-25,Account Management,Critical,Phone,Resolved,
+TKT000421,C00884,2026-09-07,,Technical Issue,Medium,Phone,Open,
+TKT000422,C00760,2026-10-23,,Billing,Critical,Email,Open,
+TKT000423,C00948,2025-11-02,,Login & Access,Critical,Web Form,Open,
+TKT000424,C01224,2025-04-22,,Account Management,High,Email,In Progress,
+TKT000425,C00310,2024-01-15,2024-01-25,Account Management,High,Web Form,Resolved,2.0
+TKT000426,C00568,2024-11-17,2024-11-22,Performance,High,Web Form,Resolved,3.0
+TKT000427,C00240,2025-01-19,2025-01-31,Login & Access,High,Email,Resolved,1.0
+TKT000428,C00003,2024-08-08,2024-08-24,Account Management,Low,Email,Closed,
+TKT000429,C00596,2025-05-05,2025-05-22,Technical Issue,High,Phone,Resolved,
+TKT000430,C00385,2024-01-02,2024-01-17,Technical Issue,Medium,Phone,Resolved,
+TKT000431,C00414,2025-04-22,2025-05-04,Login & Access,High,Chat,Resolved,5.0
+TKT000432,C00340,2025-04-04,2025-04-06,Performance,High,Email,Resolved,2.0
+TKT000433,C00257,2025-03-25,2025-03-25,Feature Request,Low,Email,Resolved,
+TKT000434,C00430,2024-05-05,2024-05-13,Technical Issue,Critical,Chat,Resolved,
+TKT000435,C00199,2026-03-19,2026-03-23,Billing,Low,Email,Resolved,3.0
+TKT000436,C00564,2026-09-15,,Performance,High,Email,Open,
+TKT000437,C00730,2024-10-09,2024-10-25,Technical Issue,Low,Chat,Resolved,5.0
+TKT000438,C00151,2024-09-22,,Technical Issue,Critical,Email,Open,
+TKT000439,C00164,2026-07-02,2026-07-08,Login & Access,Low,Chat,Resolved,1.0
+TKT000440,C00952,2025-05-28,2025-05-30,Technical Issue,Medium,Chat,Resolved,5.0
+TKT000441,C00989,2024-12-11,,Account Management,Critical,Phone,Open,
+TKT000442,C00728,2025-04-14,2025-04-14,Performance,Critical,Chat,Resolved,
+TKT000443,C01212,2025-09-01,2025-09-02,Performance,Critical,Web Form,Resolved,3.0
+TKT000444,C00425,2025-04-23,2025-04-25,Billing,Medium,Email,Resolved,
+TKT000445,C00649,2024-09-09,2024-09-17,Performance,High,Chat,Closed,
+TKT000446,C00953,2026-10-10,2026-10-21,Billing,Low,Email,Resolved,4.0
+TKT000447,C00262,2026-07-12,,Account Management,Critical,Web Form,Open,
+TKT000448,C00539,2025-11-05,,Feature Request,Critical,Phone,In Progress,
+TKT000449,C00039,2026-01-26,,Billing,Low,Web Form,In Progress,
+TKT000450,C00099,2024-06-24,2024-06-26,Billing,Low,Web Form,Resolved,3.0
+TKT000451,C00332,2026-07-09,2026-07-27,Login & Access,Low,Chat,Resolved,4.0
+TKT000452,C00986,2024-11-06,,Technical Issue,Medium,Phone,In Progress,
+TKT000453,C00372,2025-04-15,2025-04-21,Account Management,Critical,Email,Resolved,1.0
+TKT000454,C00187,2025-01-08,2025-01-12,Billing,Medium,Chat,Resolved,
+TKT000455,C00549,2024-09-19,,Feature Request,High,Chat,In Progress,
+TKT000456,C00851,2024-10-30,,Technical Issue,Medium,Chat,In Progress,
+TKT000457,C00990,2024-04-25,2024-05-08,Account Management,High,Chat,Resolved,2.0
+TKT000458,C01172,2026-09-13,2026-09-21,Technical Issue,Critical,Chat,Resolved,2.0
+TKT000459,C00605,2026-05-21,2026-05-22,Login & Access,Medium,Chat,Resolved,4.0
+TKT000460,C00902,2026-09-09,2026-09-25,Account Management,Critical,Email,Resolved,5.0
+TKT000461,C00580,2025-04-23,,Login & Access,Medium,Chat,Open,
+TKT000462,C00538,2026-08-06,2026-08-07,Technical Issue,High,Email,Resolved,2.0
+TKT000463,C00550,2025-08-15,2025-08-26,Login & Access,High,Chat,Resolved,4.0
+TKT000464,C00799,2026-09-07,2026-09-08,Account Management,High,Phone,Resolved,5.0
+TKT000465,C00825,2024-08-06,,Performance,Low,Email,Open,
+TKT000466,C00972,2025-11-15,2025-12-03,Performance,Medium,Web Form,Resolved,1.0
+TKT000467,C00873,2024-09-03,2024-09-05,Technical Issue,Critical,Chat,Resolved,
+TKT000468,C00712,2025-04-03,2025-04-11,Feature Request,High,Chat,Resolved,
+TKT000469,C00324,2026-07-01,2026-07-18,Feature Request,High,Chat,Resolved,1.0
+TKT000470,C00727,2025-07-09,2025-07-24,Performance,Critical,Chat,Resolved,1.0
+TKT000471,C00130,2025-04-16,2025-04-27,Feature Request,Critical,Chat,Resolved,1.0
+TKT000472,C00228,2026-11-17,2026-12-04,Login & Access,Low,Chat,Resolved,2.0
+TKT000473,C00610,2026-01-28,,Feature Request,Low,Email,In Progress,
+TKT000474,C01013,2026-08-27,2026-09-02,Technical Issue,Medium,Web Form,Resolved,3.0
+TKT000475,C00581,2026-08-30,,Account Management,High,Phone,In Progress,
+TKT000476,C00743,2025-04-02,2025-04-13,Performance,Critical,Web Form,Resolved,2.0
+TKT000477,C00210,2025-05-07,2025-05-08,Login & Access,Critical,Chat,Resolved,
+TKT000478,C00529,2026-07-15,2026-07-22,Technical Issue,Medium,Phone,Resolved,5.0
+TKT000479,C01166,2026-08-25,2026-09-03,Login & Access,High,Email,Resolved,3.0
+TKT000480,C00635,2024-08-11,,Account Management,Critical,Email,Open,
+TKT000481,C00574,2026-10-31,,Feature Request,Low,Web Form,In Progress,
+TKT000482,C00959,2025-01-01,,Performance,High,Chat,In Progress,
+TKT000483,C01249,2024-09-20,2024-10-07,Billing,High,Email,Resolved,2.0
+TKT000484,C00614,2026-03-26,2026-04-04,Billing,High,Email,Resolved,
+TKT000485,C00529,2025-02-08,2025-02-16,Login & Access,Critical,Web Form,Closed,4.0
+TKT000486,C01160,2026-09-19,2026-10-02,Feature Request,Medium,Phone,Resolved,5.0
+TKT000487,C00663,2025-02-01,2025-02-10,Account Management,Low,Web Form,Resolved,1.0
+TKT000488,C00226,2025-07-06,2025-07-20,Technical Issue,Medium,Phone,Resolved,1.0
+TKT000489,C00545,2025-05-12,2025-05-19,Technical Issue,Medium,Web Form,Resolved,4.0
+TKT000490,C01004,2026-08-13,2026-08-26,Performance,Critical,Chat,Resolved,2.0
+TKT000491,C00357,2025-12-03,2025-12-21,Login & Access,Low,Phone,Resolved,1.0
+TKT000492,C00738,2026-11-04,,Performance,Critical,Chat,Open,
+TKT000493,C00410,2024-06-06,2024-06-18,Feature Request,High,Chat,Resolved,4.0
+TKT000494,C00525,2024-08-03,,Performance,High,Web Form,In Progress,
+TKT000495,C00903,2024-05-26,2024-05-26,Feature Request,High,Phone,Resolved,1.0
+TKT000496,C00348,2026-09-15,2026-09-19,Account Management,Low,Email,Resolved,
+TKT000497,C00461,2025-02-28,2025-03-07,Feature Request,High,Web Form,Resolved,
+TKT000498,C00592,2025-12-06,2025-12-14,Billing,Low,Phone,Resolved,3.0
+TKT000499,C00062,2024-08-08,2024-08-21,Feature Request,High,Chat,Resolved,
+TKT000500,C00066,2024-01-11,2024-01-29,Performance,High,Email,Resolved,5.0
+TKT000501,C00229,2025-10-06,2025-10-24,Feature Request,High,Phone,Resolved,2.0
+TKT000502,C00104,2025-05-27,2025-06-13,Feature Request,Medium,Phone,Resolved,4.0
+TKT000503,C00060,2025-03-23,2025-03-31,Login & Access,Critical,Web Form,Resolved,4.0
+TKT000504,C00604,2026-06-23,2026-07-03,Account Management,Medium,Chat,Resolved,1.0
+TKT000505,C01216,2026-06-10,2026-06-24,Billing,Low,Chat,Resolved,2.0
+TKT000506,C01235,2024-11-22,2024-12-09,Technical Issue,Low,Phone,Resolved,5.0
+TKT000507,C00226,2026-04-13,2026-04-19,Feature Request,Critical,Email,Resolved,4.0
+TKT000508,C01035,2026-06-02,2026-06-20,Feature Request,Critical,Phone,Resolved,3.0
+TKT000509,C01138,2025-06-28,2025-07-01,Account Management,Critical,Phone,Resolved,
+TKT000510,C00508,2026-02-24,2026-02-27,Login & Access,Low,Web Form,Resolved,
+TKT000511,C00357,2024-10-26,,Account Management,Medium,Email,In Progress,
+TKT000512,C00618,2026-11-19,2026-12-03,Account Management,Medium,Phone,Closed,
+TKT000513,C00428,2026-09-18,2026-09-25,Performance,Low,Phone,Resolved,5.0
+TKT000514,C01192,2026-03-31,2026-04-09,Billing,Medium,Email,Resolved,
+TKT000515,C00778,2025-06-09,,Feature Request,Critical,Email,Open,
+TKT000516,C01253,2025-05-26,2025-05-30,Account Management,Critical,Chat,Resolved,5.0
+TKT000517,C00619,2024-09-27,2024-10-02,Account Management,High,Chat,Resolved,2.0
+TKT000518,C00271,2024-11-28,,Feature Request,Low,Email,Open,
+TKT000519,C00653,2024-09-20,2024-10-01,Feature Request,Low,Phone,Resolved,
+TKT000520,C01132,2024-08-19,,Billing,Medium,Email,In Progress,
+TKT000521,C00754,2025-07-30,,Login & Access,Medium,Web Form,Open,
+TKT000522,C01261,2024-05-16,2024-05-24,Performance,Critical,Email,Resolved,1.0
+TKT000523,C00714,2026-04-07,,Account Management,Low,Phone,In Progress,
+TKT000524,C00064,2024-02-06,2024-02-17,Login & Access,Medium,Web Form,Resolved,2.0
+TKT000525,C00642,2025-07-23,2025-07-24,Feature Request,Medium,Web Form,Resolved,4.0
+TKT000526,C01031,2026-11-06,,Technical Issue,High,Phone,In Progress,
+TKT000527,C01079,2024-01-19,2024-02-01,Billing,High,Web Form,Resolved,2.0
+TKT000528,C00970,2026-01-11,2026-01-17,Feature Request,High,Web Form,Resolved,4.0
+TKT000529,C01052,2024-08-21,2024-08-28,Billing,Low,Web Form,Resolved,5.0
+TKT000530,C00616,2026-06-10,2026-06-26,Account Management,Low,Email,Resolved,4.0
+TKT000531,C00113,2025-11-09,,Feature Request,Medium,Phone,In Progress,
+TKT000532,C01026,2026-09-03,2026-09-15,Billing,Critical,Email,Resolved,2.0
+TKT000533,C01247,2026-06-14,,Performance,Low,Phone,In Progress,
+TKT000534,C00510,2026-09-29,2026-09-30,Login & Access,Low,Phone,Resolved,
+TKT000535,C00235,2024-01-21,2024-01-26,Performance,High,Chat,Resolved,
+TKT000536,C00127,2026-04-07,2026-04-17,Account Management,Medium,Phone,Closed,4.0
+TKT000537,C00256,2024-12-28,2025-01-06,Performance,High,Email,Resolved,5.0
+TKT000538,C00554,2025-11-26,,Performance,High,Web Form,In Progress,
+TKT000539,C00093,2025-12-07,2025-12-08,Technical Issue,Critical,Web Form,Resolved,4.0
+TKT000540,C00172,2024-09-02,2024-09-07,Login & Access,Medium,Email,Resolved,
+TKT000541,C00653,2024-09-07,2024-09-14,Technical Issue,Low,Web Form,Resolved,2.0
+TKT000542,C00232,2025-05-31,,Billing,Critical,Chat,Open,
+TKT000543,C00976,2024-08-01,,Login & Access,High,Chat,In Progress,
+TKT000544,C00233,2025-08-14,,Technical Issue,Low,Chat,In Progress,
+TKT000545,C00132,2024-04-29,,Performance,Medium,Phone,Open,
+TKT000546,C01051,2026-05-11,2026-05-22,Feature Request,Critical,Phone,Resolved,3.0
+TKT000547,C00533,2025-01-20,2025-02-03,Technical Issue,High,Phone,Closed,
+TKT000548,C00132,2024-12-04,2024-12-14,Technical Issue,Low,Email,Closed,
+TKT000549,C00244,2026-03-21,2026-04-04,Technical Issue,Critical,Web Form,Resolved,
+TKT000550,C00759,2025-07-11,2025-07-27,Billing,High,Chat,Resolved,1.0
+TKT000551,C01049,2026-03-19,,Technical Issue,Critical,Phone,Open,
+TKT000552,C00174,2026-05-30,2026-05-30,Technical Issue,Low,Email,Closed,3.0
+TKT000553,C00004,2026-01-08,2026-01-16,Billing,Medium,Web Form,Resolved,5.0
+TKT000554,C01214,2025-12-08,2025-12-18,Login & Access,Critical,Web Form,Resolved,4.0
+TKT000555,C00811,2025-05-05,2025-05-22,Technical Issue,High,Phone,Resolved,1.0
+TKT000556,C00440,2026-08-17,2026-08-29,Feature Request,Critical,Phone,Resolved,4.0
+TKT000557,C00256,2025-09-26,,Login & Access,Critical,Email,Open,
+TKT000558,C00809,2025-01-14,,Performance,Low,Email,In Progress,
+TKT000559,C00551,2024-12-24,,Billing,Low,Web Form,Open,
+TKT000560,C00588,2025-12-13,2025-12-25,Technical Issue,Critical,Phone,Resolved,4.0
+TKT000561,C01099,2026-09-09,2026-09-09,Technical Issue,Medium,Email,Resolved,1.0
+TKT000562,C01264,2026-01-14,2026-01-26,Technical Issue,Critical,Web Form,Resolved,4.0
+TKT000563,C01219,2025-12-02,,Technical Issue,Critical,Email,In Progress,
+TKT000564,C00839,2025-07-28,2025-08-01,Account Management,Critical,Web Form,Resolved,1.0
+TKT000565,C00713,2026-10-29,2026-10-29,Account Management,Low,Chat,Resolved,
+TKT000566,C00720,2024-09-04,2024-09-06,Technical Issue,Critical,Web Form,Resolved,2.0
+TKT000567,C00355,2026-10-11,2026-10-12,Login & Access,Low,Web Form,Closed,5.0
+TKT000568,C01136,2025-09-23,2025-10-05,Billing,High,Web Form,Resolved,
+TKT000569,C00392,2026-05-18,2026-05-31,Account Management,Low,Web Form,Resolved,1.0
+TKT000570,C00294,2025-01-22,,Billing,Low,Web Form,Open,
+TKT000571,C00651,2024-08-18,2024-09-03,Billing,Medium,Email,Resolved,
+TKT000572,C00532,2024-06-29,2024-07-06,Feature Request,High,Chat,Closed,
+TKT000573,C00878,2024-09-08,2024-09-12,Login & Access,Low,Phone,Closed,4.0
+TKT000574,C00085,2026-06-18,2026-06-23,Billing,Critical,Chat,Resolved,
+TKT000575,C00505,2024-07-14,2024-07-15,Performance,Critical,Chat,Resolved,4.0
+TKT000576,C00856,2025-07-10,,Billing,Critical,Email,In Progress,
+TKT000577,C00358,2024-06-01,2024-06-07,Performance,Critical,Email,Resolved,
+TKT000578,C00328,2026-07-11,2026-07-18,Feature Request,Low,Phone,Resolved,5.0
+TKT000579,C00403,2025-09-08,2025-09-22,Technical Issue,High,Email,Resolved,1.0
+TKT000580,C01091,2025-02-02,2025-02-13,Feature Request,Low,Chat,Resolved,
+TKT000581,C00590,2026-02-05,2026-02-09,Login & Access,Critical,Web Form,Resolved,
+TKT000582,C00669,2024-01-11,,Billing,Critical,Phone,In Progress,
+TKT000583,C00570,2024-07-19,2024-07-24,Performance,High,Web Form,Resolved,2.0
+TKT000584,C00174,2024-04-23,2024-05-01,Feature Request,Medium,Chat,Resolved,1.0
+TKT000585,C00175,2025-12-09,2025-12-18,Account Management,Critical,Phone,Resolved,1.0
+TKT000586,C00231,2026-11-20,2026-11-23,Account Management,Low,Phone,Resolved,5.0
+TKT000587,C00297,2026-04-14,2026-05-01,Billing,High,Web Form,Resolved,
+TKT000588,C00156,2024-01-23,2024-02-10,Performance,Critical,Chat,Closed,3.0
+TKT000589,C00665,2024-06-06,2024-06-17,Account Management,Medium,Web Form,Resolved,
+TKT000590,C00805,2025-05-01,2025-05-16,Performance,Low,Email,Resolved,4.0
+TKT000591,C00477,2024-02-27,,Billing,Medium,Email,Open,
+TKT000592,C00362,2026-04-20,2026-04-28,Technical Issue,Low,Web Form,Resolved,2.0
+TKT000593,C00872,2024-03-28,2024-04-13,Performance,High,Phone,Resolved,4.0
+TKT000594,C00730,2025-05-11,2025-05-11,Account Management,Low,Chat,Resolved,2.0
+TKT000595,C00824,2026-03-17,2026-03-25,Feature Request,High,Email,Resolved,1.0
+TKT000596,C01149,2025-05-04,2025-05-18,Feature Request,Medium,Email,Resolved,
+TKT000597,C01088,2026-09-14,2026-09-28,Billing,Low,Email,Resolved,5.0
+TKT000598,C00443,2025-01-14,,Account Management,High,Chat,In Progress,
+TKT000599,C00153,2024-03-07,2024-03-12,Billing,Medium,Web Form,Closed,4.0
+TKT000600,C00302,2025-08-01,2025-08-06,Feature Request,Low,Chat,Resolved,
+TKT000601,C00824,2024-11-28,2024-12-15,Feature Request,Medium,Phone,Resolved,
+TKT000602,C01207,2025-10-11,,Billing,Critical,Phone,In Progress,
+TKT000603,C00436,2024-01-23,2024-01-29,Billing,High,Phone,Resolved,2.0
+TKT000604,C00242,2025-04-19,2025-04-25,Login & Access,Low,Chat,Resolved,5.0
+TKT000605,C00941,2026-10-09,,Technical Issue,High,Phone,Open,
+TKT000606,C01198,2024-08-05,,Performance,Critical,Phone,Open,
+TKT000607,C00231,2025-06-19,,Billing,High,Phone,Open,
+TKT000608,C00622,2025-11-14,2025-11-29,Billing,Low,Web Form,Resolved,4.0
+TKT000609,C00971,2026-07-25,,Technical Issue,Medium,Email,In Progress,
+TKT000610,C00795,2026-04-04,2026-04-15,Technical Issue,Low,Chat,Resolved,4.0
+TKT000611,C00780,2024-07-15,2024-07-17,Login & Access,Low,Chat,Resolved,4.0
+TKT000612,C00320,2025-07-03,2025-07-09,Feature Request,Low,Email,Resolved,3.0
+TKT000613,C00076,2026-08-09,2026-08-22,Account Management,Low,Web Form,Resolved,
+TKT000614,C00571,2024-07-23,2024-08-08,Billing,High,Web Form,Resolved,4.0
+TKT000615,C00417,2024-07-10,2024-07-23,Billing,Low,Email,Resolved,
+TKT000616,C00521,2026-06-28,2026-07-09,Billing,High,Chat,Resolved,2.0
+TKT000617,C00023,2024-06-10,,Feature Request,Low,Email,In Progress,
+TKT000618,C00082,2026-03-14,2026-03-20,Login & Access,Medium,Web Form,Resolved,5.0
+TKT000619,C00938,2024-10-19,2024-11-04,Feature Request,High,Phone,Resolved,5.0
+TKT000620,C00680,2024-07-14,,Performance,Medium,Phone,Open,
+TKT000621,C00579,2025-07-23,2025-08-08,Billing,Medium,Phone,Closed,4.0
+TKT000622,C00828,2026-07-15,2026-07-23,Account Management,High,Web Form,Resolved,
+TKT000623,C01219,2024-01-14,2024-01-26,Technical Issue,Critical,Web Form,Resolved,
+TKT000624,C00354,2024-05-07,2024-05-07,Login & Access,Medium,Web Form,Resolved,
+TKT000625,C01119,2026-07-14,,Billing,Low,Chat,In Progress,
+TKT000626,C00947,2026-11-11,2026-11-14,Billing,Critical,Email,Resolved,2.0
+TKT000627,C00440,2024-04-05,,Performance,Critical,Phone,Open,
+TKT000628,C00666,2026-05-17,2026-05-31,Billing,Low,Web Form,Resolved,2.0
+TKT000629,C00179,2024-11-20,,Account Management,Low,Chat,Open,
+TKT000630,C00505,2024-12-23,2024-12-27,Login & Access,Critical,Email,Resolved,3.0
+TKT000631,C00196,2025-02-27,2025-03-08,Login & Access,Medium,Web Form,Resolved,5.0
+TKT000632,C01076,2024-07-23,2024-07-24,Account Management,Critical,Web Form,Resolved,5.0
+TKT000633,C00874,2026-08-26,2026-09-08,Billing,High,Web Form,Resolved,4.0
+TKT000634,C00187,2024-10-23,2024-10-24,Account Management,Medium,Web Form,Resolved,
+TKT000635,C00124,2024-03-19,2024-03-21,Feature Request,High,Chat,Resolved,1.0
+TKT000636,C00975,2026-09-06,,Login & Access,Critical,Chat,In Progress,
+TKT000637,C01144,2025-09-08,2025-09-20,Feature Request,Medium,Chat,Closed,1.0
+TKT000638,C01031,2025-02-26,2025-03-11,Feature Request,High,Web Form,Resolved,4.0
+TKT000639,C00381,2026-01-04,,Billing,Critical,Email,In Progress,
+TKT000640,C00611,2024-06-11,2024-06-14,Technical Issue,Low,Phone,Resolved,4.0
+TKT000641,C00315,2025-04-29,2025-05-03,Performance,Low,Phone,Resolved,2.0
+TKT000642,C00132,2024-01-09,2024-01-21,Feature Request,Low,Phone,Resolved,5.0
+TKT000643,C00851,2024-07-03,2024-07-03,Feature Request,Critical,Web Form,Resolved,
+TKT000644,C00153,2025-10-19,2025-10-30,Login & Access,Low,Phone,Resolved,4.0
+TKT000645,C00785,2026-06-24,2026-07-04,Login & Access,Critical,Email,Resolved,1.0
+TKT000646,C00704,2026-08-05,2026-08-17,Login & Access,Critical,Phone,Resolved,
+TKT000647,C01137,2025-05-11,2025-05-15,Billing,Critical,Web Form,Resolved,5.0
+TKT000648,C00986,2024-06-14,,Performance,Critical,Chat,Open,
+TKT000649,C00409,2025-10-25,2025-11-10,Performance,Medium,Chat,Resolved,2.0
+TKT000650,C00554,2025-09-27,,Account Management,Low,Phone,Open,
+TKT000651,C00370,2026-06-27,2026-06-29,Technical Issue,Low,Phone,Resolved,
+TKT000652,C00250,2026-07-08,2026-07-24,Technical Issue,Medium,Phone,Resolved,5.0
+TKT000653,C00738,2024-06-08,2024-06-14,Feature Request,High,Chat,Resolved,2.0
+TKT000654,C00456,2025-12-19,2026-01-06,Billing,Medium,Email,Resolved,3.0
+TKT000655,C01251,2026-08-29,,Feature Request,High,Email,In Progress,
+TKT000656,C00614,2026-01-13,2026-01-29,Account Management,High,Chat,Resolved,
+TKT000657,C01053,2025-03-17,2025-03-29,Performance,Critical,Email,Resolved,3.0
+TKT000658,C01199,2026-11-07,,Technical Issue,Critical,Web Form,In Progress,
+TKT000659,C01181,2025-06-04,2025-06-22,Performance,High,Web Form,Resolved,3.0
+TKT000660,C00564,2024-10-31,2024-11-02,Login & Access,Low,Email,Resolved,3.0
+TKT000661,C00949,2025-01-01,2025-01-12,Billing,Medium,Web Form,Resolved,5.0
+TKT000662,C00272,2026-09-07,2026-09-20,Technical Issue,Critical,Phone,Resolved,2.0
+TKT000663,C01170,2025-11-21,2025-11-23,Login & Access,Critical,Phone,Resolved,4.0
+TKT000664,C00073,2024-06-18,2024-06-30,Technical Issue,Medium,Email,Resolved,4.0
+TKT000665,C00874,2025-03-09,2025-03-09,Feature Request,Low,Chat,Resolved,4.0
+TKT000666,C00971,2025-11-28,2025-12-06,Performance,High,Phone,Resolved,
+TKT000667,C00289,2025-12-20,2025-12-27,Performance,Critical,Email,Resolved,
+TKT000668,C00655,2025-05-19,2025-06-05,Performance,Low,Web Form,Resolved,
+TKT000669,C01227,2025-10-03,2025-10-20,Technical Issue,Medium,Email,Resolved,4.0
+TKT000670,C00939,2025-08-12,2025-08-28,Billing,High,Email,Resolved,2.0
+TKT000671,C00279,2025-01-05,2025-01-11,Feature Request,Low,Web Form,Resolved,5.0
+TKT000672,C01100,2024-06-28,2024-07-03,Account Management,Low,Web Form,Resolved,1.0
+TKT000673,C01223,2026-08-18,,Login & Access,Medium,Phone,Open,
+TKT000674,C00913,2025-07-30,2025-08-07,Login & Access,Critical,Phone,Resolved,1.0
+TKT000675,C01106,2024-01-27,2024-02-08,Billing,Critical,Phone,Resolved,2.0
+TKT000676,C01084,2026-01-17,2026-01-24,Technical Issue,Critical,Email,Resolved,3.0
+TKT000677,C00120,2025-05-19,2025-05-28,Feature Request,Low,Web Form,Resolved,5.0
+TKT000678,C00528,2025-09-03,2025-09-15,Account Management,Low,Chat,Resolved,
+TKT000679,C00116,2024-03-23,,Technical Issue,Medium,Email,Open,
+TKT000680,C00865,2025-08-03,2025-08-04,Feature Request,Critical,Phone,Resolved,
+TKT000681,C01053,2024-05-14,2024-05-28,Login & Access,Low,Email,Resolved,4.0
+TKT000682,C00205,2026-09-06,2026-09-13,Account Management,Medium,Web Form,Resolved,
+TKT000683,C01193,2026-07-05,2026-07-20,Billing,High,Web Form,Resolved,
+TKT000684,C00114,2026-06-15,2026-06-29,Billing,Low,Phone,Resolved,
+TKT000685,C00297,2025-12-22,2026-01-05,Feature Request,High,Phone,Resolved,
+TKT000686,C00475,2025-08-19,2025-08-22,Feature Request,High,Phone,Resolved,1.0
+TKT000687,C00460,2024-04-20,2024-04-25,Account Management,Low,Phone,Resolved,1.0
+TKT000688,C00064,2024-06-22,2024-06-25,Feature Request,High,Chat,Resolved,5.0
+TKT000689,C00294,2025-02-12,2025-03-02,Billing,High,Chat,Closed,4.0
+TKT000690,C01154,2026-05-09,,Technical Issue,High,Web Form,Open,
+TKT000691,C00662,2025-08-09,,Technical Issue,High,Web Form,Open,
+TKT000692,C00232,2024-11-09,2024-11-16,Login & Access,Medium,Web Form,Resolved,
+TKT000693,C00939,2024-10-30,2024-11-14,Performance,High,Email,Resolved,1.0
+TKT000694,C01045,2025-01-18,,Performance,Critical,Web Form,In Progress,
+TKT000695,C00498,2024-07-08,2024-07-26,Account Management,Low,Email,Closed,2.0
+TKT000696,C00663,2025-05-27,2025-05-27,Performance,High,Email,Resolved,1.0
+TKT000697,C00211,2025-11-09,2025-11-19,Billing,Medium,Email,Resolved,
+TKT000698,C00103,2026-03-26,2026-04-03,Feature Request,High,Email,Resolved,
+TKT000699,C01020,2025-05-23,,Performance,Medium,Phone,Open,
+TKT000700,C01107,2024-03-06,2024-03-15,Performance,High,Web Form,Resolved,
+TKT000701,C00967,2024-12-01,,Performance,Critical,Email,In Progress,
+TKT000702,C00136,2024-07-21,,Login & Access,Low,Phone,In Progress,
+TKT000703,C00700,2024-06-08,2024-06-17,Billing,Critical,Phone,Resolved,5.0
+TKT000704,C00891,2025-02-14,2025-02-16,Login & Access,Low,Email,Resolved,1.0
+TKT000705,C01229,2024-04-14,2024-04-23,Login & Access,Medium,Chat,Resolved,5.0
+TKT000706,C00132,2025-03-19,2025-04-06,Login & Access,Critical,Email,Resolved,3.0
+TKT000707,C00957,2025-09-15,2025-09-25,Technical Issue,Medium,Chat,Resolved,3.0
+TKT000708,C00306,2026-06-27,2026-07-03,Account Management,Low,Email,Closed,4.0
+TKT000709,C00373,2025-12-02,,Performance,Medium,Chat,In Progress,
+TKT000710,C00877,2026-03-21,2026-04-07,Technical Issue,Critical,Phone,Resolved,
+TKT000711,C01120,2024-07-29,2024-08-01,Technical Issue,High,Chat,Resolved,2.0
+TKT000712,C00031,2025-06-22,2025-07-04,Login & Access,Critical,Phone,Resolved,5.0
+TKT000713,C00577,2024-06-23,,Technical Issue,Medium,Email,Open,
+TKT000714,C00989,2024-05-25,2024-06-02,Login & Access,Critical,Phone,Resolved,2.0
+TKT000715,C01147,2024-11-12,2024-11-21,Account Management,Low,Phone,Closed,
+TKT000716,C01242,2024-05-05,,Performance,Low,Chat,In Progress,
+TKT000717,C01196,2024-11-13,,Billing,High,Chat,Open,
+TKT000718,C00814,2025-09-21,2025-10-05,Feature Request,High,Email,Resolved,
+TKT000719,C00954,2025-04-27,2025-05-05,Billing,Critical,Chat,Resolved,1.0
+TKT000720,C00628,2026-04-08,,Account Management,High,Phone,In Progress,
+TKT000721,C00375,2025-05-29,2025-06-08,Technical Issue,High,Chat,Resolved,
+TKT000722,C00821,2026-11-10,2026-11-25,Account Management,Medium,Web Form,Resolved,1.0
+TKT000723,C01187,2026-08-20,,Billing,High,Email,Open,
+TKT000724,C01113,2025-11-13,2025-11-16,Feature Request,High,Web Form,Resolved,
+TKT000725,C00733,2024-05-22,2024-06-03,Login & Access,High,Web Form,Resolved,5.0
+TKT000726,C00028,2026-10-12,2026-10-29,Technical Issue,Low,Phone,Resolved,2.0
+TKT000727,C00751,2026-07-02,2026-07-05,Technical Issue,Medium,Phone,Resolved,1.0
+TKT000728,C00174,2025-08-27,2025-09-04,Login & Access,Low,Chat,Resolved,5.0
+TKT000729,C00344,2026-05-21,2026-05-23,Performance,Medium,Chat,Resolved,4.0
+TKT000730,C01103,2026-01-24,2026-02-01,Feature Request,Low,Phone,Resolved,2.0
+TKT000731,C00917,2024-03-15,2024-03-22,Login & Access,Medium,Web Form,Resolved,5.0
+TKT000732,C00832,2025-10-12,2025-10-16,Technical Issue,Critical,Phone,Resolved,
+TKT000733,C00919,2025-02-25,2025-03-13,Login & Access,Low,Web Form,Resolved,4.0
+TKT000734,C00284,2024-07-30,2024-08-14,Performance,Low,Phone,Resolved,2.0
+TKT000735,C00689,2026-04-05,2026-04-14,Feature Request,Low,Web Form,Resolved,3.0
+TKT000736,C00738,2024-12-13,2024-12-21,Technical Issue,Medium,Email,Resolved,
+TKT000737,C00901,2026-10-25,,Feature Request,Medium,Email,In Progress,
+TKT000738,C00945,2024-11-07,2024-11-08,Billing,High,Chat,Resolved,4.0
+TKT000739,C00518,2024-12-22,2024-12-26,Technical Issue,High,Web Form,Resolved,4.0
+TKT000740,C00086,2026-09-28,2026-10-14,Performance,High,Email,Resolved,
+TKT000741,C01206,2025-09-01,2025-09-06,Billing,Medium,Email,Resolved,1.0
+TKT000742,C00645,2025-10-20,2025-10-26,Feature Request,Low,Phone,Resolved,1.0
+TKT000743,C00494,2024-03-24,2024-03-25,Technical Issue,Medium,Web Form,Resolved,2.0
+TKT000744,C00981,2026-04-18,2026-04-24,Performance,Low,Chat,Resolved,5.0
+TKT000745,C00013,2024-09-15,2024-09-29,Billing,Critical,Email,Resolved,
+TKT000746,C00449,2026-01-16,2026-01-16,Billing,Medium,Email,Resolved,4.0
+TKT000747,C00814,2025-06-09,2025-06-21,Billing,High,Email,Resolved,1.0
+TKT000748,C00047,2025-09-18,,Performance,Medium,Phone,Open,
+TKT000749,C00372,2026-05-09,2026-05-17,Technical Issue,Medium,Web Form,Resolved,1.0
+TKT000750,C00052,2025-09-14,2025-09-17,Account Management,Medium,Email,Resolved,4.0
+TKT000751,C00386,2024-09-22,2024-09-25,Billing,Medium,Web Form,Resolved,1.0
+TKT000752,C01093,2024-07-01,,Technical Issue,High,Web Form,In Progress,
+TKT000753,C00645,2026-03-10,2026-03-28,Technical Issue,Medium,Email,Resolved,4.0
+TKT000754,C00376,2025-01-24,,Account Management,Medium,Web Form,In Progress,
+TKT000755,C00686,2026-06-01,2026-06-17,Feature Request,High,Web Form,Resolved,5.0
+TKT000756,C00149,2025-07-31,2025-08-08,Feature Request,High,Web Form,Resolved,5.0
+TKT000757,C01166,2024-12-03,2024-12-17,Feature Request,Low,Email,Closed,
+TKT000758,C01019,2025-09-18,2025-09-25,Technical Issue,Critical,Email,Resolved,
+TKT000759,C00549,2024-01-04,2024-01-08,Performance,Medium,Email,Resolved,5.0
+TKT000760,C00302,2024-11-09,2024-11-21,Technical Issue,High,Email,Resolved,5.0
+TKT000761,C00289,2024-01-12,2024-01-17,Feature Request,Medium,Phone,Resolved,3.0
+TKT000762,C00619,2025-01-27,,Technical Issue,Low,Web Form,Open,
+TKT000763,C01199,2024-02-24,2024-03-09,Technical Issue,Critical,Email,Resolved,5.0
+TKT000764,C00810,2024-11-10,2024-11-10,Performance,Critical,Web Form,Resolved,1.0
+TKT000765,C00355,2025-11-11,2025-11-24,Billing,High,Chat,Resolved,2.0
+TKT000766,C00790,2024-06-12,,Login & Access,Medium,Phone,In Progress,
+TKT000767,C00132,2025-08-14,2025-08-27,Feature Request,High,Web Form,Resolved,
+TKT000768,C01106,2025-03-13,2025-03-19,Billing,Medium,Chat,Resolved,2.0
+TKT000769,C00492,2024-12-23,,Performance,High,Web Form,Open,
+TKT000770,C00789,2024-02-27,,Performance,Medium,Web Form,In Progress,
+TKT000771,C00499,2024-10-02,,Account Management,Medium,Email,In Progress,
+TKT000772,C00235,2025-10-12,2025-10-13,Feature Request,High,Chat,Closed,4.0
+TKT000773,C00040,2024-09-01,,Account Management,Critical,Email,Open,
+TKT000774,C00489,2024-10-21,2024-10-30,Feature Request,High,Phone,Resolved,
+TKT000775,C00579,2026-03-16,2026-03-28,Technical Issue,Medium,Web Form,Resolved,3.0
+TKT000776,C00330,2024-04-26,2024-05-12,Billing,High,Email,Resolved,
+TKT000777,C00310,2024-05-15,2024-05-26,Feature Request,Critical,Phone,Resolved,3.0
+TKT000778,C00567,2026-01-13,2026-01-27,Billing,Low,Email,Resolved,2.0
+TKT000779,C00766,2024-02-06,2024-02-22,Login & Access,High,Phone,Closed,1.0
+TKT000780,C00568,2024-11-09,2024-11-14,Billing,High,Chat,Resolved,2.0
+TKT000781,C00272,2024-10-21,2024-10-26,Login & Access,Critical,Chat,Resolved,5.0
+TKT000782,C01100,2026-03-10,2026-03-12,Billing,Low,Email,Resolved,4.0
+TKT000783,C00960,2025-09-28,2025-10-09,Account Management,High,Phone,Resolved,1.0
+TKT000784,C01202,2024-07-01,2024-07-16,Performance,High,Web Form,Resolved,5.0
+TKT000785,C00132,2025-10-24,,Feature Request,Medium,Email,In Progress,
+TKT000786,C00988,2025-06-30,2025-06-30,Technical Issue,Critical,Web Form,Closed,
+TKT000787,C01003,2026-04-08,2026-04-15,Account Management,High,Chat,Resolved,5.0
+TKT000788,C01040,2024-03-19,2024-03-25,Technical Issue,Medium,Web Form,Resolved,3.0
+TKT000789,C00692,2026-10-30,2026-11-14,Account Management,Low,Phone,Resolved,4.0
+TKT000790,C00027,2026-10-23,2026-10-24,Billing,Medium,Email,Closed,
+TKT000791,C00994,2026-07-04,2026-07-21,Account Management,Low,Web Form,Resolved,2.0
+TKT000792,C00299,2026-10-20,2026-11-06,Feature Request,High,Chat,Resolved,4.0
+TKT000793,C01059,2024-03-13,,Login & Access,Critical,Email,Open,
+TKT000794,C00681,2024-03-06,,Technical Issue,Low,Email,In Progress,
+TKT000795,C00483,2026-08-20,2026-08-25,Technical Issue,Critical,Email,Resolved,5.0
+TKT000796,C00092,2024-02-10,2024-02-16,Feature Request,Medium,Web Form,Resolved,
+TKT000797,C01216,2025-03-31,2025-04-17,Account Management,High,Phone,Resolved,
+TKT000798,C00187,2025-06-15,2025-06-19,Account Management,High,Phone,Resolved,3.0
+TKT000799,C00224,2024-10-13,2024-10-29,Technical Issue,High,Email,Resolved,5.0
+TKT000800,C00359,2026-09-10,2026-09-18,Feature Request,Low,Web Form,Closed,1.0
+TKT000801,C00919,2025-04-29,2025-04-30,Account Management,Medium,Web Form,Resolved,2.0
+TKT000802,C01139,2026-10-06,,Feature Request,Low,Chat,Open,
+TKT000803,C00300,2025-01-31,2025-02-18,Technical Issue,Low,Chat,Resolved,2.0
+TKT000804,C00114,2026-08-13,2026-08-24,Performance,High,Web Form,Closed,1.0
+TKT000805,C00116,2024-10-01,,Feature Request,Low,Web Form,In Progress,
+TKT000806,C01157,2024-03-16,2024-04-01,Feature Request,Low,Chat,Closed,1.0
+TKT000807,C00164,2026-03-28,2026-04-06,Performance,Low,Email,Resolved,
+TKT000808,C01151,2024-12-01,2024-12-14,Login & Access,Low,Email,Closed,
+TKT000809,C00472,2024-05-14,2024-05-31,Login & Access,Medium,Phone,Resolved,2.0
+TKT000810,C00923,2024-07-24,,Billing,Medium,Phone,In Progress,
+TKT000811,C00223,2025-01-31,2025-02-04,Feature Request,High,Web Form,Resolved,
+TKT000812,C01123,2024-07-18,2024-07-18,Feature Request,Medium,Web Form,Resolved,2.0
+TKT000813,C00191,2025-12-18,2025-12-20,Login & Access,Low,Web Form,Resolved,
+TKT000814,C01240,2024-12-12,2024-12-21,Feature Request,Low,Email,Closed,
+TKT000815,C00294,2025-05-21,2025-06-04,Login & Access,High,Web Form,Resolved,2.0
+TKT000816,C00317,2025-09-27,,Login & Access,Medium,Web Form,Open,
+TKT000817,C00796,2025-01-24,2025-01-30,Billing,High,Phone,Closed,1.0
+TKT000818,C00884,2024-04-05,2024-04-23,Billing,Critical,Web Form,Resolved,5.0
+TKT000819,C00710,2025-08-30,2025-09-08,Feature Request,Critical,Web Form,Resolved,1.0
+TKT000820,C00757,2024-10-12,2024-10-25,Account Management,Critical,Phone,Resolved,3.0
+TKT000821,C00942,2024-04-03,,Feature Request,Low,Email,In Progress,
+TKT000822,C00883,2024-03-31,2024-04-15,Login & Access,Medium,Web Form,Closed,
+TKT000823,C01194,2025-08-12,,Feature Request,Low,Phone,In Progress,
+TKT000824,C00589,2026-03-28,2026-04-05,Billing,High,Chat,Resolved,
+TKT000825,C00093,2025-10-02,2025-10-18,Technical Issue,Critical,Web Form,Resolved,4.0
+TKT000826,C00339,2026-02-06,2026-02-11,Account Management,Low,Phone,Resolved,
+TKT000827,C00891,2026-05-21,2026-05-23,Feature Request,Critical,Chat,Resolved,2.0
+TKT000828,C01206,2024-02-02,,Performance,Critical,Phone,Open,
+TKT000829,C00471,2025-01-30,2025-01-31,Technical Issue,High,Phone,Resolved,
+TKT000830,C00354,2025-07-09,,Performance,Low,Chat,Open,
+TKT000831,C00737,2025-03-21,2025-03-29,Login & Access,High,Web Form,Closed,
+TKT000832,C00839,2026-10-22,2026-10-29,Login & Access,Low,Web Form,Resolved,2.0
+TKT000833,C00813,2024-03-19,2024-03-25,Feature Request,Critical,Web Form,Resolved,5.0
+TKT000834,C00393,2026-08-08,2026-08-21,Performance,Critical,Web Form,Resolved,
+TKT000835,C00217,2026-07-23,2026-07-29,Billing,Medium,Chat,Closed,2.0
+TKT000836,C00380,2026-04-23,2026-05-08,Technical Issue,Critical,Web Form,Resolved,2.0
+TKT000837,C01019,2024-10-30,2024-11-05,Technical Issue,Low,Web Form,Resolved,
+TKT000838,C00691,2026-06-04,2026-06-21,Account Management,Low,Phone,Resolved,
+TKT000839,C00661,2026-08-23,2026-08-31,Feature Request,Critical,Email,Resolved,4.0
+TKT000840,C00078,2024-07-30,2024-08-04,Billing,Low,Chat,Resolved,
+TKT000841,C00123,2024-10-20,2024-10-31,Billing,High,Web Form,Resolved,1.0
+TKT000842,C01090,2026-09-21,,Performance,Low,Chat,In Progress,
+TKT000843,C00891,2024-07-22,2024-07-26,Technical Issue,Critical,Email,Resolved,2.0
+TKT000844,C00093,2024-12-29,2025-01-11,Account Management,High,Chat,Resolved,4.0
+TKT000845,C00609,2025-03-28,2025-04-07,Performance,Critical,Phone,Resolved,1.0
+TKT000846,C00804,2024-02-18,2024-02-20,Login & Access,High,Email,Resolved,
+TKT000847,C00816,2026-06-11,2026-06-16,Account Management,Critical,Phone,Resolved,5.0
+TKT000848,C01052,2025-04-12,2025-04-30,Technical Issue,Critical,Web Form,Resolved,5.0
+TKT000849,C00623,2024-07-09,,Login & Access,Low,Web Form,In Progress,
+TKT000850,C00799,2026-01-18,2026-01-25,Login & Access,Critical,Phone,Resolved,5.0
+TKT000851,C00134,2026-07-03,2026-07-12,Technical Issue,Medium,Phone,Resolved,3.0
+TKT000852,C00144,2025-07-04,,Account Management,Low,Email,Open,
+TKT000853,C01170,2024-02-14,2024-02-20,Billing,High,Email,Resolved,5.0
+TKT000854,C00116,2025-07-03,,Login & Access,Low,Email,Open,
+TKT000855,C00946,2026-05-16,2026-05-23,Billing,Medium,Web Form,Closed,3.0
+TKT000856,C00065,2024-04-09,,Login & Access,Critical,Chat,Open,
+TKT000857,C00432,2025-04-06,2025-04-21,Technical Issue,Low,Web Form,Closed,5.0
+TKT000858,C00411,2024-02-23,2024-03-06,Feature Request,Critical,Chat,Resolved,5.0
+TKT000859,C01224,2024-03-05,,Feature Request,High,Chat,In Progress,
+TKT000860,C01147,2025-09-28,2025-10-02,Account Management,Critical,Chat,Resolved,2.0
+TKT000861,C01201,2024-09-12,2024-09-19,Account Management,Critical,Email,Resolved,
+TKT000862,C00653,2024-09-28,2024-10-14,Feature Request,Medium,Phone,Resolved,2.0
+TKT000863,C00543,2026-11-25,2026-12-07,Account Management,Low,Phone,Closed,4.0
+TKT000864,C00273,2025-10-04,,Login & Access,High,Chat,Open,
+TKT000865,C00665,2025-10-19,2025-11-06,Performance,High,Chat,Resolved,2.0
+TKT000866,C00410,2026-10-13,2026-10-28,Account Management,Medium,Phone,Resolved,3.0
+TKT000867,C00059,2025-04-11,2025-04-22,Performance,High,Chat,Resolved,5.0
+TKT000868,C01200,2025-01-25,2025-01-26,Login & Access,Medium,Web Form,Resolved,3.0
+TKT000869,C01049,2024-11-23,,Account Management,Low,Phone,In Progress,
+TKT000870,C01167,2025-12-31,2026-01-14,Billing,Critical,Chat,Resolved,
+TKT000871,C00934,2026-10-28,,Login & Access,High,Web Form,Open,
+TKT000872,C00553,2024-10-29,2024-11-09,Account Management,High,Phone,Resolved,4.0
+TKT000873,C00316,2025-11-06,,Login & Access,Critical,Web Form,In Progress,
+TKT000874,C00331,2026-02-08,2026-02-10,Performance,Low,Chat,Resolved,5.0
+TKT000875,C00397,2024-01-28,2024-02-13,Performance,Medium,Chat,Resolved,
+TKT000876,C00644,2024-02-04,2024-02-15,Performance,High,Chat,Resolved,5.0
+TKT000877,C01133,2026-03-22,2026-04-01,Billing,Low,Chat,Resolved,1.0
+TKT000878,C00725,2025-02-04,2025-02-15,Technical Issue,High,Web Form,Resolved,4.0
+TKT000879,C01106,2025-12-18,2025-12-20,Performance,Medium,Phone,Resolved,
+TKT000880,C00727,2026-05-22,2026-05-27,Technical Issue,Critical,Web Form,Resolved,5.0
+TKT000881,C01094,2025-01-01,2025-01-13,Billing,Medium,Email,Resolved,5.0
+TKT000882,C00557,2025-05-12,2025-05-12,Technical Issue,High,Chat,Resolved,3.0
+TKT000883,C01246,2026-07-19,,Feature Request,High,Phone,In Progress,
+TKT000884,C01251,2024-02-24,2024-02-24,Performance,Low,Chat,Resolved,4.0
+TKT000885,C00303,2025-01-13,2025-01-25,Account Management,Medium,Email,Resolved,5.0
+TKT000886,C00632,2025-10-25,2025-11-07,Login & Access,Medium,Chat,Resolved,2.0
+TKT000887,C00736,2024-07-28,2024-08-06,Feature Request,High,Chat,Resolved,
+TKT000888,C00002,2024-06-25,2024-07-01,Login & Access,High,Email,Resolved,5.0
+TKT000889,C00626,2026-07-01,,Performance,Critical,Phone,Open,
+TKT000890,C00183,2026-01-07,2026-01-17,Feature Request,Medium,Phone,Resolved,4.0
+TKT000891,C00314,2026-01-05,2026-01-06,Billing,Critical,Web Form,Closed,2.0
+TKT000892,C00399,2024-01-07,2024-01-21,Feature Request,Critical,Chat,Resolved,4.0
+TKT000893,C01247,2024-04-22,2024-04-28,Account Management,High,Phone,Resolved,
+TKT000894,C00119,2025-04-10,,Account Management,Low,Email,Open,
+TKT000895,C00105,2025-02-12,2025-02-13,Technical Issue,High,Phone,Resolved,2.0
+TKT000896,C01227,2024-04-23,,Billing,Critical,Chat,Open,
+TKT000897,C00259,2025-03-14,2025-03-25,Technical Issue,Low,Chat,Resolved,
+TKT000898,C00453,2026-04-21,2026-05-08,Technical Issue,Low,Web Form,Resolved,2.0
+TKT000899,C00856,2024-06-16,2024-07-02,Billing,Low,Chat,Resolved,
+TKT000900,C00629,2025-01-29,,Account Management,Medium,Chat,Open,
+TKT000901,C00676,2025-10-20,2025-10-29,Login & Access,High,Web Form,Closed,3.0
+TKT000902,C01189,2025-05-01,2025-05-08,Login & Access,Low,Email,Resolved,3.0
+TKT000903,C00405,2024-12-05,,Feature Request,Critical,Web Form,Open,
+TKT000904,C00862,2024-08-28,2024-08-28,Login & Access,High,Phone,Resolved,1.0
+TKT000905,C00593,2024-08-23,,Login & Access,Critical,Email,In Progress,
+TKT000906,C00874,2025-03-30,2025-04-11,Billing,High,Phone,Resolved,4.0
+TKT000907,C01087,2024-04-20,2024-05-08,Feature Request,Medium,Email,Resolved,2.0
+TKT000908,C00130,2025-03-11,,Performance,Low,Email,In Progress,
+TKT000909,C00684,2026-07-30,2026-08-17,Account Management,High,Chat,Resolved,
+TKT000910,C01156,2024-06-26,,Performance,High,Web Form,Open,
+TKT000911,C01149,2026-06-10,,Login & Access,High,Web Form,Open,
+TKT000912,C00679,2026-03-11,,Billing,Critical,Phone,Open,
+TKT000913,C00581,2024-02-13,2024-02-23,Billing,Medium,Chat,Resolved,4.0
+TKT000914,C00602,2025-11-18,2025-11-22,Feature Request,Low,Chat,Resolved,4.0
+TKT000915,C00028,2025-12-19,,Feature Request,Critical,Email,In Progress,
+TKT000916,C01110,2024-03-17,2024-03-28,Technical Issue,Medium,Phone,Resolved,1.0
+TKT000917,C00201,2024-12-13,2024-12-15,Billing,Medium,Chat,Resolved,3.0
+TKT000918,C00971,2026-09-20,2026-09-28,Feature Request,High,Web Form,Resolved,
+TKT000919,C00970,2025-04-30,,Account Management,Critical,Email,Open,
+TKT000920,C00017,2024-04-08,2024-04-12,Feature Request,Critical,Chat,Resolved,1.0
+TKT000921,C00156,2026-08-31,,Feature Request,Low,Chat,In Progress,
+TKT000922,C00313,2024-04-11,2024-04-20,Login & Access,Low,Web Form,Resolved,2.0
+TKT000923,C00864,2024-03-30,,Feature Request,Medium,Phone,Open,
+TKT000924,C00696,2025-01-29,,Login & Access,Critical,Phone,Open,
+TKT000925,C00815,2025-04-07,2025-04-23,Performance,Medium,Web Form,Resolved,2.0
+TKT000926,C00978,2025-02-14,2025-03-02,Performance,Medium,Chat,Resolved,3.0
+TKT000927,C00445,2025-02-02,2025-02-10,Account Management,Low,Email,Resolved,
+TKT000928,C00041,2024-07-21,2024-07-21,Technical Issue,Critical,Web Form,Closed,5.0
+TKT000929,C00172,2025-09-26,2025-10-02,Performance,Medium,Email,Resolved,2.0
+TKT000930,C00819,2025-02-13,2025-03-03,Login & Access,Medium,Phone,Resolved,5.0
+TKT000931,C00216,2024-01-15,2024-01-23,Login & Access,High,Phone,Resolved,
+TKT000932,C00115,2024-08-07,2024-08-17,Billing,Critical,Chat,Resolved,2.0
+TKT000933,C00106,2024-03-01,2024-03-19,Billing,Critical,Web Form,Resolved,1.0
+TKT000934,C00497,2026-09-09,2026-09-22,Login & Access,High,Email,Resolved,3.0
+TKT000935,C00591,2025-09-18,,Feature Request,Medium,Chat,Open,
+TKT000936,C00026,2025-01-30,2025-02-17,Feature Request,High,Chat,Resolved,3.0
+TKT000937,C01058,2024-03-31,2024-04-05,Account Management,Low,Chat,Closed,5.0
+TKT000938,C00045,2024-09-23,2024-09-24,Billing,Medium,Chat,Resolved,2.0
+TKT000939,C00828,2025-07-15,,Billing,Low,Web Form,Open,
+TKT000940,C00855,2024-10-12,2024-10-16,Account Management,Medium,Email,Resolved,4.0
+TKT000941,C01105,2024-07-10,,Performance,High,Phone,Open,
+TKT000942,C00725,2024-03-05,2024-03-18,Performance,Medium,Email,Resolved,1.0
+TKT000943,C01086,2025-10-31,2025-11-11,Performance,Low,Email,Resolved,1.0
+TKT000944,C00916,2026-05-22,2026-06-09,Billing,Low,Web Form,Closed,2.0
+TKT000945,C00324,2026-07-29,,Account Management,Low,Email,In Progress,
+TKT000946,C01041,2026-01-12,,Login & Access,High,Web Form,In Progress,
+TKT000947,C00405,2024-03-15,,Account Management,Critical,Phone,Open,
+TKT000948,C00893,2026-02-11,2026-02-20,Technical Issue,High,Email,Resolved,
+TKT000949,C00488,2025-06-25,2025-07-13,Performance,Medium,Phone,Resolved,5.0
+TKT000950,C00733,2025-08-21,2025-09-08,Technical Issue,Medium,Email,Resolved,3.0
+TKT000951,C00881,2026-09-29,2026-10-06,Billing,Medium,Web Form,Resolved,3.0
+TKT000952,C01207,2026-01-08,2026-01-21,Performance,Critical,Phone,Resolved,2.0
+TKT000953,C01239,2025-10-26,2025-11-03,Performance,Critical,Web Form,Resolved,
+TKT000954,C01130,2026-04-03,2026-04-05,Technical Issue,Critical,Email,Resolved,
+TKT000955,C00937,2025-04-09,2025-04-27,Feature Request,High,Phone,Resolved,
+TKT000956,C00113,2025-02-14,2025-03-02,Login & Access,Medium,Email,Resolved,4.0
+TKT000957,C00286,2025-02-14,2025-02-20,Billing,Medium,Email,Resolved,1.0
+TKT000958,C00190,2024-10-25,,Login & Access,High,Email,Open,
+TKT000959,C00073,2024-08-26,2024-09-13,Technical Issue,Medium,Phone,Resolved,
+TKT000960,C00880,2026-04-27,2026-05-05,Account Management,Critical,Phone,Resolved,1.0
+TKT000961,C00312,2025-07-15,,Account Management,Low,Web Form,Open,
+TKT000962,C00575,2024-04-05,2024-04-15,Billing,Critical,Phone,Resolved,5.0
+TKT000963,C00485,2025-09-05,2025-09-16,Feature Request,High,Chat,Resolved,5.0
+TKT000964,C00493,2024-11-03,,Feature Request,Low,Email,In Progress,
+TKT000965,C00557,2026-06-13,2026-06-27,Technical Issue,Low,Email,Resolved,4.0
+TKT000966,C00938,2025-09-01,2025-09-07,Login & Access,Medium,Email,Resolved,3.0
+TKT000967,C00031,2026-03-19,2026-03-31,Technical Issue,Low,Web Form,Resolved,1.0
+TKT000968,C00566,2024-09-07,2024-09-07,Performance,Critical,Chat,Resolved,5.0
+TKT000969,C00656,2026-07-23,2026-08-10,Billing,Medium,Phone,Closed,2.0
+TKT000970,C01259,2024-06-28,2024-06-28,Technical Issue,Low,Phone,Closed,
+TKT000971,C00340,2024-07-25,2024-07-29,Performance,Critical,Phone,Resolved,3.0
+TKT000972,C00230,2025-01-09,2025-01-27,Login & Access,Medium,Phone,Resolved,1.0
+TKT000973,C00889,2024-06-22,2024-07-09,Feature Request,Critical,Phone,Resolved,
+TKT000974,C01144,2024-09-28,2024-10-12,Login & Access,Critical,Chat,Closed,2.0
+TKT000975,C00420,2024-12-21,2024-12-22,Technical Issue,Critical,Email,Resolved,1.0
+TKT000976,C00412,2024-09-05,,Login & Access,High,Chat,Open,
+TKT000977,C00706,2024-08-13,2024-08-16,Billing,Low,Email,Resolved,
+TKT000978,C00007,2026-01-17,2026-01-31,Performance,Critical,Email,Resolved,1.0
+TKT000979,C00982,2024-09-19,,Technical Issue,Medium,Chat,Open,
+TKT000980,C00269,2025-05-26,,Login & Access,Critical,Email,Open,
+TKT000981,C00353,2024-12-13,2024-12-14,Technical Issue,Low,Web Form,Resolved,4.0
+TKT000982,C00133,2026-09-06,2026-09-20,Technical Issue,Medium,Web Form,Resolved,4.0
+TKT000983,C01238,2026-02-13,2026-02-25,Technical Issue,Critical,Web Form,Resolved,4.0
+TKT000984,C00483,2026-07-12,2026-07-18,Login & Access,High,Web Form,Resolved,
+TKT000985,C00290,2025-07-24,2025-08-09,Billing,High,Email,Resolved,5.0
+TKT000986,C00018,2025-11-21,2025-12-08,Account Management,Critical,Email,Resolved,
+TKT000987,C00676,2026-01-28,2026-02-03,Billing,Medium,Phone,Resolved,3.0
+TKT000988,C01170,2024-12-01,,Billing,Critical,Web Form,In Progress,
+TKT000989,C00849,2026-09-24,2026-10-10,Account Management,Critical,Phone,Resolved,5.0
+TKT000990,C00273,2026-10-09,2026-10-26,Login & Access,Critical,Web Form,Resolved,
+TKT000991,C00262,2025-02-07,2025-02-19,Technical Issue,Medium,Web Form,Resolved,
+TKT000992,C01116,2026-08-22,2026-08-24,Account Management,Critical,Email,Resolved,
+TKT000993,C00719,2026-09-04,2026-09-07,Account Management,Low,Chat,Resolved,1.0
+TKT000994,C00621,2025-02-11,,Technical Issue,Critical,Web Form,In Progress,
+TKT000995,C00634,2025-03-09,2025-03-12,Performance,High,Email,Resolved,5.0
+TKT000996,C01080,2024-11-07,2024-11-19,Technical Issue,Low,Email,Resolved,3.0
+TKT000997,C00106,2024-01-04,2024-01-21,Performance,Critical,Web Form,Closed,4.0
+TKT000998,C00325,2024-01-09,2024-01-20,Account Management,Low,Email,Resolved,4.0
+TKT000999,C00204,2024-01-04,2024-01-15,Billing,High,Phone,Resolved,2.0
+TKT001000,C00984,2026-04-18,2026-04-24,Feature Request,Low,Web Form,Resolved,5.0
+TKT001001,C00598,2026-09-20,2026-09-20,Feature Request,High,Chat,Resolved,5.0
+TKT001002,C00289,2025-05-16,,Billing,Medium,Email,In Progress,
+TKT001003,C00398,2025-04-05,2025-04-06,Technical Issue,Medium,Email,Resolved,2.0
+TKT001004,C00609,2026-05-27,2026-06-02,Billing,Critical,Email,Resolved,1.0
+TKT001005,C00027,2026-03-23,2026-04-03,Performance,High,Email,Resolved,5.0
+TKT001006,C00657,2026-11-26,2026-12-14,Performance,High,Web Form,Resolved,1.0
+TKT001007,C00493,2025-02-14,,Account Management,Critical,Phone,In Progress,
+TKT001008,C00220,2026-03-11,2026-03-28,Feature Request,Low,Chat,Resolved,
+TKT001009,C01255,2024-04-15,2024-05-02,Account Management,Medium,Email,Resolved,2.0
+TKT001010,C00203,2025-03-30,2025-04-02,Feature Request,Low,Chat,Resolved,
+TKT001011,C00830,2025-12-09,2025-12-19,Account Management,High,Chat,Resolved,
+TKT001012,C01228,2024-12-06,2024-12-14,Account Management,Medium,Phone,Resolved,4.0
+TKT001013,C00019,2024-08-03,2024-08-21,Account Management,Medium,Chat,Resolved,2.0
+TKT001014,C00883,2024-07-26,2024-07-27,Technical Issue,Critical,Web Form,Resolved,4.0
+TKT001015,C00981,2024-05-23,2024-06-02,Technical Issue,Critical,Web Form,Resolved,4.0
+TKT001016,C00730,2026-09-09,2026-09-12,Login & Access,Critical,Phone,Closed,4.0
+TKT001017,C00768,2026-11-15,2026-12-01,Technical Issue,High,Email,Resolved,
+TKT001018,C00281,2024-07-26,2024-08-13,Performance,Medium,Chat,Resolved,
+TKT001019,C00954,2024-04-07,2024-04-20,Account Management,Low,Email,Resolved,4.0
+TKT001020,C00749,2026-09-23,2026-10-03,Performance,Low,Chat,Resolved,2.0
+TKT001021,C00892,2025-12-06,,Technical Issue,High,Chat,Open,
+TKT001022,C01164,2025-09-01,2025-09-11,Performance,High,Email,Resolved,4.0
+TKT001023,C00079,2026-04-04,,Login & Access,Critical,Email,Open,
+TKT001024,C00690,2026-11-03,2026-11-10,Account Management,Low,Phone,Resolved,3.0
+TKT001025,C00129,2026-10-29,,Performance,Medium,Phone,Open,
+TKT001026,C00421,2026-06-12,,Performance,Critical,Phone,Open,
+TKT001027,C01137,2024-03-12,2024-03-24,Technical Issue,Medium,Web Form,Resolved,4.0
+TKT001028,C01016,2024-06-24,,Billing,Low,Chat,Open,
+TKT001029,C00100,2026-09-28,2026-10-02,Billing,Low,Phone,Resolved,
+TKT001030,C00888,2024-03-05,,Billing,Critical,Email,In Progress,
+TKT001031,C00818,2025-06-30,2025-07-09,Billing,Medium,Phone,Resolved,1.0
+TKT001032,C00145,2026-07-06,2026-07-22,Login & Access,Low,Web Form,Resolved,
+TKT001033,C00768,2024-03-01,2024-03-05,Account Management,Medium,Email,Resolved,4.0
+TKT001034,C00249,2026-03-07,2026-03-11,Login & Access,Medium,Chat,Resolved,2.0
+TKT001035,C00349,2024-04-22,2024-04-29,Login & Access,Low,Email,Resolved,2.0
+TKT001036,C00927,2024-12-03,,Performance,Low,Chat,Open,
+TKT001037,C00210,2026-07-13,2026-07-23,Performance,Medium,Web Form,Resolved,3.0
+TKT001038,C00003,2024-12-25,2025-01-03,Login & Access,Critical,Phone,Resolved,3.0
+TKT001039,C00870,2025-02-07,,Account Management,Low,Phone,In Progress,
+TKT001040,C00495,2025-04-08,2025-04-21,Technical Issue,Low,Web Form,Resolved,5.0
+TKT001041,C00903,2026-01-24,2026-02-07,Technical Issue,Medium,Email,Resolved,3.0
+TKT001042,C00803,2024-07-22,,Login & Access,Low,Chat,In Progress,
+TKT001043,C00938,2024-08-09,2024-08-27,Performance,High,Phone,Resolved,4.0
+TKT001044,C00066,2024-11-28,2024-12-07,Technical Issue,Low,Email,Resolved,3.0
+TKT001045,C00755,2026-08-28,2026-09-12,Performance,Critical,Web Form,Resolved,5.0
+TKT001046,C00580,2025-02-11,2025-02-17,Feature Request,Low,Phone,Resolved,2.0
+TKT001047,C00751,2025-11-21,2025-11-26,Login & Access,Low,Chat,Resolved,3.0
+TKT001048,C00617,2025-12-14,2026-01-01,Performance,High,Web Form,Resolved,1.0
+TKT001049,C00096,2025-11-27,2025-12-03,Performance,Medium,Web Form,Resolved,4.0
+TKT001050,C00559,2024-12-28,2025-01-14,Technical Issue,Critical,Chat,Resolved,3.0
+TKT001051,C00700,2024-02-22,2024-03-11,Account Management,Medium,Phone,Resolved,5.0
+TKT001052,C00676,2026-09-09,,Performance,Critical,Phone,In Progress,
+TKT001053,C00927,2026-04-23,,Technical Issue,Critical,Chat,In Progress,
+TKT001054,C01118,2025-06-15,2025-06-23,Performance,Critical,Email,Resolved,4.0
+TKT001055,C00138,2025-09-28,2025-10-05,Technical Issue,Medium,Phone,Resolved,5.0
+TKT001056,C00054,2026-04-14,2026-04-29,Performance,High,Phone,Resolved,
+TKT001057,C00518,2026-05-18,,Performance,Critical,Email,In Progress,
+TKT001058,C00919,2025-07-19,2025-07-29,Login & Access,Medium,Email,Resolved,
+TKT001059,C00921,2024-07-06,2024-07-19,Login & Access,Medium,Chat,Resolved,
+TKT001060,C00132,2026-06-16,2026-07-04,Billing,Critical,Web Form,Resolved,1.0
+TKT001061,C01119,2026-04-13,,Performance,High,Web Form,Open,
+TKT001062,C00636,2026-02-15,,Account Management,High,Chat,Open,
+TKT001063,C00154,2025-09-30,2025-10-17,Feature Request,Low,Phone,Resolved,3.0
+TKT001064,C00060,2024-11-20,2024-11-26,Feature Request,Low,Chat,Resolved,
+TKT001065,C00761,2026-11-22,2026-12-02,Technical Issue,High,Email,Resolved,
+TKT001066,C00844,2024-08-28,2024-09-15,Login & Access,High,Email,Resolved,
+TKT001067,C00182,2026-07-13,2026-07-24,Account Management,Medium,Phone,Resolved,3.0
+TKT001068,C00396,2026-09-09,2026-09-18,Billing,Low,Phone,Resolved,
+TKT001069,C00346,2026-11-03,,Login & Access,Critical,Chat,In Progress,
+TKT001070,C00415,2024-05-01,2024-05-08,Feature Request,High,Email,Resolved,
+TKT001071,C01022,2024-12-25,2025-01-09,Login & Access,Critical,Web Form,Closed,1.0
+TKT001072,C01127,2024-02-29,2024-02-29,Performance,Low,Email,Resolved,2.0
+TKT001073,C00730,2024-08-11,,Performance,Critical,Email,Open,
+TKT001074,C00601,2026-07-02,2026-07-20,Performance,Medium,Chat,Closed,
+TKT001075,C00044,2024-02-02,,Performance,High,Chat,In Progress,
+TKT001076,C00875,2025-02-24,2025-03-03,Feature Request,Low,Phone,Closed,2.0
+TKT001077,C00943,2026-06-12,,Billing,Critical,Chat,Open,
+TKT001078,C01017,2024-07-28,,Performance,Medium,Email,Open,
+TKT001079,C01122,2025-03-27,,Performance,Medium,Phone,In Progress,
+TKT001080,C00235,2024-12-22,2024-12-25,Feature Request,Medium,Email,Resolved,1.0
+TKT001081,C00677,2024-09-12,2024-09-12,Login & Access,Critical,Chat,Resolved,
+TKT001082,C00969,2026-09-11,2026-09-16,Billing,Low,Chat,Resolved,4.0
+TKT001083,C00241,2024-01-11,2024-01-21,Billing,Medium,Web Form,Resolved,5.0
+TKT001084,C00335,2026-05-26,2026-06-05,Account Management,Low,Phone,Resolved,4.0
+TKT001085,C00297,2026-01-03,2026-01-20,Performance,High,Chat,Resolved,5.0
+TKT001086,C00891,2026-08-24,,Billing,Critical,Web Form,In Progress,
+TKT001087,C00653,2025-03-07,,Feature Request,Medium,Chat,In Progress,
+TKT001088,C00747,2024-12-29,2025-01-07,Billing,Low,Phone,Resolved,
+TKT001089,C00948,2024-08-05,2024-08-12,Technical Issue,Low,Email,Resolved,1.0
+TKT001090,C00217,2024-06-09,,Technical Issue,Critical,Phone,Open,
+TKT001091,C01013,2024-03-12,2024-03-21,Performance,High,Web Form,Resolved,1.0
+TKT001092,C00938,2024-03-21,2024-03-26,Login & Access,High,Phone,Resolved,1.0
+TKT001093,C00804,2025-08-23,,Feature Request,Critical,Web Form,In Progress,
+TKT001094,C00217,2025-10-11,2025-10-20,Account Management,Critical,Web Form,Resolved,2.0
+TKT001095,C00263,2026-01-03,2026-01-19,Login & Access,Low,Email,Resolved,3.0
+TKT001096,C01033,2025-11-29,,Account Management,Low,Chat,In Progress,
+TKT001097,C00544,2025-05-15,2025-05-21,Billing,High,Email,Resolved,1.0
+TKT001098,C00008,2024-03-27,2024-04-07,Account Management,Medium,Phone,Resolved,4.0
+TKT001099,C00183,2026-08-18,2026-08-25,Billing,High,Chat,Resolved,
+TKT001100,C00931,2024-10-07,2024-10-18,Technical Issue,Critical,Email,Resolved,1.0
+TKT001101,C00254,2024-05-23,2024-05-27,Account Management,Critical,Phone,Resolved,1.0
+TKT001102,C00075,2026-03-07,,Login & Access,Medium,Chat,Open,
+TKT001103,C00081,2026-07-13,2026-07-24,Performance,High,Web Form,Resolved,
+TKT001104,C00262,2024-03-18,2024-03-22,Login & Access,High,Phone,Resolved,5.0
+TKT001105,C00197,2025-01-31,2025-02-17,Account Management,High,Phone,Resolved,
+TKT001106,C00986,2024-03-27,,Billing,Critical,Chat,Open,
+TKT001107,C00038,2025-01-09,2025-01-21,Billing,Low,Chat,Resolved,
+TKT001108,C01203,2025-06-06,,Performance,Critical,Web Form,In Progress,
+TKT001109,C00693,2026-11-09,2026-11-23,Technical Issue,Low,Email,Resolved,4.0
+TKT001110,C00645,2024-11-20,2024-12-03,Billing,Low,Web Form,Closed,5.0
+TKT001111,C01208,2026-05-12,2026-05-29,Feature Request,Medium,Phone,Resolved,
+TKT001112,C00461,2025-10-24,,Billing,Low,Email,Open,
+TKT001113,C00257,2025-04-13,2025-04-27,Billing,High,Web Form,Resolved,
+TKT001114,C00278,2024-04-12,,Technical Issue,Low,Chat,Open,
+TKT001115,C01161,2025-03-18,2025-04-05,Account Management,Low,Web Form,Resolved,5.0
+TKT001116,C00806,2025-05-26,2025-05-30,Billing,Low,Email,Resolved,
+TKT001117,C00571,2025-06-21,2025-06-27,Feature Request,High,Chat,Resolved,1.0
+TKT001118,C00989,2024-09-22,2024-09-30,Account Management,High,Web Form,Resolved,
+TKT001119,C00493,2025-08-21,2025-09-04,Feature Request,Low,Phone,Resolved,
+TKT001120,C00321,2025-12-20,2026-01-01,Technical Issue,Medium,Email,Resolved,
+TKT001121,C01013,2024-09-16,2024-09-22,Technical Issue,High,Web Form,Resolved,1.0
+TKT001122,C01165,2026-03-09,2026-03-18,Account Management,High,Web Form,Resolved,4.0
+TKT001123,C00227,2025-06-11,2025-06-23,Feature Request,Low,Phone,Closed,
+TKT001124,C00470,2025-01-20,,Technical Issue,Low,Chat,Open,
+TKT001125,C00452,2024-01-10,2024-01-27,Account Management,Medium,Web Form,Resolved,5.0
+TKT001126,C00233,2025-11-08,2025-11-17,Performance,High,Chat,Resolved,2.0
+TKT001127,C01130,2024-07-12,,Performance,Low,Phone,In Progress,
+TKT001128,C00818,2025-01-03,2025-01-08,Billing,Low,Web Form,Resolved,1.0
+TKT001129,C00258,2024-12-31,2025-01-14,Performance,Low,Web Form,Resolved,1.0
+TKT001130,C00586,2026-11-22,2026-12-07,Performance,Medium,Chat,Resolved,5.0
+TKT001131,C00998,2025-04-10,,Technical Issue,Low,Chat,Open,
+TKT001132,C00734,2025-03-06,2025-03-13,Feature Request,High,Phone,Closed,5.0
+TKT001133,C00013,2024-12-21,,Account Management,Critical,Phone,Open,
+TKT001134,C00853,2024-03-26,2024-03-28,Account Management,Low,Email,Resolved,4.0
+TKT001135,C00471,2025-08-10,2025-08-28,Login & Access,Low,Phone,Closed,5.0
+TKT001136,C00754,2025-02-05,2025-02-12,Billing,Critical,Phone,Resolved,
+TKT001137,C00116,2024-01-27,,Account Management,High,Web Form,In Progress,
+TKT001138,C00161,2025-06-12,2025-06-29,Performance,Low,Chat,Resolved,1.0
+TKT001139,C00561,2025-02-19,2025-02-26,Performance,Critical,Email,Resolved,5.0
+TKT001140,C00479,2025-05-31,2025-06-18,Login & Access,Medium,Web Form,Resolved,1.0
+TKT001141,C01022,2025-12-23,2025-12-31,Login & Access,High,Web Form,Resolved,4.0
+TKT001142,C00730,2025-01-08,,Performance,Medium,Email,Open,
+TKT001143,C00400,2025-03-08,,Account Management,Critical,Web Form,Open,
+TKT001144,C00015,2024-10-21,2024-10-24,Login & Access,Medium,Email,Resolved,3.0
+TKT001145,C00230,2024-07-16,,Feature Request,High,Web Form,Open,
+TKT001146,C00461,2024-09-12,2024-09-16,Technical Issue,Medium,Email,Resolved,5.0
+TKT001147,C00003,2024-04-11,2024-04-29,Account Management,High,Email,Resolved,2.0
+TKT001148,C00288,2025-07-06,,Account Management,Low,Chat,Open,
+TKT001149,C00140,2024-03-27,2024-03-27,Billing,Medium,Chat,Resolved,5.0
+TKT001150,C00764,2025-01-26,2025-01-29,Account Management,Low,Phone,Resolved,2.0
+TKT001151,C00949,2024-12-12,,Feature Request,Low,Email,In Progress,
+TKT001152,C00489,2024-07-30,,Account Management,High,Email,Open,
+TKT001153,C00394,2024-12-16,2024-12-16,Login & Access,Medium,Email,Resolved,
+TKT001154,C00451,2025-06-12,2025-06-28,Login & Access,High,Email,Resolved,3.0
+TKT001155,C00368,2025-08-01,2025-08-14,Login & Access,Low,Email,Resolved,1.0
+TKT001156,C00069,2025-05-16,2025-05-24,Account Management,Critical,Email,Resolved,1.0
+TKT001157,C00100,2025-08-28,2025-09-07,Technical Issue,Critical,Web Form,Resolved,1.0
+TKT001158,C00549,2026-09-10,2026-09-18,Performance,Medium,Web Form,Closed,3.0
+TKT001159,C00787,2024-08-25,2024-08-29,Account Management,High,Phone,Resolved,3.0
+TKT001160,C00763,2024-11-17,2024-12-01,Account Management,Low,Phone,Resolved,
+TKT001161,C01071,2026-11-25,2026-12-01,Billing,High,Web Form,Resolved,3.0
+TKT001162,C01215,2024-07-25,2024-07-29,Billing,Medium,Web Form,Resolved,5.0
+TKT001163,C01140,2025-07-03,2025-07-06,Performance,Critical,Email,Resolved,4.0
+TKT001164,C00151,2024-03-19,2024-04-05,Billing,Medium,Email,Resolved,3.0
+TKT001165,C01101,2024-04-30,2024-05-07,Account Management,Critical,Chat,Resolved,5.0
+TKT001166,C01003,2024-08-31,2024-09-18,Login & Access,Medium,Email,Resolved,2.0
+TKT001167,C00980,2026-01-24,2026-01-25,Performance,High,Chat,Resolved,2.0
+TKT001168,C00853,2024-01-17,2024-01-25,Feature Request,Critical,Web Form,Resolved,5.0
+TKT001169,C00489,2025-12-11,,Technical Issue,High,Web Form,In Progress,
+TKT001170,C00293,2025-04-23,2025-04-25,Account Management,Medium,Phone,Resolved,4.0
+TKT001171,C00201,2026-06-21,2026-06-27,Account Management,High,Email,Resolved,2.0
+TKT001172,C01200,2025-03-29,2025-04-06,Technical Issue,High,Email,Closed,2.0
+TKT001173,C00431,2025-04-15,2025-04-25,Feature Request,High,Email,Resolved,
+TKT001174,C01108,2024-09-11,2024-09-15,Billing,Medium,Web Form,Resolved,2.0
+TKT001175,C00084,2026-10-17,2026-10-29,Account Management,Low,Email,Resolved,5.0
+TKT001176,C00022,2026-08-09,2026-08-14,Technical Issue,Low,Web Form,Resolved,3.0
+TKT001177,C00412,2026-05-09,2026-05-16,Technical Issue,Medium,Chat,Resolved,5.0
+TKT001178,C00685,2024-08-28,2024-09-10,Account Management,Medium,Chat,Resolved,
+TKT001179,C00190,2026-06-28,,Login & Access,Medium,Email,In Progress,
+TKT001180,C00178,2026-09-26,2026-10-14,Performance,Low,Email,Resolved,5.0
+TKT001181,C00834,2025-10-21,2025-11-05,Login & Access,High,Email,Resolved,
+TKT001182,C01260,2026-08-21,2026-08-23,Login & Access,Medium,Web Form,Resolved,4.0
+TKT001183,C00465,2024-02-19,2024-03-01,Technical Issue,Low,Phone,Resolved,5.0
+TKT001184,C00259,2026-04-21,2026-04-25,Account Management,Low,Chat,Resolved,1.0
+TKT001185,C01208,2026-01-15,2026-01-31,Account Management,Low,Email,Resolved,3.0
+TKT001186,C00154,2026-05-13,2026-05-13,Feature Request,Medium,Phone,Resolved,
+TKT001187,C00821,2024-10-26,2024-11-12,Technical Issue,Critical,Web Form,Resolved,1.0
+TKT001188,C01111,2025-06-28,2025-06-29,Feature Request,Critical,Chat,Closed,1.0
+TKT001189,C00916,2025-09-26,2025-10-08,Technical Issue,Critical,Web Form,Resolved,1.0
+TKT001190,C00329,2026-04-23,2026-05-07,Login & Access,High,Web Form,Resolved,2.0
+TKT001191,C00804,2024-09-25,2024-10-11,Billing,Low,Chat,Resolved,2.0
+TKT001192,C00205,2026-10-07,,Login & Access,Low,Email,In Progress,
+TKT001193,C00274,2026-04-08,2026-04-12,Technical Issue,Medium,Phone,Resolved,3.0
+TKT001194,C01131,2025-08-15,2025-09-02,Account Management,Low,Phone,Resolved,
+TKT001195,C01021,2024-02-26,2024-03-01,Feature Request,High,Email,Resolved,
+TKT001196,C00774,2025-07-20,,Technical Issue,Medium,Web Form,Open,
+TKT001197,C01241,2026-02-08,2026-02-15,Feature Request,Medium,Web Form,Resolved,3.0
+TKT001198,C00176,2025-02-01,2025-02-10,Billing,Low,Web Form,Resolved,1.0
+TKT001199,C01084,2026-05-15,2026-05-31,Account Management,Low,Phone,Resolved,
+TKT001200,C01228,2025-12-13,,Performance,Low,Web Form,Open,
+TKT001201,C01045,2024-04-14,,Login & Access,Low,Phone,In Progress,
+TKT001202,C00081,2024-12-09,,Feature Request,Critical,Chat,Open,
+TKT001203,C01095,2026-03-13,2026-03-20,Login & Access,High,Chat,Closed,
+TKT001204,C00065,2024-01-19,,Feature Request,Low,Chat,In Progress,
+TKT001205,C00252,2025-08-01,,Billing,Critical,Phone,Open,
+TKT001206,C00558,2025-06-16,2025-06-23,Login & Access,High,Chat,Closed,
+TKT001207,C00617,2026-06-01,2026-06-02,Account Management,High,Phone,Resolved,
+TKT001208,C00025,2025-07-16,2025-07-22,Billing,Medium,Phone,Resolved,4.0
+TKT001209,C00813,2024-06-21,2024-06-29,Performance,High,Phone,Resolved,4.0
+TKT001210,C00486,2024-08-06,2024-08-10,Performance,Critical,Web Form,Resolved,3.0
+TKT001211,C00124,2024-07-27,2024-08-13,Technical Issue,High,Phone,Resolved,1.0
+TKT001212,C00446,2024-10-05,2024-10-07,Technical Issue,Critical,Phone,Resolved,
+TKT001213,C00230,2025-12-12,2025-12-26,Login & Access,Critical,Web Form,Resolved,5.0
+TKT001214,C00739,2026-08-07,2026-08-09,Performance,Medium,Email,Resolved,
+TKT001215,C00215,2025-04-05,,Account Management,Medium,Phone,In Progress,
+TKT001216,C00330,2024-10-20,2024-11-07,Technical Issue,Critical,Web Form,Closed,5.0
+TKT001217,C00199,2025-10-21,,Performance,Medium,Phone,In Progress,
+TKT001218,C00524,2026-02-06,2026-02-20,Account Management,Low,Chat,Closed,2.0
+TKT001219,C00884,2024-09-18,2024-10-02,Feature Request,Medium,Web Form,Closed,4.0
+TKT001220,C01178,2024-04-02,2024-04-12,Billing,Medium,Chat,Closed,3.0
+TKT001221,C00239,2026-06-18,2026-06-27,Feature Request,Medium,Chat,Resolved,
+TKT001222,C01084,2025-05-09,,Performance,Medium,Web Form,Open,
+TKT001223,C01184,2024-01-05,2024-01-20,Billing,High,Phone,Resolved,2.0
+TKT001224,C00193,2024-10-16,2024-10-30,Feature Request,Medium,Phone,Resolved,3.0
+TKT001225,C00371,2025-06-08,2025-06-20,Performance,Critical,Chat,Closed,
+TKT001226,C00296,2024-06-22,,Feature Request,Low,Chat,Open,
+TKT001227,C01029,2024-01-07,2024-01-07,Technical Issue,Critical,Phone,Resolved,4.0
+TKT001228,C00204,2024-06-21,2024-06-27,Technical Issue,Critical,Phone,Closed,2.0
+TKT001229,C00543,2026-08-20,2026-08-21,Login & Access,Medium,Email,Resolved,1.0
+TKT001230,C01026,2024-03-23,,Account Management,Critical,Email,Open,
+TKT001231,C00138,2025-07-06,,Feature Request,Medium,Phone,In Progress,
+TKT001232,C00926,2025-07-05,2025-07-08,Technical Issue,Critical,Chat,Resolved,2.0
+TKT001233,C00477,2024-04-09,2024-04-11,Performance,Medium,Email,Resolved,5.0
+TKT001234,C00293,2026-11-16,,Technical Issue,Low,Email,Open,
+TKT001235,C00734,2025-11-03,2025-11-14,Account Management,Low,Web Form,Resolved,4.0
+TKT001236,C00754,2025-06-27,2025-07-10,Technical Issue,Medium,Chat,Resolved,1.0
+TKT001237,C00215,2026-06-09,,Technical Issue,Low,Email,Open,
+TKT001238,C00778,2024-12-30,2025-01-06,Billing,Low,Chat,Resolved,
+TKT001239,C00930,2024-05-22,,Login & Access,Critical,Chat,In Progress,
+TKT001240,C00686,2025-05-15,2025-05-24,Feature Request,Critical,Phone,Resolved,2.0
+TKT001241,C00302,2024-04-26,2024-04-26,Technical Issue,Critical,Email,Resolved,
+TKT001242,C00457,2025-05-22,,Performance,Critical,Web Form,In Progress,
+TKT001243,C01252,2025-12-25,2026-01-11,Technical Issue,Medium,Chat,Resolved,4.0
+TKT001244,C01160,2026-02-02,2026-02-19,Performance,Low,Email,Resolved,
+TKT001245,C00535,2025-02-20,2025-02-25,Performance,Medium,Chat,Resolved,
+TKT001246,C01099,2026-10-24,2026-11-10,Feature Request,High,Chat,Resolved,2.0
+TKT001247,C00718,2024-11-01,2024-11-09,Performance,Critical,Chat,Resolved,3.0
+TKT001248,C01229,2026-11-10,,Feature Request,Critical,Email,Open,
+TKT001249,C00646,2026-02-10,2026-02-11,Billing,Low,Email,Resolved,
+TKT001250,C00476,2025-10-02,2025-10-06,Login & Access,Medium,Phone,Resolved,1.0
+TKT001251,C00047,2025-04-08,,Technical Issue,High,Chat,Open,
+TKT001252,C01020,2025-10-11,2025-10-13,Billing,Medium,Web Form,Resolved,4.0
+TKT001253,C01260,2026-02-11,2026-02-25,Billing,High,Email,Resolved,4.0
+TKT001254,C00375,2025-10-21,2025-10-25,Login & Access,Critical,Email,Closed,
+TKT001255,C01218,2025-02-19,2025-03-06,Login & Access,Critical,Chat,Resolved,2.0
+TKT001256,C01005,2024-01-20,2024-01-24,Billing,Medium,Chat,Resolved,3.0
+TKT001257,C01090,2024-05-08,,Account Management,Critical,Chat,Open,
+TKT001258,C00872,2025-02-19,2025-03-04,Performance,Medium,Phone,Resolved,3.0
+TKT001259,C00994,2026-08-03,2026-08-10,Feature Request,Medium,Chat,Resolved,
+TKT001260,C00581,2024-12-30,2025-01-03,Account Management,Critical,Web Form,Resolved,5.0
+TKT001261,C00001,2026-04-04,2026-04-14,Technical Issue,High,Phone,Resolved,2.0
+TKT001262,C00944,2025-02-23,2025-03-04,Feature Request,Medium,Web Form,Resolved,1.0
+TKT001263,C00681,2025-01-16,,Account Management,High,Phone,Open,
+TKT001264,C00083,2026-01-06,,Technical Issue,Low,Web Form,Open,
+TKT001265,C00417,2025-05-20,2025-06-01,Feature Request,Low,Email,Resolved,
+TKT001266,C00564,2024-10-04,2024-10-14,Feature Request,Critical,Chat,Resolved,3.0
+TKT001267,C00307,2024-09-02,,Feature Request,Medium,Chat,Open,
+TKT001268,C00436,2024-03-01,,Account Management,Low,Chat,Open,
+TKT001269,C00751,2026-01-24,2026-02-10,Billing,High,Chat,Resolved,4.0
+TKT001270,C00253,2024-12-10,2024-12-23,Feature Request,Critical,Web Form,Resolved,3.0
+TKT001271,C00119,2025-08-02,,Account Management,High,Phone,Open,
+TKT001272,C00507,2024-11-06,2024-11-13,Feature Request,High,Web Form,Resolved,3.0
+TKT001273,C00231,2026-02-01,,Login & Access,Low,Phone,Open,
+TKT001274,C01245,2026-10-13,2026-10-24,Login & Access,Low,Chat,Resolved,
+TKT001275,C00626,2025-12-19,2025-12-28,Login & Access,Medium,Chat,Resolved,
+TKT001276,C00645,2026-06-11,2026-06-22,Feature Request,Medium,Web Form,Resolved,
+TKT001277,C00382,2025-12-26,,Technical Issue,Critical,Phone,Open,
+TKT001278,C01102,2025-11-12,2025-11-24,Technical Issue,High,Web Form,Resolved,
+TKT001279,C00092,2026-11-08,2026-11-25,Feature Request,Low,Email,Resolved,3.0
+TKT001280,C00626,2025-12-21,,Account Management,Medium,Phone,In Progress,
+TKT001281,C00165,2026-03-19,,Feature Request,Critical,Phone,In Progress,
+TKT001282,C00548,2025-04-29,2025-04-29,Feature Request,High,Chat,Resolved,4.0
+TKT001283,C00513,2025-08-09,,Account Management,Critical,Web Form,Open,
+TKT001284,C00552,2025-11-29,2025-12-16,Billing,Critical,Web Form,Resolved,3.0
+TKT001285,C01052,2024-05-18,2024-05-31,Login & Access,High,Phone,Resolved,
+TKT001286,C01209,2024-11-04,2024-11-15,Performance,Low,Email,Resolved,5.0
+TKT001287,C00892,2024-06-19,2024-06-26,Login & Access,Medium,Chat,Closed,
+TKT001288,C00827,2026-03-01,2026-03-04,Technical Issue,Low,Email,Resolved,
+TKT001289,C00900,2024-05-29,2024-06-14,Account Management,Medium,Phone,Resolved,3.0
+TKT001290,C00221,2026-10-14,2026-10-26,Login & Access,Medium,Chat,Resolved,
+TKT001291,C00720,2026-02-24,2026-03-07,Performance,Medium,Email,Resolved,2.0
+TKT001292,C00748,2025-03-26,,Login & Access,Low,Chat,In Progress,
+TKT001293,C00361,2026-10-09,2026-10-24,Technical Issue,High,Phone,Resolved,
+TKT001294,C00821,2026-03-24,2026-03-31,Account Management,Critical,Email,Resolved,1.0
+TKT001295,C00686,2026-11-26,2026-12-14,Login & Access,Low,Web Form,Closed,2.0
+TKT001296,C00187,2025-01-21,2025-01-31,Performance,Critical,Phone,Resolved,5.0
+TKT001297,C00263,2025-03-19,,Login & Access,Critical,Web Form,In Progress,
+TKT001298,C00753,2025-03-03,2025-03-05,Feature Request,Low,Web Form,Resolved,
+TKT001299,C00972,2026-01-03,2026-01-11,Account Management,Medium,Web Form,Resolved,1.0
+TKT001300,C00008,2025-01-06,2025-01-07,Billing,Critical,Email,Resolved,1.0
+TKT001301,C00276,2025-10-14,2025-10-26,Technical Issue,Critical,Phone,Closed,2.0
+TKT001302,C00094,2026-04-18,,Technical Issue,Critical,Chat,Open,
+TKT001303,C00869,2024-01-21,,Feature Request,High,Web Form,In Progress,
+TKT001304,C00084,2026-06-20,2026-07-05,Technical Issue,Low,Email,Resolved,1.0
+TKT001305,C00090,2025-11-04,2025-11-06,Technical Issue,Critical,Web Form,Resolved,
+TKT001306,C00892,2024-08-06,2024-08-18,Feature Request,Medium,Chat,Resolved,
+TKT001307,C01144,2025-02-14,2025-02-25,Feature Request,High,Phone,Resolved,5.0
+TKT001308,C01103,2024-05-15,,Technical Issue,High,Phone,Open,
+TKT001309,C00688,2024-03-08,,Feature Request,Medium,Phone,In Progress,
+TKT001310,C00461,2024-01-10,,Feature Request,Critical,Chat,Open,
+TKT001311,C01148,2025-08-25,2025-08-25,Feature Request,Medium,Phone,Resolved,
+TKT001312,C00301,2025-07-14,,Feature Request,High,Email,Open,
+TKT001313,C00191,2026-09-28,,Billing,Medium,Chat,In Progress,
+TKT001314,C01115,2026-03-11,2026-03-12,Account Management,High,Chat,Resolved,
+TKT001315,C00718,2024-10-21,2024-10-25,Account Management,Low,Chat,Resolved,
+TKT001316,C00289,2024-05-12,2024-05-15,Account Management,Medium,Chat,Resolved,
+TKT001317,C00421,2024-12-03,2024-12-06,Login & Access,Critical,Email,Resolved,5.0
+TKT001318,C00010,2026-09-06,2026-09-16,Account Management,Low,Phone,Resolved,1.0
+TKT001319,C00932,2026-09-20,2026-09-28,Billing,Low,Phone,Resolved,1.0
+TKT001320,C00014,2026-10-15,2026-10-18,Feature Request,Medium,Chat,Resolved,2.0
+TKT001321,C00406,2026-05-19,2026-06-03,Technical Issue,Medium,Web Form,Resolved,
+TKT001322,C00507,2024-09-11,,Feature Request,Critical,Email,Open,
+TKT001323,C01126,2026-11-04,2026-11-20,Technical Issue,Medium,Email,Closed,5.0
+TKT001324,C00100,2025-12-25,2026-01-01,Account Management,Medium,Phone,Resolved,5.0
+TKT001325,C00150,2024-11-24,2024-12-07,Feature Request,High,Web Form,Resolved,2.0
+TKT001326,C00831,2024-10-15,2024-10-17,Login & Access,Low,Web Form,Resolved,5.0
+TKT001327,C00098,2026-10-06,2026-10-12,Billing,Low,Web Form,Resolved,4.0
+TKT001328,C00150,2026-09-30,2026-10-07,Performance,Medium,Web Form,Resolved,3.0
+TKT001329,C00011,2024-02-06,2024-02-21,Billing,Medium,Chat,Closed,5.0
+TKT001330,C00580,2024-01-15,,Account Management,Critical,Email,Open,
+TKT001331,C00859,2025-01-15,2025-01-23,Login & Access,High,Email,Resolved,4.0
+TKT001332,C00011,2024-10-30,2024-11-07,Feature Request,Critical,Chat,Resolved,
+TKT001333,C00836,2024-01-31,2024-02-13,Billing,Critical,Email,Resolved,1.0
+TKT001334,C00981,2024-09-30,2024-10-16,Account Management,Critical,Email,Resolved,
+TKT001335,C01116,2025-11-23,2025-11-24,Performance,Low,Email,Resolved,
+TKT001336,C00632,2024-04-13,,Billing,Low,Web Form,In Progress,
+TKT001337,C00182,2024-05-02,,Billing,Medium,Web Form,In Progress,
+TKT001338,C00899,2026-03-26,2026-04-12,Account Management,Medium,Chat,Resolved,1.0
+TKT001339,C00177,2024-02-01,,Billing,Medium,Email,Open,
+TKT001340,C00029,2025-05-10,2025-05-25,Billing,Medium,Chat,Resolved,3.0
+TKT001341,C00129,2025-11-03,2025-11-18,Billing,Critical,Chat,Closed,4.0
+TKT001342,C00480,2024-01-07,2024-01-12,Feature Request,Medium,Email,Resolved,5.0
+TKT001343,C00507,2024-08-13,,Technical Issue,Low,Web Form,Open,
+TKT001344,C00398,2024-02-18,2024-03-06,Performance,Low,Web Form,Resolved,3.0
+TKT001345,C00421,2024-03-24,,Performance,Medium,Web Form,Open,
+TKT001346,C00578,2025-10-07,2025-10-24,Feature Request,Medium,Phone,Resolved,3.0
+TKT001347,C00535,2024-03-17,2024-04-03,Account Management,Critical,Email,Resolved,3.0
+TKT001348,C01094,2025-05-26,,Account Management,Medium,Chat,Open,
+TKT001349,C00161,2026-11-08,2026-11-14,Technical Issue,High,Phone,Resolved,1.0
+TKT001350,C00011,2024-08-09,2024-08-22,Feature Request,Critical,Email,Resolved,1.0
+TKT001351,C00420,2025-03-27,2025-04-14,Performance,Low,Phone,Resolved,4.0
+TKT001352,C01081,2026-10-22,2026-11-01,Performance,High,Chat,Resolved,4.0
+TKT001353,C00207,2024-10-08,2024-10-10,Feature Request,Critical,Phone,Resolved,3.0
+TKT001354,C00014,2024-08-17,2024-08-25,Feature Request,Medium,Email,Resolved,1.0
+TKT001355,C00922,2026-10-07,,Technical Issue,Medium,Chat,Open,
+TKT001356,C00242,2024-12-08,2024-12-09,Account Management,Medium,Phone,Resolved,
+TKT001357,C00601,2026-11-01,2026-11-07,Technical Issue,Medium,Web Form,Resolved,4.0
+TKT001358,C00970,2024-03-28,2024-04-07,Account Management,Low,Email,Resolved,3.0
+TKT001359,C00660,2025-02-12,,Feature Request,Low,Chat,Open,
+TKT001360,C00066,2024-07-31,,Feature Request,Critical,Chat,In Progress,
+TKT001361,C00051,2026-10-27,2026-11-08,Account Management,Medium,Web Form,Resolved,3.0
+TKT001362,C00200,2026-02-18,2026-03-03,Billing,Medium,Web Form,Resolved,5.0
+TKT001363,C00100,2025-10-17,2025-10-23,Account Management,Medium,Chat,Resolved,3.0
+TKT001364,C00011,2026-03-18,2026-03-27,Feature Request,Medium,Chat,Resolved,4.0
+TKT001365,C00132,2026-03-10,2026-03-12,Account Management,High,Web Form,Resolved,
+TKT001366,C00855,2024-08-23,,Technical Issue,Medium,Chat,In Progress,
+TKT001367,C00857,2024-11-02,2024-11-05,Performance,Medium,Web Form,Resolved,
+TKT001368,C01105,2025-11-19,2025-11-27,Technical Issue,High,Phone,Resolved,5.0
+TKT001369,C00756,2025-01-05,,Technical Issue,High,Email,Open,
+TKT001370,C00782,2024-06-05,2024-06-17,Technical Issue,Critical,Chat,Resolved,
+TKT001371,C00482,2026-01-05,,Feature Request,High,Phone,Open,
+TKT001372,C00141,2025-06-28,2025-06-30,Technical Issue,Critical,Web Form,Resolved,2.0
+TKT001373,C00416,2025-03-04,2025-03-07,Account Management,Medium,Web Form,Resolved,4.0
+TKT001374,C01145,2024-10-24,2024-11-02,Login & Access,Medium,Web Form,Resolved,5.0
+TKT001375,C01196,2026-09-21,2026-09-27,Billing,Medium,Email,Resolved,2.0
+TKT001376,C00459,2025-04-22,2025-04-29,Feature Request,Medium,Chat,Resolved,2.0
+TKT001377,C00788,2024-07-01,2024-07-07,Login & Access,Medium,Email,Resolved,
+TKT001378,C00882,2024-08-27,,Technical Issue,Medium,Chat,Open,
+TKT001379,C00341,2025-12-07,2025-12-10,Account Management,High,Chat,Resolved,1.0
+TKT001380,C01117,2026-07-17,,Feature Request,Medium,Chat,In Progress,
+TKT001381,C00677,2025-02-17,,Billing,Critical,Web Form,In Progress,
+TKT001382,C00872,2024-01-02,2024-01-07,Performance,High,Chat,Resolved,4.0
+TKT001383,C00218,2024-06-10,2024-06-18,Billing,Critical,Email,Closed,5.0
+TKT001384,C00551,2026-02-15,2026-02-22,Technical Issue,Critical,Web Form,Resolved,2.0
+TKT001385,C00041,2026-01-28,2026-02-10,Performance,Low,Email,Closed,
+TKT001386,C00688,2024-08-22,2024-09-02,Performance,Medium,Phone,Resolved,1.0
+TKT001387,C01263,2024-05-06,2024-05-10,Technical Issue,High,Phone,Closed,5.0
+TKT001388,C00166,2025-09-28,2025-10-16,Billing,Critical,Email,Resolved,
+TKT001389,C00685,2025-05-02,2025-05-14,Technical Issue,Medium,Email,Closed,1.0
+TKT001390,C00933,2025-01-03,2025-01-09,Feature Request,Low,Email,Resolved,5.0
+TKT001391,C00309,2024-10-11,,Technical Issue,Medium,Chat,Open,
+TKT001392,C00570,2025-06-23,2025-06-23,Feature Request,Low,Chat,Resolved,1.0
+TKT001393,C00004,2024-01-20,2024-01-27,Feature Request,High,Chat,Resolved,5.0
+TKT001394,C01019,2024-10-21,2024-11-06,Account Management,Low,Phone,Resolved,
+TKT001395,C00799,2024-04-17,2024-04-20,Performance,High,Phone,Resolved,
+TKT001396,C00368,2024-02-23,2024-02-27,Performance,High,Web Form,Resolved,
+TKT001397,C00748,2024-09-19,2024-10-07,Billing,High,Web Form,Resolved,2.0
+TKT001398,C00990,2025-11-11,2025-11-25,Feature Request,Critical,Email,Resolved,2.0
+TKT001399,C00569,2025-06-10,2025-06-10,Feature Request,Critical,Phone,Resolved,5.0
+TKT001400,C01050,2024-07-12,2024-07-12,Technical Issue,Low,Web Form,Resolved,2.0
+TKT001401,C00223,2026-11-23,2026-11-24,Performance,High,Email,Closed,2.0
+TKT001402,C00880,2025-06-19,,Login & Access,High,Web Form,In Progress,
+TKT001403,C00671,2025-03-24,2025-04-11,Feature Request,Low,Chat,Resolved,1.0
+TKT001404,C00951,2025-02-26,,Billing,Low,Chat,In Progress,
+TKT001405,C00761,2024-09-11,2024-09-25,Technical Issue,High,Chat,Resolved,
+TKT001406,C00965,2026-10-06,,Performance,Low,Chat,In Progress,
+TKT001407,C00633,2024-09-24,2024-10-10,Login & Access,High,Phone,Resolved,3.0
+TKT001408,C00722,2026-01-10,2026-01-12,Billing,Low,Web Form,Resolved,5.0
+TKT001409,C00768,2025-07-21,,Account Management,Critical,Email,Open,
+TKT001410,C01185,2026-10-31,2026-11-15,Technical Issue,Medium,Email,Resolved,5.0
+TKT001411,C01181,2024-02-09,2024-02-16,Technical Issue,Low,Chat,Resolved,4.0
+TKT001412,C00502,2025-04-22,2025-04-28,Feature Request,Low,Chat,Resolved,2.0
+TKT001413,C00475,2024-12-08,2024-12-18,Technical Issue,Low,Phone,Closed,
+TKT001414,C01242,2024-05-21,2024-06-07,Billing,High,Phone,Resolved,5.0
+TKT001415,C01044,2024-11-17,2024-11-17,Performance,Critical,Email,Closed,
+TKT001416,C00790,2025-09-03,,Performance,Medium,Web Form,In Progress,
+TKT001417,C00981,2024-10-23,2024-10-31,Technical Issue,Low,Phone,Resolved,4.0
+TKT001418,C00209,2025-01-04,,Billing,Medium,Chat,Open,
+TKT001419,C01159,2025-12-06,2025-12-20,Performance,Medium,Web Form,Resolved,
+TKT001420,C00683,2025-11-16,2025-11-21,Performance,Critical,Web Form,Resolved,4.0
+TKT001421,C00236,2026-04-16,2026-05-02,Account Management,High,Email,Resolved,1.0
+TKT001422,C00963,2024-10-15,,Feature Request,High,Phone,In Progress,
+TKT001423,C00711,2024-06-13,2024-06-15,Performance,Medium,Email,Resolved,3.0
+TKT001424,C00403,2025-05-05,2025-05-22,Account Management,Low,Email,Resolved,2.0
+TKT001425,C00962,2024-05-24,2024-05-30,Login & Access,High,Phone,Resolved,1.0
+TKT001426,C00617,2024-08-09,2024-08-16,Account Management,Low,Web Form,Closed,5.0
+TKT001427,C00208,2025-07-09,,Login & Access,Medium,Email,In Progress,
+TKT001428,C00395,2026-07-23,,Technical Issue,High,Phone,Open,
+TKT001429,C01038,2024-10-21,2024-11-04,Performance,Low,Web Form,Resolved,
+TKT001430,C00450,2025-06-13,2025-06-20,Feature Request,Medium,Chat,Resolved,2.0
+TKT001431,C00259,2024-03-11,,Account Management,Low,Web Form,In Progress,
+TKT001432,C00781,2026-07-06,2026-07-16,Performance,High,Email,Resolved,3.0
+TKT001433,C00902,2024-12-04,2024-12-05,Login & Access,Low,Phone,Resolved,2.0
+TKT001434,C00730,2026-03-20,2026-04-03,Login & Access,Critical,Phone,Resolved,
+TKT001435,C00053,2026-06-10,,Feature Request,Critical,Chat,Open,
+TKT001436,C00897,2026-07-28,2026-08-10,Technical Issue,High,Web Form,Resolved,3.0
+TKT001437,C01146,2024-09-18,2024-09-23,Billing,Low,Phone,Resolved,3.0
+TKT001438,C00433,2025-05-29,,Performance,Critical,Phone,Open,
+TKT001439,C00734,2026-04-22,,Account Management,Critical,Email,Open,
+TKT001440,C00004,2025-09-02,2025-09-10,Account Management,Critical,Email,Resolved,5.0
+TKT001441,C00492,2025-04-05,,Billing,Low,Phone,Open,
+TKT001442,C00066,2025-07-12,,Login & Access,Low,Web Form,Open,
+TKT001443,C00985,2025-04-13,2025-04-19,Performance,High,Chat,Closed,2.0
+TKT001444,C00029,2025-03-03,2025-03-17,Login & Access,Medium,Email,Resolved,1.0
+TKT001445,C00141,2026-05-25,2026-06-04,Feature Request,Medium,Phone,Resolved,4.0
+TKT001446,C01004,2026-10-11,2026-10-17,Performance,Low,Chat,Resolved,5.0
+TKT001447,C00581,2024-09-01,2024-09-06,Billing,Critical,Phone,Resolved,4.0
+TKT001448,C00981,2024-05-27,2024-06-01,Account Management,High,Phone,Resolved,
+TKT001449,C00411,2024-10-01,2024-10-12,Account Management,Critical,Chat,Resolved,
+TKT001450,C00146,2026-08-23,2026-08-28,Feature Request,Low,Email,Resolved,4.0
+TKT001451,C00147,2025-08-28,2025-09-01,Technical Issue,Medium,Phone,Resolved,1.0
+TKT001452,C00008,2026-06-24,2026-07-04,Login & Access,Low,Phone,Resolved,4.0
+TKT001453,C00159,2026-05-02,2026-05-08,Login & Access,Medium,Phone,Resolved,
+TKT001454,C00671,2025-06-14,2025-06-23,Feature Request,Low,Phone,Resolved,1.0
+TKT001455,C00370,2026-10-10,2026-10-10,Login & Access,Critical,Chat,Resolved,1.0
+TKT001456,C00138,2024-10-19,2024-10-25,Performance,Medium,Email,Resolved,
+TKT001457,C01205,2025-05-20,2025-06-03,Account Management,Low,Chat,Resolved,2.0
+TKT001458,C00262,2024-10-18,,Account Management,Critical,Chat,Open,
+TKT001459,C00305,2024-11-24,2024-11-25,Technical Issue,Low,Email,Resolved,1.0
+TKT001460,C00017,2024-11-18,2024-11-29,Technical Issue,Low,Phone,Resolved,3.0
+TKT001461,C00781,2026-10-12,,Feature Request,Low,Web Form,In Progress,
+TKT001462,C00527,2026-09-09,2026-09-19,Account Management,Medium,Phone,Resolved,2.0
+TKT001463,C00355,2026-02-08,,Login & Access,Low,Email,In Progress,
+TKT001464,C01031,2026-09-10,,Account Management,Low,Web Form,Open,
+TKT001465,C00616,2025-01-14,2025-01-29,Technical Issue,High,Web Form,Closed,3.0
+TKT001466,C00510,2026-03-19,2026-04-04,Billing,Medium,Email,Resolved,
+TKT001467,C00039,2026-05-13,2026-05-15,Performance,Low,Web Form,Resolved,2.0
+TKT001468,C00802,2024-12-01,2024-12-19,Feature Request,Medium,Phone,Resolved,1.0
+TKT001469,C00988,2024-01-12,2024-01-19,Technical Issue,High,Chat,Resolved,4.0
+TKT001470,C01014,2026-09-02,,Login & Access,Medium,Web Form,Open,
+TKT001471,C00562,2025-02-10,2025-02-24,Technical Issue,Medium,Web Form,Resolved,1.0
+TKT001472,C00693,2025-05-06,2025-05-13,Feature Request,Medium,Web Form,Closed,3.0
+TKT001473,C00245,2024-04-06,2024-04-06,Login & Access,High,Email,Resolved,5.0
+TKT001474,C00777,2025-09-22,2025-10-03,Billing,Critical,Chat,Resolved,1.0
+TKT001475,C01104,2025-12-18,2025-12-29,Technical Issue,Low,Web Form,Resolved,1.0
+TKT001476,C00723,2024-04-05,2024-04-15,Performance,High,Chat,Resolved,
+TKT001477,C01132,2026-06-08,2026-06-09,Login & Access,Critical,Chat,Resolved,5.0
+TKT001478,C00721,2026-11-23,2026-12-02,Account Management,High,Web Form,Resolved,
+TKT001479,C00857,2026-04-27,2026-05-02,Technical Issue,Low,Phone,Resolved,3.0
+TKT001480,C01025,2024-03-11,2024-03-17,Feature Request,Critical,Phone,Resolved,4.0
+TKT001481,C00056,2026-09-16,2026-09-25,Login & Access,Medium,Chat,Resolved,2.0
+TKT001482,C00575,2025-03-19,2025-04-02,Technical Issue,High,Phone,Resolved,1.0
+TKT001483,C00729,2025-08-25,,Billing,Medium,Web Form,Open,
+TKT001484,C00571,2025-01-15,2025-01-16,Performance,Medium,Email,Closed,2.0
+TKT001485,C00079,2026-11-16,,Performance,High,Chat,Open,
+TKT001486,C01103,2025-05-12,2025-05-14,Performance,Medium,Chat,Resolved,
+TKT001487,C00164,2025-05-16,2025-06-03,Billing,Critical,Phone,Resolved,1.0
+TKT001488,C00383,2026-09-13,2026-09-25,Account Management,High,Web Form,Resolved,2.0
+TKT001489,C01036,2024-09-07,,Login & Access,Critical,Phone,Open,
+TKT001490,C01242,2025-05-29,2025-05-31,Performance,Medium,Web Form,Resolved,4.0
+TKT001491,C00074,2026-11-14,2026-11-20,Login & Access,Low,Chat,Resolved,
+TKT001492,C01160,2024-11-28,,Technical Issue,Low,Email,Open,
+TKT001493,C00942,2026-10-30,2026-11-12,Account Management,High,Web Form,Resolved,
+TKT001494,C00209,2026-06-24,,Account Management,Medium,Chat,Open,
+TKT001495,C00345,2026-10-11,2026-10-28,Performance,Critical,Web Form,Resolved,2.0
+TKT001496,C00561,2024-06-20,2024-07-04,Billing,Critical,Web Form,Resolved,2.0
+TKT001497,C00016,2026-02-09,2026-02-22,Login & Access,Low,Phone,Resolved,1.0
+TKT001498,C01045,2025-10-05,2025-10-16,Technical Issue,Low,Email,Resolved,
+TKT001499,C00323,2025-10-01,2025-10-12,Billing,Low,Web Form,Resolved,3.0
+TKT001500,C00328,2024-06-28,2024-07-13,Account Management,Low,Email,Resolved,3.0
+TKT001501,C01252,2026-03-02,2026-03-14,Performance,Low,Phone,Resolved,
+TKT001502,C00727,2026-05-06,2026-05-09,Technical Issue,High,Web Form,Resolved,4.0
+TKT001503,C00511,2024-05-20,2024-06-02,Account Management,High,Web Form,Resolved,
+TKT001504,C00034,2024-07-29,2024-08-09,Account Management,Medium,Chat,Resolved,1.0
+TKT001505,C00915,2025-05-05,2025-05-10,Feature Request,Medium,Phone,Resolved,
+TKT001506,C00405,2024-11-25,2024-12-05,Account Management,Medium,Email,Resolved,5.0
+TKT001507,C00900,2025-03-07,2025-03-08,Billing,Low,Email,Closed,5.0
+TKT001508,C00460,2025-09-10,,Account Management,Low,Email,In Progress,
+TKT001509,C00469,2026-04-27,2026-04-29,Login & Access,High,Chat,Resolved,3.0
+TKT001510,C00878,2024-04-25,2024-05-10,Performance,Low,Phone,Resolved,4.0
+TKT001511,C00178,2024-05-11,2024-05-18,Performance,Low,Phone,Resolved,1.0
+TKT001512,C00474,2025-05-27,2025-06-08,Account Management,Low,Chat,Resolved,3.0
+TKT001513,C00191,2026-05-06,,Account Management,Low,Chat,In Progress,
+TKT001514,C01124,2026-04-13,2026-04-21,Account Management,Low,Chat,Closed,
+TKT001515,C00623,2026-11-23,2026-12-01,Feature Request,High,Phone,Resolved,3.0
+TKT001516,C00943,2025-05-07,2025-05-23,Performance,Medium,Phone,Resolved,1.0
+TKT001517,C00624,2025-06-18,2025-07-05,Account Management,Low,Web Form,Resolved,4.0
+TKT001518,C00899,2025-12-16,2025-12-26,Feature Request,Critical,Phone,Resolved,4.0
+TKT001519,C00284,2024-03-04,,Account Management,Low,Email,In Progress,
+TKT001520,C00759,2025-08-18,2025-08-26,Billing,High,Web Form,Resolved,3.0
+TKT001521,C00764,2026-01-17,,Billing,Critical,Email,Open,
+TKT001522,C01007,2024-07-11,2024-07-15,Performance,Low,Chat,Resolved,2.0
+TKT001523,C00042,2024-03-21,2024-03-24,Login & Access,Medium,Web Form,Resolved,
+TKT001524,C00911,2026-09-20,,Technical Issue,Medium,Web Form,Open,
+TKT001525,C01087,2025-12-25,2025-12-29,Feature Request,Medium,Chat,Resolved,4.0
+TKT001526,C00549,2026-11-09,,Performance,Low,Chat,Open,
+TKT001527,C00783,2024-11-14,2024-11-16,Account Management,Medium,Phone,Resolved,5.0
+TKT001528,C00057,2026-09-01,2026-09-14,Performance,Medium,Web Form,Resolved,3.0
+TKT001529,C00483,2026-05-09,2026-05-26,Account Management,High,Phone,Resolved,
+TKT001530,C00876,2026-08-29,2026-09-10,Account Management,Low,Web Form,Resolved,1.0
+TKT001531,C00565,2026-08-27,,Technical Issue,High,Chat,In Progress,
+TKT001532,C00261,2024-06-14,,Billing,High,Phone,Open,
+TKT001533,C00058,2024-04-07,2024-04-07,Performance,High,Email,Resolved,4.0
+TKT001534,C00529,2024-08-18,,Account Management,High,Chat,In Progress,
+TKT001535,C00880,2024-04-15,2024-05-02,Account Management,Critical,Phone,Resolved,
+TKT001536,C00481,2025-05-02,,Login & Access,Critical,Phone,In Progress,
+TKT001537,C00498,2024-11-29,2024-12-08,Account Management,Low,Email,Resolved,
+TKT001538,C00932,2025-03-05,2025-03-15,Login & Access,Critical,Email,Resolved,
+TKT001539,C00607,2024-05-02,2024-05-15,Account Management,Medium,Chat,Resolved,2.0
+TKT001540,C00495,2025-01-15,,Feature Request,Critical,Phone,In Progress,
+TKT001541,C00826,2024-11-18,2024-11-23,Account Management,High,Phone,Resolved,5.0
+TKT001542,C00667,2024-04-21,2024-05-08,Performance,Low,Chat,Resolved,3.0
+TKT001543,C00830,2026-01-13,2026-01-28,Billing,Medium,Email,Resolved,4.0
+TKT001544,C00613,2025-03-10,2025-03-15,Performance,Medium,Email,Resolved,5.0
+TKT001545,C00787,2026-03-02,2026-03-15,Technical Issue,Medium,Email,Resolved,
+TKT001546,C00272,2026-07-02,2026-07-19,Technical Issue,Low,Chat,Resolved,3.0
+TKT001547,C00558,2024-08-16,2024-08-19,Feature Request,Critical,Email,Resolved,2.0
+TKT001548,C00528,2026-01-11,,Feature Request,High,Chat,Open,
+TKT001549,C01014,2025-05-17,2025-05-19,Feature Request,High,Web Form,Resolved,4.0
+TKT001550,C00628,2024-11-29,2024-12-16,Performance,High,Email,Resolved,3.0
+TKT001551,C00609,2026-02-18,,Technical Issue,High,Phone,Open,
+TKT001552,C00810,2025-12-28,2026-01-13,Feature Request,Medium,Email,Resolved,
+TKT001553,C00802,2024-08-13,2024-08-23,Performance,Critical,Phone,Resolved,2.0
+TKT001554,C00305,2025-12-21,2025-12-31,Performance,High,Chat,Resolved,
+TKT001555,C00401,2026-08-31,2026-09-17,Performance,Low,Web Form,Resolved,
+TKT001556,C00903,2024-01-13,,Feature Request,Low,Phone,Open,
+TKT001557,C00461,2025-08-26,,Billing,Critical,Chat,In Progress,
+TKT001558,C01166,2026-04-21,2026-05-05,Technical Issue,Low,Phone,Resolved,
+TKT001559,C00531,2025-01-31,,Feature Request,Critical,Chat,In Progress,
+TKT001560,C00946,2026-08-13,2026-08-29,Login & Access,Low,Chat,Resolved,4.0
+TKT001561,C00301,2024-11-27,2024-12-01,Account Management,Low,Chat,Resolved,4.0
+TKT001562,C00296,2024-11-19,2024-11-21,Account Management,Medium,Chat,Resolved,1.0
+TKT001563,C00597,2025-11-27,2025-12-09,Feature Request,Medium,Phone,Closed,3.0
+TKT001564,C00065,2026-07-21,2026-07-30,Login & Access,High,Web Form,Resolved,4.0
+TKT001565,C00703,2025-12-28,2026-01-03,Billing,Critical,Phone,Resolved,1.0
+TKT001566,C01148,2026-06-15,,Technical Issue,Low,Email,In Progress,
+TKT001567,C00205,2025-08-21,2025-08-26,Technical Issue,Critical,Phone,Resolved,2.0
+TKT001568,C00653,2024-03-13,2024-03-24,Login & Access,Low,Chat,Resolved,2.0
+TKT001569,C00065,2024-08-01,2024-08-06,Billing,Critical,Chat,Resolved,3.0
+TKT001570,C01171,2025-02-06,2025-02-22,Technical Issue,Critical,Phone,Resolved,
+TKT001571,C00196,2025-12-05,,Technical Issue,Medium,Web Form,Open,
+TKT001572,C00102,2026-09-12,2026-09-12,Technical Issue,Critical,Chat,Resolved,2.0
+TKT001573,C00334,2025-06-28,,Account Management,High,Web Form,Open,
+TKT001574,C00310,2026-02-22,2026-02-22,Performance,High,Email,Resolved,1.0
+TKT001575,C00758,2025-05-22,2025-06-02,Login & Access,High,Chat,Resolved,2.0
+TKT001576,C00824,2024-12-27,,Performance,Medium,Email,In Progress,
+TKT001577,C01201,2025-03-09,2025-03-11,Billing,Low,Phone,Resolved,3.0
+TKT001578,C01086,2026-10-02,2026-10-10,Account Management,Low,Web Form,Resolved,2.0
+TKT001579,C00548,2025-05-02,2025-05-18,Performance,Medium,Web Form,Resolved,
+TKT001580,C00650,2026-02-22,2026-02-28,Account Management,Medium,Chat,Resolved,1.0
+TKT001581,C00001,2024-05-16,2024-05-17,Performance,High,Email,Resolved,
+TKT001582,C00279,2024-07-05,2024-07-18,Account Management,High,Chat,Resolved,
+TKT001583,C00205,2025-09-24,2025-10-05,Technical Issue,High,Chat,Resolved,1.0
+TKT001584,C00320,2026-04-13,2026-05-01,Performance,Low,Web Form,Resolved,
+TKT001585,C00345,2026-04-27,2026-05-07,Performance,Medium,Chat,Resolved,
+TKT001586,C00839,2025-11-06,2025-11-07,Performance,Medium,Phone,Resolved,
+TKT001587,C01059,2024-10-22,2024-10-25,Login & Access,Critical,Web Form,Resolved,5.0
+TKT001588,C00113,2026-10-09,,Technical Issue,Critical,Chat,In Progress,
+TKT001589,C01237,2026-09-22,2026-10-01,Billing,Medium,Email,Resolved,1.0
+TKT001590,C00890,2024-05-09,2024-05-21,Performance,Critical,Phone,Resolved,1.0
+TKT001591,C00704,2026-11-13,,Login & Access,Low,Web Form,Open,
+TKT001592,C01174,2025-07-14,2025-07-19,Account Management,Low,Chat,Resolved,1.0
+TKT001593,C00521,2024-05-10,2024-05-20,Feature Request,Low,Email,Closed,5.0
+TKT001594,C00351,2025-03-23,2025-04-05,Performance,High,Phone,Resolved,2.0
+TKT001595,C00266,2026-07-10,,Feature Request,Low,Email,In Progress,
+TKT001596,C00809,2025-11-03,,Performance,Critical,Chat,In Progress,
+TKT001597,C01065,2024-04-26,,Billing,Medium,Chat,In Progress,
+TKT001598,C00602,2025-08-24,,Performance,Medium,Chat,Open,
+TKT001599,C00407,2025-02-14,,Login & Access,Medium,Web Form,In Progress,
+TKT001600,C00538,2025-04-27,2025-05-10,Billing,Medium,Chat,Resolved,1.0
+TKT001601,C00370,2025-10-28,2025-11-06,Performance,Medium,Web Form,Resolved,5.0
+TKT001602,C01088,2025-07-21,2025-07-23,Feature Request,High,Email,Resolved,
+TKT001603,C00804,2024-05-31,2024-06-08,Login & Access,Low,Email,Resolved,
+TKT001604,C00724,2025-11-25,2025-12-09,Feature Request,High,Web Form,Closed,
+TKT001605,C00683,2024-10-18,,Login & Access,Low,Phone,In Progress,
+TKT001606,C00891,2026-01-31,2026-02-02,Technical Issue,Medium,Chat,Resolved,5.0
+TKT001607,C01108,2024-07-26,2024-08-02,Feature Request,Critical,Chat,Resolved,2.0
+TKT001608,C00468,2025-01-21,2025-01-25,Performance,Medium,Phone,Resolved,2.0
+TKT001609,C00783,2024-11-17,2024-12-04,Billing,Low,Email,Resolved,1.0
+TKT001610,C00966,2024-07-20,,Account Management,Low,Web Form,Open,
+TKT001611,C00050,2026-09-14,2026-09-21,Feature Request,Critical,Email,Resolved,
+TKT001612,C00272,2026-09-22,2026-10-07,Feature Request,Critical,Phone,Resolved,
+TKT001613,C00102,2025-11-10,2025-11-25,Performance,Medium,Phone,Resolved,3.0
+TKT001614,C00267,2026-09-29,2026-09-29,Feature Request,Medium,Phone,Resolved,2.0
+TKT001615,C00402,2025-01-08,2025-01-25,Login & Access,Critical,Email,Resolved,3.0
+TKT001616,C00195,2026-02-26,,Feature Request,Low,Chat,In Progress,
+TKT001617,C01177,2025-12-13,2025-12-29,Technical Issue,High,Chat,Resolved,2.0
+TKT001618,C00421,2026-05-21,2026-05-21,Technical Issue,Low,Email,Resolved,5.0
+TKT001619,C00371,2026-06-22,2026-06-28,Login & Access,Low,Phone,Resolved,5.0
+TKT001620,C00784,2024-10-30,2024-10-31,Account Management,Low,Phone,Resolved,2.0
+TKT001621,C00405,2024-02-10,2024-02-22,Technical Issue,Low,Web Form,Closed,
+TKT001622,C00934,2024-05-09,2024-05-09,Technical Issue,Low,Phone,Resolved,
+TKT001623,C00742,2024-06-08,2024-06-26,Feature Request,Critical,Web Form,Resolved,1.0
+TKT001624,C01255,2026-02-16,2026-02-23,Performance,High,Web Form,Resolved,2.0
+TKT001625,C00342,2024-10-25,,Account Management,Medium,Chat,Open,
+TKT001626,C00993,2024-05-11,2024-05-12,Billing,Medium,Phone,Resolved,4.0
+TKT001627,C01222,2024-11-29,,Login & Access,Medium,Email,In Progress,
+TKT001628,C01067,2024-03-03,2024-03-07,Account Management,Low,Web Form,Resolved,1.0
+TKT001629,C00166,2025-05-27,2025-06-13,Login & Access,Critical,Web Form,Closed,
+TKT001630,C00045,2026-05-23,2026-05-28,Performance,Low,Phone,Resolved,3.0
+TKT001631,C00832,2026-10-26,2026-10-26,Login & Access,Critical,Phone,Resolved,5.0
+TKT001632,C00328,2025-02-26,2025-03-10,Login & Access,Critical,Chat,Resolved,3.0
+TKT001633,C01162,2026-02-08,2026-02-23,Login & Access,Medium,Phone,Resolved,5.0
+TKT001634,C00729,2025-01-08,2025-01-13,Feature Request,High,Email,Resolved,
+TKT001635,C00317,2025-10-07,2025-10-08,Feature Request,Low,Email,Resolved,
+TKT001636,C01221,2026-10-17,2026-10-25,Feature Request,Medium,Web Form,Resolved,1.0
+TKT001637,C00301,2026-10-27,,Login & Access,Medium,Chat,In Progress,
+TKT001638,C00620,2025-01-29,2025-01-30,Feature Request,Low,Web Form,Resolved,3.0
+TKT001639,C00708,2026-10-17,2026-10-29,Account Management,Critical,Email,Resolved,
+TKT001640,C00916,2026-04-30,,Billing,High,Chat,Open,
+TKT001641,C01252,2024-07-19,,Technical Issue,Medium,Phone,In Progress,
+TKT001642,C00874,2026-10-16,,Login & Access,Low,Web Form,Open,
+TKT001643,C01187,2025-08-10,2025-08-20,Login & Access,High,Web Form,Resolved,3.0
+TKT001644,C01255,2024-11-06,,Technical Issue,Low,Phone,Open,
+TKT001645,C00156,2024-05-09,2024-05-17,Account Management,Critical,Phone,Closed,4.0
+TKT001646,C01181,2026-01-07,2026-01-21,Performance,Medium,Web Form,Resolved,2.0
+TKT001647,C01081,2024-05-24,2024-05-26,Billing,Low,Phone,Resolved,
+TKT001648,C00247,2026-11-19,,Billing,Critical,Chat,In Progress,
+TKT001649,C00666,2024-03-06,2024-03-21,Performance,Critical,Web Form,Resolved,5.0
+TKT001650,C01064,2026-06-08,2026-06-19,Performance,High,Phone,Resolved,2.0
+TKT001651,C00690,2026-09-26,2026-10-06,Technical Issue,Medium,Chat,Resolved,5.0
+TKT001652,C00020,2025-01-20,2025-02-02,Feature Request,Medium,Web Form,Resolved,1.0
+TKT001653,C01126,2024-12-28,2025-01-06,Technical Issue,Critical,Chat,Resolved,1.0
+TKT001654,C00613,2026-04-10,2026-04-13,Technical Issue,Critical,Chat,Resolved,4.0
+TKT001655,C00069,2025-02-17,,Technical Issue,Low,Web Form,Open,
+TKT001656,C00997,2024-05-10,2024-05-21,Feature Request,Medium,Chat,Closed,2.0
+TKT001657,C00855,2024-08-02,2024-08-10,Billing,Medium,Chat,Resolved,1.0
+TKT001658,C00888,2025-02-12,2025-02-18,Login & Access,Medium,Web Form,Resolved,3.0
+TKT001659,C00106,2026-05-12,2026-05-20,Performance,Medium,Chat,Resolved,
+TKT001660,C00822,2025-12-06,2025-12-12,Account Management,Low,Chat,Resolved,2.0
+TKT001661,C01224,2026-03-31,,Performance,Low,Phone,In Progress,
+TKT001662,C00883,2025-01-12,2025-01-19,Technical Issue,Critical,Chat,Closed,5.0
+TKT001663,C00225,2026-04-29,,Account Management,High,Phone,Open,
+TKT001664,C00653,2026-03-19,2026-03-19,Performance,Medium,Chat,Resolved,
+TKT001665,C00589,2026-11-13,2026-11-21,Technical Issue,High,Email,Resolved,3.0
+TKT001666,C00053,2025-11-25,2025-12-01,Login & Access,Critical,Chat,Closed,
+TKT001667,C00984,2025-10-26,2025-10-26,Account Management,High,Email,Resolved,4.0

@@ -1,0 +1,1265 @@
+﻿Customer_ID,Age,City,Region,Signup_Date,Subscription_Plan,Customer_Segment,Customer_Status,Monthly_Fee,Acquisition_Channel,Preferred_Channel
+C00001,26,Hyderabad,South,2024-07-17,Basic,Student,Active,499,Paid Ads,Email
+C00002,32,Chennai,South,2023-03-03,Standard,Student,Active,999,YouTube,WhatsApp
+C00003,55,Hyderabad,South,2025-05-09,Standard,Business,Active,999,Organic,WhatsApp
+C00004,39,Kolkata,East,2023-11-15,Basic,Student,Active,499,Organic,Phone
+C00005,20,Mumbai,West,2024-12-05,Standard,Job Seeker,Active,999,YouTube,Email
+C00006,57,Kolkata,East,2024-08-23,Basic,Business,Churned,499,YouTube,WhatsApp
+C00007,23,Mumbai,West,2024-04-11,Basic,Professional,Churned,499,Organic,Phone
+C00008,40,Delhi,North,2025-01-17,Standard,Professional,Active,999,Paid Ads,In-app
+C00009,52,Hyderabad,South,2026-06-01,Standard,Professional,Active,999,LinkedIn,Phone
+C00010,32,Kolkata,East,2026-08-03,Basic,Business,Churned,499,Organic,WhatsApp
+C00011,31,Pune,West,2025-04-01,Premium,Business,Active,1499,LinkedIn,Phone
+C00012,34,Kolkata,East,2026-08-09,Premium,Professional,Active,1499,LinkedIn,In-app
+C00013,32,Chennai,South,2026-04-10,Standard,Professional,Active,999,YouTube,Phone
+C00014,0,Mumbai,West,2023-08-13,Premium,Job Seeker,Active,1499,YouTube,Email
+C00015,53,Kolkata,East,2025-08-16,Standard,Student,Active,999,Paid Ads,Email
+C00016,39,Hyderabad,South,2024-06-30,Premium,Student,Churned,1499,Instagram,Phone
+C00017,29,Ahmedabad,West,2024-06-23,Standard,Student,Paused,999,Paid Ads,In-app
+C00018,28,Hyderabad,South,2024-02-12,Standard,Student,Active,999,YouTube,In-app
+C00019,37,Bhubaneswar,East,2025-01-13,Basic,Professional,Churned,499,Organic,WhatsApp
+C00020,22,Chennai,South,2023-06-25,Premium,Professional,Churned,1499,LinkedIn,Phone
+C00021,45,Bengaluru,South,2025-12-16,Basic,Professional,Churned,499,YouTube,WhatsApp
+C00022,46,Delhi,west ,2026-10-07,Standard,Job Seeker,Active,999,Organic,WhatsApp
+C00023,32,Jaipur,North,2023-02-13,Basic,Professional,Active,499,Organic,Email
+C00024,39,Hyderabad,South,2023-05-19,Basic,Student,Churned,499,YouTube,WhatsApp
+C00025,54,Delhi,North,2024-03-14,Standard,Job Seeker,Active,999,LinkedIn,Phone
+C00026,40,Kolkata,East,2023-07-18,Basic,Job Seeker,Active,499,Referral,Phone
+C00027,43,Pune,West,2026-08-16,Standard,Business,Active,999,Organic,WhatsApp
+C00028,29,Jaipur,North,2025-07-07,Basic,Business,Active,499,Referral,WhatsApp
+C00029,59,Mumbai,West,2026-02-01,Standard,Student,Active,999,Organic,WhatsApp
+C00030,43,Ahmedabad,West,2025-09-12,Standard,Student,Active,999,LinkedIn,Phone
+C00031,47,Pune,West,2024-06-27,Enterprise,Business,Paused,2499,Referral,Phone
+C00032,55,Ahmedabad,West,not-a-date,Basic,Student,Paused,499,Paid Ads,In-app
+C00033,51,Pune,West,2025-09-03,Basic,Professional,Active,499,Organic,Email
+C00034,33,Ahmedabad,West,2023-05-20,Basic,Job Seeker,Active,499,Organic,WhatsApp
+C00035,60,Chennai,South,2026-06-22,Standard,Business,Active,999,Instagram,WhatsApp
+C00036,26,Hyderabad,South,2024-05-03,Standard,Business,Active,999,Referral,In-app
+C00037,24,Mumbai,West,2026-06-26,Basic,Student,Paused,499,YouTube,WhatsApp
+C00038,33,Bengaluru,South,2024-12-15,Basic,Business,Churned,499,Instagram,WhatsApp
+C00039,59,Bhubaneswar,East,2024-09-11,Premium,Student,Active,1499,Paid Ads,In-app
+C00040,24,Hyderabad,South,2023-10-03,Basic,Professional,Active,499,Instagram,In-app
+C00041,58,Chennai,South,2024-12-03,Basic,Business,Active,499,YouTube,Phone
+C00042,45,Delhi,North,2023-04-15,Premium,Business,active ,1499,Organic,Email
+C00043,28,Lucknow,North,2026-07-28,Premium,Job Seeker,Paused,1499,YouTube,Phone
+C00044,62,Bengaluru,South,2023-06-04,Basic,Professional,Paused,499,YouTube,Email
+C00045,20,Lucknow,North,2023-10-31,Standard,Business,Active,999,Instagram,Email
+C00046,40,Lucknow,North,2024-05-26,Basic,Job Seeker,Active,499,YouTube,WhatsApp
+C00047,19,Jaipur,North,2023-12-29,Premium,Professional,Churned,1499,Paid Ads,In-app
+C00048,62,Kolkata,East,2024-05-23,Premium,Student,Active,1499,Referral,Email
+C00049,32,Bhubaneswar,East,2025-07-31,Basic,Professional,Active,499,Organic,WhatsApp
+C00050,35,Kolkata,East,2023-05-23,Basic,Business,Paused,499,Paid Ads,Phone
+C00051,19,Hyderabad,South,2026-01-03,Enterprise,Student,Active,2499,Instagram,WhatsApp
+C00052,56,Chennai,South,2024-06-27,Enterprise,Job Seeker,Active,2499,Instagram,In-app
+C00053,54,Kolkata,East,2025-11-13,Standard,Professional,Active,-100,Instagram,Email
+C00054,60,Kolkata,East,2026-01-07,Basic,Professional,Churned,499,Instagram,Phone
+C00055,60,Mumbai,West,2024-11-07,Premium,Student,Active,1499,Paid Ads,In-app
+C00056,62,Bengaluru,South,2025-04-16,Basic,Business,Active,499,YouTube,WhatsApp
+C00057,29,Jaipur,North,2025-02-15,Standard,Business,Active,999,Referral,Email
+C00058,56,Delhi,North,2025-05-30,Basic,Business,Churned,499,Referral,Phone
+C00059,28,Bhubaneswar,East,2025-11-12,Standard,Student,Active,999,Instagram,In-app
+C00060,32,Mumbai,West,2024-04-26,Premium,Professional,Active,1499,LinkedIn,Email
+C00061,22,Pune,West,2025-08-31,Basic,Job Seeker,Active,499,Referral,WhatsApp
+C00062,62,Kolkata,East,2024-05-14,Standard,Student,Active,999,Organic,Phone
+C00063,53,Jaipur,North,2025-11-26,Basic,Professional,Active,499,Organic,Phone
+C00064,53,Ahmedabad,West,2026-09-29,Premium,Business,Active,1499,Referral,Phone
+C00065,48,Bengaluru,South,2023-11-22,Standard,Job Seeker,Churned,999,Instagram,WhatsApp
+C00066,33,Hyderabad,South,2025-12-03,Basic,Business,Active,499,Referral,Email
+C00067,52,Delhi,North,2024-11-18,Basic,Student,Active,499,LinkedIn,WhatsApp
+C00068,22,Jaipur,North,2023-11-09,Standard,Job Seeker,Churned,999,Referral,In-app
+C00069,44,Bengaluru,South,2023-05-08,Standard,Job Seeker,Active,999,YouTube,Email
+C00070,37,Chennai,South,2023-01-13,Standard,Job Seeker,Paused,999,Referral,WhatsApp
+C00071,42,Bhubaneswar,East,2025-06-11,Basic,Business,Active,499,Paid Ads,Phone
+C00072,52,Ahmedabad,West,2023-09-19,Premium,Student,Paused,1499,Referral,Email
+C00073,29,Mumbai,West,2023-10-05,Standard,Student,Churned,999,Instagram,Phone
+C00074,42,Lucknow,North,2024-10-31,Basic,Business,Active,499,Referral,In-app
+C00075,40,Mumbai,West,2026-01-09,Standard,Professional,Active,999,Paid Ads,Email
+C00076,30,Hyderabad,South,2023-03-05,Basic,Student,Paused,499,YouTube,WhatsApp
+C00077,31,Jaipur,North,2026-10-03,Basic,Job Seeker,Active,499,Paid Ads,In-app
+C00078,25,Lucknow,North,2026-05-28,Basic,Professional,Paused,499,Instagram,Email
+C00079,42,Chennai,South,2024-09-30,Basic,Job Seeker,Active,499,Paid Ads,WhatsApp
+C00080,62,Mumbai,West,2026-07-08,Standard,Business,Active,999,Paid Ads,Email
+C00081,60,Chennai,South,2024-12-12,Premium,Business,Active,1499,Organic,In-app
+C00082,41,Pune,West,2025-09-30,Premium,Job Seeker,Active,1499,Paid Ads,WhatsApp
+C00083,35,Kolkata,East,2025-12-04,Basic,Job Seeker,Paused,499,Referral,Phone
+C00084,23,Chennai,South,2024-05-17,Basic,Business,Churned,499,Referral,WhatsApp
+C00085,19,Bhubaneswar,East,2026-09-30,Standard,Job Seeker,Active,999,Instagram,WhatsApp
+C00086,56,Bhubaneswar,East,2024-06-13,Basic,Business,Active,499,YouTube,Email
+C00087,44,Bengaluru,South,2023-06-25,Premium,Job Seeker,Active,1499,YouTube,WhatsApp
+C00088,-4,Bhubaneswar,East,2025-10-02,Standard,Student,Active,999,Instagram,WhatsApp
+C00089,41,Kolkata,East,2024-09-19,Standard,Job Seeker,Active,999,YouTube,In-app
+C00090,62,Kolkata,East,2026-02-01,Enterprise,Job Seeker,Active,2499,Instagram,In-app
+C00091,52,Delhi,North,2024-01-30,Basic,Professional,Active,499,LinkedIn,WhatsApp
+C00092,51,Bhubaneswar,East,2026-04-22,Basic,Business,Paused,499,Organic,WhatsApp
+C00093,52,Delhi,North,2024-01-03,Basic,Professional,Active,499,Instagram,Email
+C00094,49,Pune,West,2023-09-16,Standard,Student,Active,999,Organic,In-app
+C00095,21,Bhubaneswar,East,2024-11-28,Standard,Business,Active,999,Referral,Email
+C00096,61,Mumbai,West,2023-06-01,Standard,Student,Active,999,LinkedIn,WhatsApp
+C00097,25,Chennai,South,2023-06-24,Premium,Job Seeker,Paused,1499,YouTube,WhatsApp
+C00098,55,Bengaluru,South,2025-06-25,Standard,Job Seeker,Active,999,Instagram,Email
+C00099,31,Chennai,South,2023-07-23,Enterprise,Professional,Paused,2499,Instagram,Email
+C00100,18,Ahmedabad,West,not-a-date,Basic,Job Seeker,Active,499,Referral,Phone
+C00101,62,Delhi,North,2024-08-13,Basic,Job Seeker,Churned,499,Organic,WhatsApp
+C00102,30,Delhi,North,2026-07-04,Premium,Job Seeker,Active,1499,Organic,WhatsApp
+C00103,22,Hyderabad,South,2024-06-28,Basic,Student,Churned,499,LinkedIn,In-app
+C00104,46,Chennai,South,2026-03-11,Premium,Student,Paused,1499,Referral,In-app
+C00105,46,Kolkata,East,2025-10-21,Premium,Student,Active,1499,YouTube,Email
+C00106,23,Kolkata,East,2026-05-21,Premium,Professional,Active,1499,Paid Ads,Email
+C00107,29,Hyderabad,South,2026-03-26,Premium,Job Seeker,Active,1499,YouTube,Phone
+C00108,49,Delhi,North,2026-04-13,Basic,Student,Active,499,Referral,In-app
+C00109,28,Kolkata,East,2026-10-04,Basic,Business,Active,499,Referral,Phone
+C00110,53,Delhi,North,2025-03-31,Standard,Student,Churned,999,Referral,Email
+C00111,43,Lucknow,North,2023-08-26,Basic,Student,Paused,499,Paid Ads,Phone
+C00112,49,Kolkata,East,2025-11-27,Basic,Job Seeker,Active,499,Organic,WhatsApp
+C00113,62,Delhi,North,2024-08-12,Standard,Job Seeker,Active,999,Organic,Email
+C00114,37,Hyderabad,South,2024-05-05,Standard,Student,Churned,999,YouTube,Phone
+C00115,25,Mumbai,West,2023-08-21,Basic,Professional,Active,499,Referral,In-app
+C00116,48,Bengaluru,South,2025-04-30,Standard,Professional,Churned,999,Referral,WhatsApp
+C00117,26,Kolkata,East,2026-05-12,Basic,Student,Active,499,Instagram,Phone
+C00118,18,Lucknow,North,2025-11-05,Premium,Business,Active,1499,Paid Ads,In-app
+C00119,27,Chennai,South,2026-09-13,Standard,Job Seeker,Active,999,YouTube,Phone
+C00120,38,Lucknow,North,2026-01-17,Basic,Professional,Active,499,Paid Ads,WhatsApp
+C00121,48,Chennai,South,2025-04-21,Standard,Job Seeker,Active,999,Referral,WhatsApp
+C00122,55,Bhubaneswar,East,2023-09-16,Enterprise,Business,Active,2499,Organic,Phone
+C00123,27,Mumbai,West,2025-07-24,Standard,Job Seeker,Active,999,Paid Ads,WhatsApp
+C00124,62,Mumbai,West,2024-06-26,Standard,Job Seeker,Active,999,Paid Ads,Email
+C00125,38,Lucknow,North,2025-12-28,Premium,Job Seeker,Active,1499,YouTube,Email
+C00126,36,Chennai,South,2026-07-16,Basic,Professional,Churned,499,Paid Ads,Email
+C00127,24,Kolkata,East,2026-07-21,Enterprise,Job Seeker,Churned,2499,LinkedIn,In-app
+C00128,41,Pune,West,2023-04-25,Basic,Job Seeker,Active,499,LinkedIn,WhatsApp
+C00129,28,Bengaluru,South,2026-10-28,Standard,Professional,Churned,999,Organic,Phone
+C00130,27,Chennai,South,2025-10-16,Standard,Professional,Paused,999,Referral,In-app
+C00131,47,Bhubaneswar,East,2023-01-20,Basic,Business,Churned,499,Paid Ads,WhatsApp
+C00132,37,Mumbai,West,2024-12-08,Standard,Job Seeker,Paused,999,Paid Ads,In-app
+C00133,48,Bhubaneswar,East,2024-02-12,Premium,Student,Paused,1499,LinkedIn,Phone
+C00134,36,Chennai,South,2024-08-28,Standard,Student,Paused,999,Paid Ads,Phone
+C00135,49,Delhi,North,2023-04-11,Basic,Business,Paused,499,LinkedIn,In-app
+C00136,60,Jaipur,North,2026-06-25,Standard,Professional,Active,999,Paid Ads,Email
+C00137,20,Hyderabad,South,2024-09-24,Standard,Business,Churned,999,Paid Ads,WhatsApp
+C00138,29,Mumbai,West,2024-10-31,Premium,Professional,Churned,1499,LinkedIn,In-app
+C00139,34,Bengaluru,South,2024-07-12,Standard,Job Seeker,Churned,999,Instagram,In-app
+C00140,32,Mumbai,West,2023-06-04,Standard,Job Seeker,Active,999,YouTube,In-app
+C00141,25,Mumbai,West,2023-01-29,Premium,Job Seeker,Active,1499,Instagram,In-app
+C00142,24,Chennai,South,2026-07-31,Standard,Professional,Paused,999,Referral,Email
+C00143,57,Chennai,South,2026-02-23,Premium,Professional,active ,1499,Paid Ads,Email
+C00144,25,Hyderabad,South,2024-09-10,Premium,Professional,Active,1499,Organic,Email
+C00145,52,Delhi,North,2023-08-26,Enterprise,Professional,Active,2499,Referral,Phone
+C00146,27,Lucknow,North,2026-01-11,Standard,Job Seeker,Active,999,Paid Ads,Email
+C00147,41,Bhubaneswar,East,2024-07-26,Standard,Professional,Active,999,Referral,Phone
+C00148,41,Jaipur,North,2023-07-23,Premium,Business,Paused,1499,Organic,Phone
+C00149,47,Delhi,North,2023-09-08,Basic,Student,Paused,499,Paid Ads,WhatsApp
+C00150,39,Hyderabad,South,2023-02-13,Standard,Professional,Active,999,LinkedIn,WhatsApp
+C00151,31,Mumbai,West,2026-02-09,Premium,Professional,Active,1499,Instagram,WhatsApp
+C00152,52,Chennai,South,2023-10-24,Basic,Business,Paused,499,LinkedIn,Email
+C00153,33,Hyderabad,South,2023-09-27,Premium,Business,Active,1499,Organic,WhatsApp
+C00154,22,Delhi,North,2025-05-12,Basic,Job Seeker,Active,499,Referral,In-app
+C00155,57,Bengaluru,South,2025-07-14,Standard,Student,Active,999,Paid Ads,In-app
+C00156,48,Bhubaneswar,East,2023-03-05,Standard,Job Seeker,Active,999,Referral,Email
+C00157,23,Bhubaneswar,East,2025-06-27,Standard,Business,Active,999,YouTube,WhatsApp
+C00158,53,Mumbai,West,2026-07-02,Basic,Business,Active,499,Referral,In-app
+C00159,62,Bhubaneswar,East,2025-05-31,Standard,Student,Active,999,Paid Ads,WhatsApp
+C00160,47,Kolkata,East,2024-04-12,Standard,Job Seeker,Active,999,Referral,Email
+C00161,27,Lucknow,North,2026-09-24,Standard,Job Seeker,Active,999,Organic,Email
+C00162,41,Mumbai,West,2023-07-17,Basic,Professional,Churned,499,YouTube,Email
+C00163,25,Chennai,South,2026-02-24,Enterprise,Job Seeker,Active,2499,Instagram,Phone
+C00164,24,Pune,West,2026-05-14,Enterprise,Professional,Active,2499,LinkedIn,Phone
+C00165,41,Jaipur,North,2024-12-18,Premium,Student,Churned,1499,Instagram,WhatsApp
+C00166,59,Kolkata,East,2026-06-27,Premium,Student,Active,1499,YouTube,In-app
+C00167,40,Pune,West,2024-09-24,Basic,Student,Paused,499,LinkedIn,WhatsApp
+C00168,58,Chennai,South,2023-05-23,Standard,Student,Active,999,Organic,WhatsApp
+C00169,37,Kolkata,East,2024-11-29,Standard,Business,Active,999,YouTube,Email
+C00170,23,Pune,West,2026-06-19,Basic,Business,Active,499,Referral,Phone
+C00171,50,Bhubaneswar,East,2025-04-28,Standard,Student,Active,999,Instagram,Phone
+C00172,51,Mumbai,West,2026-10-21,Basic,Business,Active,499,Organic,WhatsApp
+C00173,37,Kolkata,East,2023-04-23,Enterprise,Professional,Active,2499,LinkedIn,In-app
+C00174,45,Delhi,North,2023-01-16,Basic,Professional,Active,499,LinkedIn,Phone
+C00175,60,Bengaluru,South,2025-10-21,Standard,Business,Active,999,Organic,Phone
+C00176,38,Pune,West,2025-07-30,Standard,Job Seeker,Paused,999,YouTube,Phone
+C00177,38,Hyderabad,South,2023-08-24,Standard,Professional,Active,999,YouTube,Phone
+C00178,55,Lucknow,North,2023-08-05,Basic,Job Seeker,Active,499,YouTube,Email
+C00179,28,Kolkata,East,2024-11-26,Premium,Student,Active,1499,YouTube,Email
+C00180,59,Bengaluru,South,2024-12-16,Standard,Professional,Active,999,LinkedIn,Email
+C00181,59,Ahmedabad,West,2023-12-22,Basic,Student,Active,499,LinkedIn,Phone
+C00182,54,Bhubaneswar,East,2026-04-01,Premium,Business,Active,1499,Paid Ads,In-app
+C00183,37,Ahmedabad,West,2025-08-18,Standard,Business,Active,999,YouTube,Email
+C00184,20,Lucknow,North,2024-09-27,Standard,Student,Active,999,Instagram,In-app
+C00185,50,Mumbai,West,2023-07-04,Standard,Job Seeker,Active,999,Referral,Email
+C00186,38,Bhubaneswar,East,2026-03-16,Premium,Job Seeker,Active,1499,YouTube,WhatsApp
+C00187,23,Pune,West,2024-12-04,Standard,Professional,Paused,999,Organic,WhatsApp
+C00188,28,Bhubaneswar,East,2025-12-09,Enterprise,Business,Active,2499,Instagram,In-app
+C00189,21,Kolkata,East,2024-11-23,Standard,Business,Active,999,Organic,In-app
+C00190,60,Mumbai,West,2025-03-02,Standard,Professional,Active,999,Instagram,Email
+C00191,59,Chennai,South,2024-12-17,Standard,Job Seeker,Active,999,LinkedIn,Email
+C00192,26,Delhi,North,2026-08-10,Standard,Student,Churned,999,Paid Ads,Phone
+C00193,31,Bengaluru,South,2025-01-12,Standard,Business,Active,999,Referral,WhatsApp
+C00194,24,Jaipur,North,2023-11-14,Enterprise,Student,Active,2499,Paid Ads,In-app
+C00195,29,Chennai,South,2025-02-10,Basic,Professional,Active,499,Paid Ads,Phone
+C00196,46,Pune,West,2026-10-17,Standard,Business,Churned,999,Paid Ads,Phone
+C00197,48,Jaipur,North,2024-09-25,Standard,Professional,Paused,999,Instagram,Phone
+C00198,44,Bhubaneswar,East,2025-02-21,Premium,Professional,Active,1499,LinkedIn,WhatsApp
+C00199,53,Delhi,North,2025-09-11,Basic,Student,Churned,499,Paid Ads,Email
+C00200,50,Delhi,North,2023-11-25,Basic,Professional,Active,499,Referral,Email
+C00201,44,Jaipur,North,2024-12-16,Premium,Student,Paused,1499,Referral,In-app
+C00202,150,Jaipur,North,2023-06-17,Standard,Business,Active,999,Organic,In-app
+C00203,48,Ahmedabad,West,2024-08-10,Basic,Professional,Paused,499,Paid Ads,Phone
+C00204,31,Bhubaneswar,East,2023-06-12,Standard,Professional,Active,999,YouTube,Phone
+C00205,21,Mumbai,West,2024-05-01,Premium,Professional,Active,1499,Referral,Phone
+C00206,19,Mumbai,West,2025-10-20,Basic,Professional,Active,499,Paid Ads,WhatsApp
+C00207,54,Delhi,North,2026-06-13,Standard,Job Seeker,Active,999,LinkedIn,Email
+C00208,52,Bengaluru,South,2023-05-19,Enterprise,Student,Paused,2499,Referral,Phone
+C00209,19,Pune,West,2025-02-03,Standard,Business,Active,999,Organic,In-app
+C00210,55,Jaipur,North,2026-07-10,Premium,Business,Active,1499,LinkedIn,Email
+C00211,61,Lucknow,North,2026-08-09,Standard,Job Seeker,Active,999,Paid Ads,Phone
+C00212,47,Hyderabad,South,2023-10-04,Basic,Student,Active,499,Instagram,WhatsApp
+C00213,37,Pune,West,2023-03-27,Premium,Job Seeker,Active,1499,YouTube,Phone
+C00214,40,Delhi,North,2026-08-17,Basic,Student,Active,499,Paid Ads,In-app
+C00215,43,Delhi,North,2025-01-23,Basic,Job Seeker,Active,499,Referral,In-app
+C00216,51,Ahmedabad,West,2025-10-15,Standard,Business,Active,999,Organic,Phone
+C00217,38,Mumbai,West,2024-01-05,Standard,Student,Active,999,Organic,In-app
+C00218,45,Hyderabad,South,2025-07-02,Basic,Professional,Active,499,Paid Ads,Phone
+C00219,45,Lucknow,North,2024-12-23,Standard,Business,Active,999,Paid Ads,Email
+C00220,61,Mumbai,West,2025-04-11,Standard,Professional,Active,999,Organic,WhatsApp
+C00221,22,Chennai,South,2025-06-16,Standard,Professional,Active,999,Paid Ads,In-app
+C00222,27,Lucknow,North,2026-03-07,Standard,Job Seeker,Active,999,Instagram,In-app
+C00223,41,Bhubaneswar,East,2026-03-21,Premium,Job Seeker,Active,1499,Instagram,In-app
+C00224,49,Jaipur,North,2023-02-23,Enterprise,Job Seeker,Churned,2499,YouTube,Email
+C00225,57,Delhi,North,2025-07-02,Premium,Business,Active,1499,Paid Ads,Phone
+C00226,46,Jaipur,North,2023-06-01,Basic,Student,Active,499,Paid Ads,In-app
+C00227,36,Hyderabad,South,2023-05-13,Basic,Business,Active,499,LinkedIn,WhatsApp
+C00228,26,Lucknow,North,2023-09-06,Standard,Professional,Paused,999,Referral,Email
+C00229,53,Lucknow,North,2025-01-25,Standard,Professional,Active,999,YouTube,Email
+C00230,44,Mumbai,West,2025-09-07,Basic,Student,Active,499,LinkedIn,In-app
+C00231,40,Hyderabad,South,2025-08-12,Basic,Professional,Churned,499,YouTube,WhatsApp
+C00232,51,Ahmedabad,West,2023-04-24,Standard,Professional,Churned,999,Instagram,WhatsApp
+C00233,51,Ahmedabad,West,2024-04-06,Basic,Business,Active,499,Organic,In-app
+C00234,58,Jaipur,North,2026-02-02,Standard,Business,Active,999,YouTube,Email
+C00235,27,Bengaluru,South,2026-04-27,Standard,Professional,Paused,999,Paid Ads,In-app
+C00236,59,Chennai,South,2023-02-28,Basic,Business,Active,499,Paid Ads,WhatsApp
+C00237,58,Chennai,South,2026-08-01,Standard,Business,Active,999,Paid Ads,In-app
+C00238,22,Bhubaneswar,East,2025-04-11,Basic,Student,Active,499,LinkedIn,Phone
+C00239,27,Kolkata,East,2024-02-22,Standard,Business,Active,999,Paid Ads,In-app
+C00240,50,Lucknow,North,2023-09-25,Enterprise,Student,Churned,2499,Instagram,WhatsApp
+C00241,24,Bhubaneswar,East,2025-07-09,Basic,Student,Active,499,Instagram,Phone
+C00242,54,Chennai,South,2023-11-24,Standard,Business,Churned,999,LinkedIn,WhatsApp
+C00243,37,Bhubaneswar,East,2025-08-14,Enterprise,Job Seeker,Active,2499,Organic,Email
+C00244,40,Kolkata,East,2024-05-08,Standard,Student,Active,999,Organic,In-app
+C00245,36,Bhubaneswar,East,2026-09-01,Standard,Student,Active,999,Organic,Phone
+C00246,41,Ahmedabad,West,2025-01-19,Premium,Student,Churned,1499,Referral,Email
+C00247,22,Chennai,South,2025-01-12,Standard,Job Seeker,Active,999,YouTube,Phone
+C00248,25,Bengaluru,South,2026-06-30,Basic,Professional,Churned,499,Organic,Phone
+C00249,41,Lucknow,North,2024-11-25,Premium,Professional,Active,1499,LinkedIn,Phone
+C00250,39,Bengaluru,South,2023-03-21,Basic,Job Seeker,Active,499,YouTube,Phone
+C00251,57,Ahmedabad,West,2025-11-21,Standard,Business,Active,999,LinkedIn,Phone
+C00252,50,Chennai,South,2024-09-04,Premium,Job Seeker,Active,1499,Paid Ads,In-app
+C00253,25,Bhubaneswar,East,2025-01-24,Premium,Job Seeker,Active,1499,YouTube,In-app
+C00254,59,Hyderabad,South,2025-08-29,Basic,Professional,Active,499,Paid Ads,Email
+C00255,57,Chennai,South,2025-12-09,Standard,Job Seeker,Active,999,LinkedIn,WhatsApp
+C00256,46,Pune,West,2023-08-14,Standard,Business,Active,999,Referral,WhatsApp
+C00257,57,Kolkata,East,2025-04-20,Standard,Job Seeker,Active,999,Paid Ads,Email
+C00258,60,Ahmedabad,West,2026-02-22,Standard,Job Seeker,Active,999,YouTube,Phone
+C00259,39,Lucknow,North,2025-07-30,Enterprise,Business,Paused,2499,Paid Ads,In-app
+C00260,37,Chennai,South,2024-05-19,Standard,Professional,Active,999,Instagram,In-app
+C00261,40,Jaipur,North,2025-09-28,Standard,Business,Active,999,Instagram,Email
+C00262,43,Chennai,South,2025-02-16,Standard,Business,Churned,999,LinkedIn,In-app
+C00263,46,Pune,West,2023-06-11,Basic,Business,Active,499,Paid Ads,Phone
+C00264,53,Jaipur,North,2026-01-08,Basic,Business,Active,499,LinkedIn,Email
+C00265,60,Chennai,South,2024-05-05,Premium,Professional,Active,1499,Paid Ads,WhatsApp
+C00266,24,Pune,West,2024-11-07,Basic,Professional,Churned,499,Organic,WhatsApp
+C00267,30,Kolkata,East,2025-09-01,Standard,Business,Active,999,Instagram,In-app
+C00268,32,Hyderabad,South,2023-07-03,Basic,Student,Active,499,LinkedIn,Phone
+C00269,43,Ahmedabad,West,2023-03-16,Premium,Job Seeker,Paused,1499,LinkedIn,In-app
+C00270,39,Pune,West,2026-03-09,Basic,Business,Active,499,Referral,Phone
+C00271,25,Ahmedabad,West,2025-08-16,Premium,Business,Active,1499,LinkedIn,Phone
+C00272,39,Hyderabad,South,2024-01-17,Basic,Business,Active,499,YouTube,WhatsApp
+C00273,45,Ahmedabad,West,2026-08-01,Standard,Business,Churned,999,Organic,Phone
+C00274,33,Hyderabad,South,2023-10-15,Basic,Student,Active,499,Instagram,Phone
+C00275,37,Jaipur,North,2024-06-30,Standard,Student,Paused,999,Instagram,In-app
+C00276,28,Jaipur,North,2023-08-31,Basic,Job Seeker,Active,499,Paid Ads,In-app
+C00277,32,Mumbai,West,2024-08-27,Standard,Professional,Active,999,LinkedIn,Phone
+C00278,62,Ahmedabad,West,2026-05-25,Standard,Job Seeker,Active,999,YouTube,WhatsApp
+C00279,23,Jaipur,North,2026-05-05,Standard,Job Seeker,Churned,999,YouTube,In-app
+C00280,53,Mumbai,West,2023-08-18,Premium,Professional,Active,1499,YouTube,WhatsApp
+C00281,61,Ahmedabad,West,2025-12-01,Basic,Professional,Active,499,Paid Ads,Phone
+C00282,47,Mumbai,West,2025-07-01,Premium,Professional,Churned,1499,YouTube,Phone
+C00283,37,Bhubaneswar,East,2026-02-18,Standard,Student,Active,999,Referral,In-app
+C00284,45,Pune,West,2026-03-30,Premium,Business,Active,1499,Paid Ads,Email
+C00285,48,Bengaluru,South,2023-05-22,Enterprise,Student,Paused,2499,Instagram,Phone
+C00286,59,Ahmedabad,West,2026-08-06,Premium,Job Seeker,Paused,1499,Instagram,Phone
+C00287,61,Bhubaneswar,East,2025-02-12,Premium,Professional,Active,1499,Paid Ads,In-app
+C00288,26,Mumbai,West,2026-01-05,Basic,Professional,Active,499,Organic,Email
+C00289,42,Delhi,North,2026-01-20,Standard,Professional,Active,999,LinkedIn,Phone
+C00290,25,Lucknow,North,2024-01-22,Basic,Student,Paused,499,Paid Ads,Phone
+C00291,22,Chennai,South,2023-02-02,Premium,Student,Active,1499,YouTube,Email
+C00292,20,Bhubaneswar,East,2023-04-10,Standard,Job Seeker,Active,999,Referral,WhatsApp
+C00293,36,Bengaluru,South,2023-04-26,Basic,Professional,Active,499,Paid Ads,In-app
+C00294,33,Chennai,South,2026-10-09,Standard,Business,Churned,999,LinkedIn,WhatsApp
+C00295,55,Kolkata,East,2023-05-05,Basic,Professional,Active,499,Paid Ads,Phone
+C00296,60,Bengaluru,South,2024-12-06,Standard,Job Seeker,Paused,999,YouTube,In-app
+C00297,52,Kolkata,East,2024-09-06,Standard,Job Seeker,Active,999,LinkedIn,WhatsApp
+C00298,21,Delhi,North,2023-10-23,Premium,Job Seeker,Churned,1499,Referral,WhatsApp
+C00299,23,Kolkata,East,2024-02-21,Basic,Job Seeker,Active,499,Instagram,Email
+C00300,42,Bengaluru,South,2024-01-26,Standard,Student,Active,999,Organic,WhatsApp
+C00301,31,Chennai,South,2026-02-18,Standard,Business,Active,999,Instagram,Email
+C00302,48,Jaipur,North,2023-08-29,Premium,Professional,Churned,1499,Paid Ads,WhatsApp
+C00303,36,Kolkata,East,2026-02-04,Premium,Job Seeker,Active,1499,Referral,In-app
+C00304,47,Delhi,North,2025-11-16,Basic,Student,Churned,499,Paid Ads,Phone
+C00305,20,Lucknow,North,2025-01-29,Premium,Professional,Active,1499,Paid Ads,WhatsApp
+C00306,44,Pune,West,2026-04-11,Basic,Business,Active,499,LinkedIn,WhatsApp
+C00307,49,Lucknow,North,2026-03-12,Basic,Business,Churned,499,Instagram,Phone
+C00308,40,Hyderabad,South,2025-08-01,Premium,Professional,Active,1499,LinkedIn,Phone
+C00309,21,Ahmedabad,West,2026-01-15,Premium,Student,Paused,1499,Organic,Email
+C00310,27,Pune,West,2026-07-15,Standard,Student,Active,999,LinkedIn,Phone
+C00311,57,Lucknow,North,2026-07-30,Basic,Job Seeker,Active,499,Paid Ads,Phone
+C00312,19,Pune,West,2026-02-03,Basic,Business,Active,499,YouTube,In-app
+C00313,29,Pune,West,2026-10-12,Standard,Student,Active,999,Organic,WhatsApp
+C00314,40,Jaipur,North,2025-12-14,Basic,Business,Active,499,Referral,Email
+C00315,62,Lucknow,North,2025-07-29,Enterprise,Professional,Active,2499,Instagram,Email
+C00316,23,Hyderabad,South,2026-08-23,Enterprise,Job Seeker,Churned,2499,Referral,Phone
+C00317,28,Bengaluru,South,2026-07-28,Standard,Student,Active,999,Referral,Phone
+C00318,24,Hyderabad,South,2026-03-04,Premium,Student,Paused,1499,LinkedIn,WhatsApp
+C00319,61,Chennai,South,2023-04-06,Standard,Business,Paused,999,YouTube,Email
+C00320,31,Ahmedabad,West,2024-10-06,Premium,Professional,Active,1499,Paid Ads,Phone
+C00321,42,Mumbai,West,2026-02-28,Basic,Business,Active,499,Referral,WhatsApp
+C00322,45,Mumbai,West,2024-12-09,Standard,Professional,Active,999,Organic,In-app
+C00323,38,Chennai,South,2026-05-04,Premium,Student,Active,1499,Paid Ads,In-app
+C00324,42,Bhubaneswar,East,2024-12-29,Standard,Job Seeker,Active,999,LinkedIn,Phone
+C00325,22,Mumbai,West,2024-08-27,Premium,Student,Churned,1499,Instagram,WhatsApp
+C00326,42,Kolkata,East,2026-07-22,Standard,Business,Active,999,Instagram,Email
+C00327,35,Mumbai,West,2024-09-23,Basic,Student,Active,499,LinkedIn,Email
+C00328,44,Ahmedabad,West,2026-02-14,Standard,Student,Active,999,Organic,Email
+C00329,38,Lucknow,North,2026-05-07,Standard,Job Seeker,Active,999,Organic,In-app
+C00330,53,Kolkata,East,2023-06-23,Standard,Professional,Churned,999,YouTube,WhatsApp
+C00331,35,Hyderabad,South,2023-10-12,Standard,Job Seeker,Active,999,LinkedIn,Email
+C00332,22,Ahmedabad,West,2025-05-12,Standard,Business,Active,999,Instagram,WhatsApp
+C00333,24,Hyderabad,South,2026-06-16,Standard,Professional,Active,999,Instagram,Email
+C00334,39,Kolkata,NORTH,2026-06-24,Basic,Job Seeker,Active,499,Instagram,Phone
+C00335,56,Hyderabad,South,2023-10-06,Enterprise,Professional,Active,2499,Referral,In-app
+C00336,62,Ahmedabad,West,2024-10-15,Enterprise,Job Seeker,Active,2499,YouTube,WhatsApp
+C00337,54,Lucknow,North,2025-03-15,Standard,Professional,Active,999,YouTube,WhatsApp
+C00338,47,Hyderabad,South,2023-02-25,Premium,Professional,Paused,1499,Referral,In-app
+C00339,26,Mumbai,West,2025-04-17,Premium,Business,Active,1499,LinkedIn,In-app
+C00340,22,Hyderabad,South,2025-05-16,Basic,Job Seeker,Churned,499,YouTube,Phone
+C00341,62,Chennai,South,2025-11-03,Standard,Job Seeker,Paused,999,YouTube,Email
+C00342,23,Lucknow,North,2026-01-04,Standard,Student,Active,999,LinkedIn,In-app
+C00343,59,Ahmedabad,West,2023-04-01,Standard,Job Seeker,Active,999,Instagram,Phone
+C00344,51,Mumbai,West,2024-06-13,Basic,Professional,Active,499,Referral,In-app
+C00345,50,Kolkata,East,2026-10-23,Standard,Professional,Active,999,Instagram,Email
+C00346,23,Bhubaneswar,East,2025-05-01,Basic,Student,Paused,499,Paid Ads,WhatsApp
+C00347,51,Lucknow,North,2025-07-21,Basic,Job Seeker,Churned,499,Instagram,Phone
+C00348,37,Mumbai,West,2025-07-15,Standard,Student,Active,999,Paid Ads,Email
+C00349,28,Pune,West,2026-08-20,Premium,Professional,Active,1499,YouTube,WhatsApp
+C00350,47,Bengaluru,South,2026-02-20,Basic,Professional,Active,499,Referral,WhatsApp
+C00351,57,Ahmedabad,West,2025-06-04,Standard,Professional,Active,999,Referral,Phone
+C00352,22,Kolkata,East,2024-03-15,Basic,Student,Active,499,YouTube,WhatsApp
+C00353,60,Lucknow,North,2025-07-26,Basic,Job Seeker,Active,499,YouTube,In-app
+C00354,40,Chennai,South,2025-03-14,Standard,Business,Active,999,Referral,WhatsApp
+C00355,55,Hyderabad,South,2024-09-01,Standard,Student,Paused,999,Paid Ads,WhatsApp
+C00356,41,Lucknow,North,2024-09-17,Basic,Professional,Active,499,YouTube,Phone
+C00357,29,Kolkata,East,2026-03-23,Standard,Job Seeker,Active,999,Paid Ads,WhatsApp
+C00358,38,Bengaluru,South,2024-08-14,Basic,Job Seeker,Active,499,YouTube,Email
+C00359,42,Lucknow,North,2025-09-19,Enterprise,Job Seeker,Active,2499,Referral,Phone
+C00360,23,Kolkata,East,2025-06-28,Standard,Student,Active,999,LinkedIn,In-app
+C00361,47,Pune,West,2026-01-06,Basic,Job Seeker,Active,499,YouTube,Email
+C00362,41,Chennai,South,2026-01-17,Basic,Student,Churned,499,Paid Ads,Phone
+C00363,59,Bengaluru,South,2025-05-20,Basic,Professional,Active,499,Instagram,Email
+C00364,25,Bhubaneswar,East,2023-06-28,Basic,Professional,Active,499,LinkedIn,In-app
+C00365,31,Chennai,South,2023-12-06,Standard,Professional,Active,999,Organic,In-app
+C00366,36,Bengaluru,South,2026-01-08,Basic,Business,Active,499,YouTube,In-app
+C00367,26,Bengaluru,South,2026-10-23,Enterprise,Job Seeker,Churned,2499,Organic,In-app
+C00368,38,Hyderabad,South,2023-09-29,Basic,Professional,Active,499,Paid Ads,Phone
+C00369,44,Bhubaneswar,East,2026-07-19,Basic,Job Seeker,Active,499,Referral,Email
+C00370,35,Hyderabad,South,2023-07-10,Premium,Business,Active,1499,Referral,Phone
+C00371,47,Lucknow,North,2023-07-10,Standard,Business,Churned,999,Organic,Phone
+C00372,38,Jaipur,North,2024-03-09,Enterprise,Business,Active,2499,Instagram,WhatsApp
+C00373,21,Chennai,South,2024-12-04,Premium,Student,Churned,1499,Organic,Phone
+C00374,18,Pune,West,2023-11-20,Basic,Job Seeker,Active,499,LinkedIn,WhatsApp
+C00375,41,Hyderabad,South,2024-07-15,Basic,Business,Active,499,Organic,In-app
+C00376,58,Hyderabad,South,2023-12-05,Premium,Business,Active,1499,Paid Ads,WhatsApp
+C00377,48,Kolkata,East,2023-07-14,Standard,Student,Active,999,LinkedIn,WhatsApp
+C00378,39,Bengaluru,South,2023-01-20,Standard,Student,Active,999,Referral,WhatsApp
+C00379,24,Bhubaneswar,East,2025-02-23,Basic,Student,Active,499,Instagram,In-app
+C00380,61,Delhi,North,2023-09-30,Basic,Professional,Active,499,Organic,Email
+C00381,31,Chennai,South,2025-06-20,Standard,Professional,Active,999,Referral,Phone
+C00382,25,Jaipur,North,2023-07-25,Basic,Job Seeker,Active,499,Instagram,Phone
+C00383,23,Lucknow,North,2024-05-22,Premium,Professional,Active,1499,YouTube,In-app
+C00384,31,Pune,West,2026-09-10,Premium,Professional,Churned,1499,Paid Ads,Phone
+C00385,25,Delhi,North,2024-05-05,Standard,Professional,Active,999,Referral,Email
+C00386,38,Bengaluru,South,2023-01-25,Premium,Professional,Paused,1499,Referral,Phone
+C00387,22,Lucknow,North,2023-12-20,Standard,Student,Churned,999,YouTube,Email
+C00388,43,Pune,West,2023-03-23,Basic,Business,Paused,499,Paid Ads,Phone
+C00389,52,Kolkata,East,2023-06-18,Standard,Professional,Active,999,Instagram,Email
+C00390,27,Delhi,North,2024-02-21,Basic,Business,Paused,499,Referral,Email
+C00391,23,Delhi,North,2024-05-03,Standard,Job Seeker,Active,999,Organic,Phone
+C00392,60,Chennai,South,2024-09-25,Standard,Professional,Active,999,Organic,Email
+C00393,40,Ahmedabad,West,2023-12-02,Standard,Business,Active,999,LinkedIn,In-app
+C00394,25,Ahmedabad,West,2024-07-04,Premium,Student,Churned,1499,Instagram,Phone
+C00395,54,Delhi,North,2024-06-22,Standard,Student,Churned,999,Referral,Phone
+C00396,28,Bengaluru,South,2025-10-20,Standard,Business,Churned,999,LinkedIn,In-app
+C00397,32,Mumbai,West,2026-10-12,Premium,Student,Churned,1499,Organic,Email
+C00398,27,Jaipur,North,2025-01-15,Basic,Professional,Active,499,Organic,Phone
+C00399,38,Jaipur,North,2025-05-02,Basic,Business,Paused,499,Organic,In-app
+C00400,51,Mumbai,West,2023-04-18,Standard,Student,Active,999,Referral,Email
+C00401,53,Bhubaneswar,East,2024-09-28,Premium,Job Seeker,Active,1499,Organic,In-app
+C00402,33,Jaipur,North,2024-09-14,Basic,Job Seeker,Churned,499,Instagram,Phone
+C00403,33,Jaipur,North,2026-01-24,Premium,Professional,Churned,1499,Organic,Phone
+C00404,62,Pune,West,2024-12-10,Basic,Student,Active,499,Instagram,Email
+C00405,51,Hyderabad,South,2024-09-21,Standard,Professional,Active,999,Referral,Phone
+C00406,23,Pune,West,2023-10-19,Enterprise,Student,Churned,2499,LinkedIn,Phone
+C00407,50,Lucknow,North,2023-06-23,Standard,Professional,Active,999,Paid Ads,Phone
+C00408,26,Mumbai,West,2023-05-08,Standard,Professional,Active,999,Instagram,In-app
+C00409,38,Lucknow,North,2025-03-15,Premium,Business,Churned,1499,Referral,In-app
+C00410,55,Jaipur,North,2024-02-20,Basic,Student,Active,499,LinkedIn,Email
+C00411,52,Ahmedabad,West,2024-10-05,Standard,Business,Active,999,LinkedIn,Phone
+C00412,61,Delhi,North,2023-09-03,Standard,Business,Active,999,Paid Ads,Email
+C00413,33,Jaipur,North,2024-11-02,Premium,Business,Active,1499,Referral,Email
+C00414,43,Hyderabad,South,2023-12-23,Basic,Job Seeker,Active,499,YouTube,WhatsApp
+C00415,21,Mumbai,West,2023-10-14,Standard,Professional,Active,999,LinkedIn,WhatsApp
+C00416,23,Kolkata,East,2026-07-14,Standard,Business,Paused,999,Organic,Email
+C00417,26,Mumbai,West,2026-08-15,Basic,Student,Active,499,Instagram,Email
+C00418,54,Pune,West,2023-04-14,Premium,Job Seeker,Active,1499,Paid Ads,Phone
+C00419,40,Bhubaneswar,East,2026-10-31,Basic,Professional,Active,499,LinkedIn,In-app
+C00420,57,Delhi,North,2023-11-01,Standard,Professional,Active,999,Paid Ads,In-app
+C00421,23,Bhubaneswar,East,2026-02-01,Standard,Business,Active,999,Referral,WhatsApp
+C00422,52,Kolkata,East,2025-12-12,Basic,Student,Active,499,Referral,In-app
+C00423,54,Bhubaneswar,East,2025-09-19,Standard,Business,Active,999,Referral,In-app
+C00424,35,Ahmedabad,West,2026-05-07,Basic,Student,Active,499,Referral,In-app
+C00425,60,Chennai,South,2023-11-23,Enterprise,Professional,Active,2499,Instagram,Email
+C00426,29,Jaipur,North,2025-03-06,Standard,Professional,Active,999,LinkedIn,In-app
+C00427,40,Lucknow,North,2023-02-27,Premium,Professional,Churned,1499,YouTube,WhatsApp
+C00428,23,Bhubaneswar,East,2023-12-26,Standard,Student,Active,999,LinkedIn,WhatsApp
+C00429,57,Pune,West,2023-01-02,Standard,Professional,Active,999,LinkedIn,In-app
+C00430,27,Ahmedabad,West,2024-10-24,Premium,Professional,Active,1499,Organic,In-app
+C00431,24,Mumbai,West,2026-09-18,Standard,Business,Active,999,Instagram,In-app
+C00432,49,Ahmedabad,West,2025-06-13,Enterprise,Business,Churned,2499,LinkedIn,In-app
+C00433,62,Jaipur,North,2023-12-26,Standard,Business,Active,999,LinkedIn,WhatsApp
+C00434,54,Pune,West,2026-03-19,Premium,Student,Active,1499,LinkedIn,In-app
+C00435,49,Chennai,South,2026-03-04,Basic,Professional,Active,499,Instagram,Email
+C00436,23,Jaipur,North,2024-10-16,Basic,Business,Active,499,Referral,Email
+C00437,24,Delhi,North,2023-05-19,Basic,Student,Active,499,Organic,Phone
+C00438,49,Bhubaneswar,East,2023-12-07,Premium,Job Seeker,Churned,1499,Instagram,Phone
+C00439,61,Mumbai,West,2026-03-29,Premium,Professional,Active,1499,LinkedIn,Phone
+C00440,38,Mumbai,West,2023-03-10,Premium,Business,Active,1499,Organic,Email
+C00441,22,Lucknow,North,2025-02-07,Basic,Student,Active,499,Instagram,Phone
+C00442,45,Pune,West,2026-08-31,Standard,Professional,Active,999,Organic,Email
+C00443,53,Lucknow,North,2024-01-25,Basic,Business,Active,499,Paid Ads,In-app
+C00444,53,Delhi,North,2023-04-12,Basic,Job Seeker,Active,499,LinkedIn,Email
+C00445,60,Lucknow,North,2023-06-29,Basic,Job Seeker,Active,499,LinkedIn,Email
+C00446,23,Pune,West,2026-07-31,Basic,Job Seeker,Active,499,Organic,In-app
+C00447,59,Kolkata,East,2026-09-15,Standard,Job Seeker,Active,999,LinkedIn,In-app
+C00448,46,Kolkata,East,2025-07-01,Standard,Job Seeker,Active,999,Instagram,WhatsApp
+C00449,60,Delhi,North,2023-11-06,Standard,Student,Churned,999,Organic,In-app
+C00450,21,Bengaluru,South,2026-04-22,Standard,Job Seeker,Active,999,YouTube,Phone
+C00451,0,Bengaluru,South,2025-08-30,Standard,Job Seeker,Active,999,Instagram,Email
+C00452,51,Kolkata,East,2023-03-13,Premium,Professional,Active,1499,Organic,Phone
+C00453,30,Ahmedabad,West,2023-12-09,Premium,Professional,Paused,1499,Organic,Phone
+C00454,58,Mumbai,West,2025-06-10,Enterprise,Professional,Active,2499,YouTube,In-app
+C00455,53,Lucknow,North,2023-05-18,Premium,Job Seeker,Active,1499,YouTube,In-app
+C00456,57,Delhi,North,2023-01-26,Standard,Job Seeker,Churned,999,Organic,Phone
+C00457,24,Ahmedabad,West,2026-04-19,Basic,Student,Active,499,YouTube,Email
+C00458,34,Delhi,North,2024-12-05,Premium,Job Seeker,Churned,1499,Paid Ads,Phone
+C00459,43,Chennai,South,2023-03-18,Standard,Professional,Active,999,YouTube,Phone
+C00460,21,Pune,West,2024-11-09,Standard,Job Seeker,Churned,999,Instagram,In-app
+C00461,49,Pune,West,2024-09-12,Basic,Student,Active,499,LinkedIn,WhatsApp
+C00462,38,Delhi,North,2025-06-26,Enterprise,Business,Churned,2499,Paid Ads,Phone
+C00463,44,Chennai,South,2024-01-20,Standard,Job Seeker,Active,999,YouTube,In-app
+C00464,50,Pune,West,2023-11-22,Standard,Job Seeker,Active,999,LinkedIn,Email
+C00465,33,Ahmedabad,West,2024-02-16,Basic,Student,Churned,499,Referral,Email
+C00466,47,Lucknow,North,2024-07-15,Standard,Job Seeker,Active,999,Paid Ads,Email
+C00467,46,Hyderabad,South,2025-02-01,Basic,Professional,Active,499,Referral,In-app
+C00468,62,Lucknow,North,2024-06-13,Basic,Student,Churned,499,Instagram,Email
+C00469,31,Kolkata,East,2026-03-17,Basic,Professional,Churned,499,Paid Ads,WhatsApp
+C00470,19,Hyderabad,South,2026-08-27,Basic,Student,Active,499,Referral,WhatsApp
+C00471,56,Hyderabad,South,2023-01-18,Basic,Business,Active,499,Paid Ads,In-app
+C00472,31,Kolkata,East,2024-12-15,Premium,Job Seeker,Active,1499,Instagram,Phone
+C00473,41,Chennai,South,2025-11-13,Basic,Business,Paused,499,Instagram,Email
+C00474,35,Bhubaneswar,East,2024-07-20,Basic,Business,Active,499,Paid Ads,In-app
+C00475,56,Jaipur,North,2024-05-07,Basic,Job Seeker,Churned,499,Paid Ads,In-app
+C00476,36,Hyderabad,South,2023-02-22,Basic,Business,Active,499,Referral,Phone
+C00477,54,Kolkata,East,2026-04-09,Premium,Professional,Churned,1499,Instagram,WhatsApp
+C00478,60,Hyderabad,South,2025-09-01,Standard,Business,Churned,999,YouTube,In-app
+C00479,24,Ahmedabad,West,2026-02-17,Premium,Job Seeker,Active,1499,LinkedIn,In-app
+C00480,39,Bengaluru,South,2024-01-10,Premium,Student,Paused,1499,LinkedIn,In-app
+C00481,39,Jaipur,North,2024-09-20,Premium,Business,Active,1499,Instagram,In-app
+C00482,58,Bhubaneswar,East,2025-08-21,Premium,Student,Active,1499,Referral,WhatsApp
+C00483,37,Bengaluru,South,2026-10-26,Basic,Job Seeker,Active,499,Organic,WhatsApp
+C00484,54,Ahmedabad,West,2024-12-02,Enterprise,Job Seeker,Active,2499,LinkedIn,In-app
+C00485,29,Ahmedabad,West,2025-09-25,Premium,Business,Active,1499,Paid Ads,Email
+C00486,28,Pune,West,2024-03-04,Standard,Professional,Churned,999,Referral,Email
+C00487,45,Ahmedabad,West,2026-07-21,Standard,Job Seeker,Active,999,Referral,Email
+C00488,38,Pune,West,2025-02-03,Standard,Professional,Paused,999,Organic,Email
+C00489,40,Hyderabad,South,2024-04-08,Premium,Business,Churned,1499,LinkedIn,Email
+C00490,20,Kolkata,East,2024-09-18,Standard,Business,Active,999,Instagram,Phone
+C00491,61,Bengaluru,South,2024-11-22,Standard,Professional,Active,999,Instagram,Phone
+C00492,43,Lucknow,North,2023-12-04,Premium,Student,Paused,1499,LinkedIn,WhatsApp
+C00493,28,Ahmedabad,West,2023-02-14,Basic,Student,Active,499,Instagram,Email
+C00494,57,Kolkata,East,2024-06-07,Premium,Student,Churned,1499,YouTube,Email
+C00495,25,Hyderabad,South,2023-02-10,Basic,Job Seeker,Active,499,Referral,Phone
+C00496,31,Mumbai,West,2025-08-29,Standard,Student,Churned,999,Instagram,Phone
+C00497,56,Hyderabad,South,2025-12-01,Basic,Professional,Active,499,Referral,Email
+C00498,24,Bengaluru,South,2023-08-30,Standard,Job Seeker,Active,999,LinkedIn,WhatsApp
+C00499,44,Delhi,North,2024-02-18,Premium,Business,Active,1499,LinkedIn,Email
+C00500,48,Bengaluru,South,2024-03-01,Standard,Business,Churned,999,LinkedIn,Email
+C00501,60,Pune,West,2023-08-15,Standard,Job Seeker,Churned,999,LinkedIn,Email
+C00502,59,Bengaluru,South,not-a-date,Basic,Professional,Churned,499,Referral,In-app
+C00503,20,Delhi,North,2023-07-24,Standard,Business,Churned,999,Instagram,In-app
+C00504,20,Kolkata,East,2023-07-14,Premium,Student,Churned,1499,LinkedIn,WhatsApp
+C00505,35,Lucknow,North,2025-06-15,Standard,Student,Paused,999,Instagram,In-app
+C00506,35,Ahmedabad,West,2025-03-30,Basic,Job Seeker,Paused,499,Paid Ads,Phone
+C00507,62,Kolkata,East,2023-12-08,Standard,Student,Active,999,LinkedIn,Email
+C00508,61,Kolkata,East,2025-09-15,Premium,Job Seeker,Churned,1499,LinkedIn,Phone
+C00509,49,Lucknow,North,2023-09-25,Standard,Student,Active,999,Referral,Phone
+C00510,61,Pune,West,2026-09-03,Basic,Professional,Active,499,Paid Ads,In-app
+C00511,60,Bengaluru,South,2026-06-20,Standard,Professional,Active,999,Referral,In-app
+C00512,53,Hyderabad,South,2025-02-27,Standard,Student,Active,999,Organic,WhatsApp
+C00513,22,Bengaluru,South,2025-10-12,Premium,Job Seeker,Churned,1499,Instagram,WhatsApp
+C00514,53,Lucknow,North,2023-04-14,Enterprise,Job Seeker,Active,2499,Referral,WhatsApp
+C00515,49,Mumbai,West,2026-03-19,Standard,Job Seeker,Active,999,Instagram,Email
+C00516,44,Bhubaneswar,East,2023-02-06,Premium,Student,Active,1499,YouTube,Email
+C00517,50,Mumbai,West,2026-06-21,Premium,Professional,Active,1499,Paid Ads,Phone
+C00518,47,Lucknow,North,2023-04-22,Standard,Business,Churned,999,YouTube,Phone
+C00519,60,Hyderabad,South,2025-07-15,Standard,Professional,Active,999,Organic,In-app
+C00520,41,Lucknow,North,2024-08-20,Premium,Student,Active,1499,Organic,WhatsApp
+C00521,57,Bhubaneswar,East,2025-04-18,Basic,Professional,Active,499,LinkedIn,Email
+C00522,24,Kolkata,East,2024-01-26,Basic,Job Seeker,Churned,499,Organic,Email
+C00523,26,Bhubaneswar,East,2026-04-21,Standard,Job Seeker,Paused,999,Organic,Email
+C00524,50,Bengaluru,South,2026-04-13,Premium,Professional,Active,1499,Paid Ads,WhatsApp
+C00525,38,Ahmedabad,West,2026-09-08,Basic,Job Seeker,Active,499,Referral,WhatsApp
+C00526,46,Delhi,North,2024-12-03,Standard,Professional,Paused,999,LinkedIn,Phone
+C00527,62,Chennai,South,2025-11-15,Standard,Business,Active,999,Paid Ads,WhatsApp
+C00528,61,Jaipur,North,2024-08-18,Basic,Professional,Churned,499,Paid Ads,WhatsApp
+C00529,25,Bengaluru,South,2026-07-28,Standard,Business,Active,999,YouTube,Phone
+C00530,61,Chennai,South,2026-09-28,Standard,Business,Churned,999,Referral,Email
+C00531,60,Bengaluru,South,2025-02-19,Basic,Student,Active,499,LinkedIn,In-app
+C00532,21,Ahmedabad,West,2026-10-31,Enterprise,Business,Active,2499,LinkedIn,Email
+C00533,61,Lucknow,North,2023-07-29,Premium,Professional,Active,1499,Paid Ads,Phone
+C00534,21,Jaipur,North,2024-08-12,Standard,Job Seeker,Churned,999,Referral,Phone
+C00535,34,Hyderabad,South,2026-02-04,Basic,Professional,Active,499,YouTube,Phone
+C00536,55,Jaipur,North,2026-08-19,Premium,Professional,Active,1499,Paid Ads,WhatsApp
+C00537,29,Delhi,North,2026-10-30,Standard,Student,Active,999,Referral,Email
+C00538,55,Kolkata,East,2024-06-25,Basic,Business,Active,499,Organic,In-app
+C00539,38,Bhubaneswar,East,2023-11-14,Standard,Student,Active,999,Paid Ads,In-app
+C00540,38,Bhubaneswar,East,2026-01-31,Premium,Professional,Active,1499,LinkedIn,Email
+C00541,23,Bengaluru,South,2026-01-17,Basic,Business,Active,499,LinkedIn,WhatsApp
+C00542,57,Hyderabad,South,2025-01-08,Basic,Job Seeker,Active,499,YouTube,Email
+C00543,59,Mumbai,West,2025-07-01,Standard,Professional,Active,999,Organic,In-app
+C00544,52,Kolkata,East,2023-08-21,Premium,Business,Active,1499,Organic,In-app
+C00545,36,Bengaluru,South,2025-07-01,Premium,Professional,Active,1499,Instagram,Email
+C00546,58,Mumbai,West,2026-01-06,Basic,Student,Active,499,LinkedIn,WhatsApp
+C00547,62,Hyderabad,South,2023-08-01,Standard,Job Seeker,Active,999,Paid Ads,Email
+C00548,20,Hyderabad,South,2025-07-29,Basic,Student,Churned,499,Organic,Email
+C00549,32,Ahmedabad,West,2026-02-16,Premium,Business,Active,1499,Referral,Phone
+C00550,42,Bhubaneswar,East,2025-06-05,Standard,Student,Active,999,YouTube,Email
+C00551,55,Hyderabad,South,2023-05-10,Standard,Student,Churned,999,Paid Ads,Email
+C00552,61,Lucknow,North,2023-08-06,Premium,Business,Active,1499,YouTube,Email
+C00553,60,Delhi,North,2025-06-15,Premium,Student,Active,1499,Referral,WhatsApp
+C00554,52,Bengaluru,South,2025-03-11,Basic,Business,Churned,499,Paid Ads,WhatsApp
+C00555,18,Delhi,North,2026-08-19,Standard,Professional,Active,999,Organic,Email
+C00556,23,Pune,West,2025-03-18,Standard,Business,Active,999,LinkedIn,In-app
+C00557,27,Jaipur,North,2026-08-15,Standard,Professional,Churned,999,LinkedIn,WhatsApp
+C00558,60,Chennai,South,2024-02-02,Premium,Student,Active,1499,YouTube,Phone
+C00559,34,Hyderabad,South,2024-08-18,Standard,Student,Active,999,LinkedIn,Phone
+C00560,24,Lucknow,North,2026-10-06,Standard,Business,Active,999,YouTube,Email
+C00561,60,Jaipur,North,2025-07-11,Basic,Business,Active,499,Paid Ads,WhatsApp
+C00562,28,Chennai,South,2024-10-09,Standard,Student,Paused,999,Instagram,WhatsApp
+C00563,41,Jaipur,North,2026-08-05,Standard,Professional,Active,999,Paid Ads,In-app
+C00564,49,Bhubaneswar,East,2025-01-04,Standard,Student,Churned,999,LinkedIn,Email
+C00565,30,Delhi,North,2023-10-14,Premium,Business,Churned,1499,Paid Ads,Email
+C00566,55,Mumbai,West,2025-11-04,Premium,Job Seeker,Active,1499,YouTube,WhatsApp
+C00567,52,Pune,West,2026-01-18,Standard,Job Seeker,Churned,999,Paid Ads,WhatsApp
+C00568,36,Lucknow,North,2026-04-22,Standard,Professional,Churned,999,Referral,Email
+C00569,57,Kolkata,East,2023-01-22,Standard,Professional,Active,999,YouTube,WhatsApp
+C00570,60,Bhubaneswar,East,2026-03-05,Basic,Professional,Paused,499,Paid Ads,Phone
+C00571,34,Lucknow,North,2025-09-25,Basic,Business,Active,499,LinkedIn,Email
+C00572,47,Hyderabad,South,2025-01-09,Basic,Student,Active,499,Organic,In-app
+C00573,35,Mumbai,West,2025-12-03,Standard,Business,Active,999,YouTube,WhatsApp
+C00574,22,Kolkata,East,2025-01-18,Standard,Business,Active,999,Referral,WhatsApp
+C00575,48,Bengaluru,South,2024-12-07,Standard,Student,Active,999,YouTube,WhatsApp
+C00576,35,Bhubaneswar,East,2023-06-07,Basic,Professional,Active,499,LinkedIn,WhatsApp
+C00577,44,Ahmedabad,West,2023-08-31,Standard,Business,Active,999,Paid Ads,Email
+C00578,28,Bhubaneswar,East,2025-09-08,Standard,Job Seeker,Active,999,Organic,WhatsApp
+C00579,58,Pune,West,2026-04-28,Basic,Student,Active,499,YouTube,WhatsApp
+C00580,43,Pune,West,2024-01-04,Basic,Student,Active,499,Paid Ads,In-app
+C00581,48,Mumbai,West,2026-05-27,Basic,Professional,Paused,499,LinkedIn,Phone
+C00582,29,Chennai,South,2026-04-08,Basic,Business,Churned,499,LinkedIn,In-app
+C00583,42,Bhubaneswar,East,2023-05-21,Standard,Professional,Active,999,Organic,Email
+C00584,27,Jaipur,North,2025-10-29,Standard,Student,Churned,999,LinkedIn,Phone
+C00585,25,Chennai,South,2025-12-24,Standard,Student,Active,999,Referral,WhatsApp
+C00586,61,Chennai,South,2023-01-03,Standard,Job Seeker,Churned,999,YouTube,Phone
+C00587,48,Lucknow,North,2025-12-21,Premium,Job Seeker,Active,1499,Instagram,Email
+C00588,23,Kolkata,East,2025-09-04,Basic,Business,Churned,499,YouTube,Phone
+C00589,25,Delhi,North,2023-01-15,Basic,Student,Active,499,Referral,WhatsApp
+C00590,59,Lucknow,North,2023-08-07,Standard,Business,Active,999,Instagram,Phone
+C00591,43,Chennai,South,2024-07-18,Standard,Professional,Paused,999,Referral,Phone
+C00592,37,Ahmedabad,West,2026-02-10,Standard,Business,Active,999,Paid Ads,Phone
+C00593,32,Ahmedabad,West,2026-09-12,Premium,Job Seeker,Active,1499,Paid Ads,WhatsApp
+C00594,53,Mumbai,West,2025-03-31,Basic,Student,Churned,499,LinkedIn,Phone
+C00595,48,Hyderabad,South,2023-07-06,Basic,Job Seeker,Churned,499,Organic,Email
+C00596,42,Delhi,North,2023-06-13,Basic,Job Seeker,Active,499,YouTube,In-app
+C00597,46,Chennai,South,2023-12-25,Basic,Student,Active,499,LinkedIn,In-app
+C00598,62,Jaipur,North,2026-05-12,Basic,Professional,Active,499,YouTube,WhatsApp
+C00599,28,Hyderabad,South,2024-05-04,Basic,Student,Active,499,Instagram,Phone
+C00600,51,Lucknow,North,2025-04-10,Standard,Student,Active,999,Paid Ads,Email
+C00601,40,Mumbai,West,2026-02-19,Standard,Business,Paused,-100,Instagram,WhatsApp
+C00602,54,Chennai,South,2025-07-20,Enterprise,Student,Paused,2499,Instagram,WhatsApp
+C00603,36,Kolkata,East,2026-02-18,Standard,Business,Active,999,Organic,In-app
+C00604,46,Bengaluru,South,2026-03-23,Premium,Job Seeker,Active,1499,YouTube,Phone
+C00605,55,Jaipur,North,2025-07-28,Premium,Student,Churned,1499,Referral,Email
+C00606,32,Delhi,North,2026-07-21,Basic,Professional,Churned,499,Instagram,Phone
+C00607,34,Lucknow,North,2023-01-20,Standard,Professional,Churned,999,Instagram,Email
+C00608,29,Kolkata,East,2024-12-01,Standard,Job Seeker,Active,999,Instagram,In-app
+C00609,61,Jaipur,North,2024-07-05,Premium,Professional,Active,1499,Referral,WhatsApp
+C00610,30,Jaipur,North,2024-06-27,Premium,Professional,Active,1499,YouTube,In-app
+C00611,61,Ahmedabad,West,2023-09-03,Premium,Job Seeker,Paused,1499,YouTube,Email
+C00612,38,Bengaluru,South,2025-09-14,Enterprise,Job Seeker,Active,2499,YouTube,In-app
+C00613,32,Bhubaneswar,East,2025-11-12,Basic,Professional,Active,499,Organic,Phone
+C00614,43,Bhubaneswar,East,2023-03-08,Premium,Professional,Active,1499,Referral,Email
+C00615,31,Bengaluru,South,2023-01-18,Standard,Job Seeker,Active,999,YouTube,Email
+C00616,34,Lucknow,North,2024-06-15,Standard,Professional,Active,999,Instagram,Phone
+C00617,31,Chennai,South,2024-01-12,Basic,Job Seeker,Active,499,Paid Ads,In-app
+C00618,54,Lucknow,North,2024-07-26,Premium,Professional,Active,1499,YouTube,WhatsApp
+C00619,42,Mumbai,West,2024-04-27,Standard,Professional,Active,999,LinkedIn,WhatsApp
+C00620,26,Bhubaneswar,East,2023-12-28,Premium,Business,Active,1499,Referral,In-app
+C00621,24,Delhi,North,2026-03-08,Standard,Professional,Active,999,Organic,WhatsApp
+C00622,39,Delhi,North,2026-07-13,Standard,Business,Active,999,Instagram,In-app
+C00623,44,Bengaluru,South,2024-06-11,Standard,Student,Active,999,Instagram,WhatsApp
+C00624,36,Chennai,South,2026-08-22,Standard,Business,Active,999,Instagram,Phone
+C00625,47,Bhubaneswar,East,2025-02-19,Premium,Professional,Active,1499,LinkedIn,In-app
+C00626,22,Kolkata,East,2026-03-16,Standard,Student,Active,999,LinkedIn,In-app
+C00627,35,Jaipur,North,2026-08-30,Basic,Job Seeker,Active,499,Instagram,Phone
+C00628,44,Lucknow,North,2025-12-02,Premium,Professional,Paused,1499,LinkedIn,Email
+C00629,62,Ahmedabad,West,2026-09-17,Standard,Student,Active,999,LinkedIn,WhatsApp
+C00630,48,Kolkata,East,2023-05-11,Basic,Student,Paused,499,Organic,Phone
+C00631,57,Bengaluru,South,2023-06-20,Premium,Professional,Active,1499,Organic,Phone
+C00632,26,Delhi,North,2024-08-04,Basic,Professional,Active,499,YouTube,WhatsApp
+C00633,38,Pune,West,2024-12-31,Basic,Job Seeker,Churned,499,Referral,In-app
+C00634,56,Bengaluru,South,2026-01-09,Standard,Job Seeker,Active,999,Paid Ads,Phone
+C00635,40,Bengaluru,South,2025-12-29,Standard,Job Seeker,Active,999,YouTube,WhatsApp
+C00636,27,Mumbai,West,2025-01-19,Standard,Business,Active,999,Organic,Email
+C00637,48,Bengaluru,South,2023-10-07,Premium,Student,Active,1499,Paid Ads,Phone
+C00638,56,Bhubaneswar,East,2025-05-31,Basic,Professional,Churned,499,Organic,In-app
+C00639,33,Jaipur,North,2026-02-22,Standard,Professional,Active,999,Paid Ads,Phone
+C00640,33,Kolkata,East,2023-06-12,Basic,Business,Active,499,Instagram,In-app
+C00641,36,Kolkata,East,2023-05-21,Basic,Student,Active,499,Paid Ads,Phone
+C00642,38,Chennai,South,2026-06-29,Standard,Student,Active,999,LinkedIn,Email
+C00643,26,Bengaluru,South,2023-07-29,Basic,Job Seeker,Active,499,Paid Ads,Email
+C00644,39,Jaipur,North,2023-01-31,Basic,Job Seeker,Active,499,Instagram,Phone
+C00645,27,Lucknow,North,2023-03-06,Standard,Student,Active,999,Instagram,Phone
+C00646,34,Mumbai,West,2024-01-07,Standard,Job Seeker,Active,999,Organic,Email
+C00647,20,Jaipur,North,2025-06-26,Standard,Professional,Active,999,Referral,Email
+C00648,61,Bengaluru,South,2024-03-02,Standard,Business,Active,999,Instagram,WhatsApp
+C00649,34,Hyderabad,South,2026-01-30,Standard,Job Seeker,Active,999,Paid Ads,In-app
+C00650,31,Jaipur,North,2023-04-17,Standard,Student,Churned,999,LinkedIn,Phone
+C00651,43,Lucknow,North,2024-07-19,Basic,Professional,Active,499,Organic,Email
+C00652,27,Chennai,South,2025-08-31,Premium,Business,Churned,1499,Organic,WhatsApp
+C00653,58,Ahmedabad,West,2026-06-20,Standard,Student,Active,999,Organic,In-app
+C00654,26,Hyderabad,South,2026-01-03,Basic,Job Seeker,Churned,499,LinkedIn,In-app
+C00655,46,Bengaluru,South,2024-12-12,Premium,Professional,Churned,1499,Organic,Phone
+C00656,49,Lucknow,North,2024-05-28,Standard,Job Seeker,Churned,999,YouTube,In-app
+C00657,52,Bengaluru,South,2024-01-24,Standard,Business,Active,999,Instagram,Phone
+C00658,53,Delhi,North,2026-05-11,Premium,Professional,Paused,1499,Organic,WhatsApp
+C00659,47,Bhubaneswar,East,2024-06-23,Basic,Student,Active,499,Paid Ads,Phone
+C00660,57,Ahmedabad,West,2026-06-23,Premium,Professional,Churned,1499,Instagram,Email
+C00661,61,Hyderabad,South,2025-03-04,Enterprise,Job Seeker,Active,2499,YouTube,WhatsApp
+C00662,25,Chennai,South,2025-04-19,Basic,Student,Active,499,YouTube,Email
+C00663,20,Pune,West,2023-09-23,Premium,Professional,Active,1499,Organic,Phone
+C00664,42,Jaipur,North,2026-03-15,Basic,Job Seeker,Active,499,YouTube,In-app
+C00665,18,Pune,West,2026-05-25,Standard,Professional,Churned,999,Paid Ads,Phone
+C00666,53,Mumbai,West,2026-08-01,Standard,Job Seeker,Active,999,Instagram,Email
+C00667,37,Chennai,South,2023-03-25,Basic,Student,Churned,499,LinkedIn,Email
+C00668,30,Mumbai,West,2025-12-24,Standard,Professional,Active,999,YouTube,WhatsApp
+C00669,58,Bengaluru,South,2025-04-30,Premium,Business,Churned,1499,Paid Ads,Phone
+C00670,29,Hyderabad,South,2023-08-02,Standard,Job Seeker,Active,999,YouTube,In-app
+C00671,40,Hyderabad,South,2026-05-13,Basic,Business,Active,499,YouTube,In-app
+C00672,38,Lucknow,North,2026-07-20,Standard,Professional,Active,999,YouTube,WhatsApp
+C00673,46,Kolkata,East,2024-06-04,Premium,Job Seeker,Active,1499,Referral,Email
+C00674,26,Pune,West,2026-05-05,Enterprise,Business,Active,2499,Organic,In-app
+C00675,62,Jaipur,North,2024-10-06,Basic,Business,Active,499,YouTube,WhatsApp
+C00676,34,Mumbai,West,2024-12-29,Basic,Business,Active,499,YouTube,WhatsApp
+C00677,43,Jaipur,North,2024-09-07,Basic,Professional,Active,499,Paid Ads,Email
+C00678,62,Lucknow,North,2023-12-21,Premium,Student,Active,1499,YouTube,In-app
+C00679,21,Pune,West,2026-03-26,Premium,Business,Active,1499,Instagram,Phone
+C00680,32,Kolkata,East,2023-09-04,Premium,Student,Churned,1499,Paid Ads,Phone
+C00681,54,Pune,West,2023-03-26,Basic,Professional,Active,499,Instagram,WhatsApp
+C00682,56,Ahmedabad,West,2025-03-15,Basic,Student,Paused,499,LinkedIn,Phone
+C00683,23,Delhi,North,2023-10-31,Premium,Job Seeker,Active,1499,YouTube,Email
+C00684,45,Bengaluru,South,2023-06-24,Standard,Professional,Active,999,LinkedIn,Phone
+C00685,30,Bengaluru,South,2025-03-20,Basic,Professional,Active,499,LinkedIn,Email
+C00686,54,Delhi,North,2024-10-24,Premium,Student,Churned,1499,Organic,Phone
+C00687,56,Kolkata,East,2024-01-26,Standard,Student,Active,999,Instagram,WhatsApp
+C00688,46,Lucknow,North,2025-06-24,Standard,Student,Active,999,LinkedIn,WhatsApp
+C00689,21,Hyderabad,South,2023-06-25,Standard,Professional,Active,999,YouTube,WhatsApp
+C00690,48,Delhi,North,2023-08-16,Basic,Student,Active,499,Instagram,WhatsApp
+C00691,34,Bengaluru,South,2026-01-24,Basic,Job Seeker,Active,499,YouTube,WhatsApp
+C00692,51,Hyderabad,South,2026-04-08,Basic,Student,Churned,499,Instagram,WhatsApp
+C00693,47,Pune,West,2026-06-19,Basic,Student,Active,499,Organic,Phone
+C00694,24,Hyderabad,South,2026-09-13,Basic,Student,Active,499,Instagram,Phone
+C00695,24,Jaipur,North,2025-11-07,Enterprise,Business,Paused,2499,Referral,Email
+C00696,19,Ahmedabad,West,2025-07-26,Basic,Student,Active,499,LinkedIn,In-app
+C00697,61,Lucknow,North,2023-11-18,Standard,Business,Active,999,Instagram,In-app
+C00698,21,Jaipur,North,2025-10-23,Enterprise,Business,Active,2499,Referral,Email
+C00699,43,Bengaluru,South,2024-04-06,Premium,Professional,Active,1499,Organic,Phone
+C00700,61,Bengaluru,South,2026-06-08,Enterprise,Professional,Churned,2499,Referral,WhatsApp
+C00701,39,Chennai,South,2024-10-01,Basic,Job Seeker,Churned,499,YouTube,WhatsApp
+C00702,30,Jaipur,North,2026-04-04,Standard,Professional,Active,999,Instagram,WhatsApp
+C00703,54,Kolkata,East,2023-10-25,Enterprise,Professional,Active,2499,Instagram,Email
+C00704,27,Bengaluru,South,2023-08-31,Standard,Student,Active,999,Instagram,Phone
+C00705,35,Kolkata,East,2026-07-28,Basic,Professional,Paused,499,LinkedIn,Email
+C00706,56,Ahmedabad,West,2026-06-07,Basic,Professional,Active,499,YouTube,WhatsApp
+C00707,48,Jaipur,North,2025-01-05,Standard,Professional,Active,999,YouTube,Phone
+C00708,26,Hyderabad,South,2025-03-04,Standard,Professional,Active,999,LinkedIn,WhatsApp
+C00709,44,Pune,West,2023-01-31,Standard,Professional,Paused,999,Paid Ads,WhatsApp
+C00710,49,Jaipur,North,2025-06-18,Basic,Business,Churned,499,Referral,WhatsApp
+C00711,42,Kolkata,East,2023-03-27,Standard,Business,Active,999,Referral,Email
+C00712,20,Bengaluru,South,2025-07-24,Basic,Professional,Churned,499,YouTube,Phone
+C00713,21,Pune,West,2025-11-23,Standard,Professional,Churned,999,Instagram,Phone
+C00714,45,Kolkata,East,2024-08-08,Premium,Business,Active,1499,YouTube,Email
+C00715,46,Bengaluru,South,2025-08-07,Premium,Student,Churned,1499,Paid Ads,Email
+C00716,44,Ahmedabad,West,2026-01-24,Premium,Business,Active,1499,Referral,Email
+C00717,23,Ahmedabad,West,2024-02-18,Standard,Business,Churned,999,Instagram,WhatsApp
+C00718,23,Mumbai,West,2025-07-09,Basic,Job Seeker,Active,499,Paid Ads,WhatsApp
+C00719,39,Kolkata,East,2023-03-31,Standard,Professional,Churned,999,LinkedIn,WhatsApp
+C00720,37,Ahmedabad,West,2023-04-16,Premium,Job Seeker,Active,1499,Instagram,WhatsApp
+C00721,34,Mumbai,West,2024-02-20,Premium,Student,Active,1499,Referral,Phone
+C00722,49,Bhubaneswar,East,2023-01-12,Standard,Professional,Active,999,LinkedIn,Phone
+C00723,18,Bhubaneswar,East,2023-06-12,Standard,Professional,Active,999,YouTube,In-app
+C00724,27,Chennai,South,2024-03-01,Standard,Student,Active,999,Paid Ads,In-app
+C00725,56,Pune,West,2023-03-08,Basic,Business,Active,499,Instagram,Email
+C00726,36,Pune,West,2024-01-01,Basic,Professional,Active,499,Referral,In-app
+C00727,42,Pune,West,2024-09-04,Basic,Student,Active,499,Referral,Email
+C00728,35,Delhi,North,2023-09-07,Standard,Business,Churned,999,YouTube,Phone
+C00729,24,Bengaluru,South,2024-03-04,Basic,Student,Active,499,Referral,In-app
+C00730,54,Kolkata,East,2024-10-10,Standard,Business,Active,999,LinkedIn,Phone
+C00731,29,Bengaluru,South,2025-10-16,Standard,Professional,Active,999,Paid Ads,In-app
+C00732,25,Jaipur,North,2023-02-19,Basic,Professional,Active,499,YouTube,Phone
+C00733,58,Kolkata,East,2024-12-17,Basic,Professional,Active,499,Organic,WhatsApp
+C00734,50,Delhi,North,2023-05-19,Basic,Business,Active,499,Organic,Email
+C00735,57,Hyderabad,South,2025-03-22,Basic,Student,Churned,499,LinkedIn,WhatsApp
+C00736,48,Lucknow,North,2026-10-09,Premium,Student,Active,1499,Paid Ads,WhatsApp
+C00737,52,Bhubaneswar,East,2025-08-01,Basic,Business,Churned,499,Referral,Phone
+C00738,61,Pune,West,2024-09-05,Premium,Business,Active,1499,YouTube,Email
+C00739,40,Jaipur,North,2024-11-10,Standard,Student,Churned,999,LinkedIn,In-app
+C00740,28,Pune,West,2025-02-07,Basic,Job Seeker,Active,499,LinkedIn,Email
+C00741,35,Delhi,North,2024-10-06,Standard,Job Seeker,Churned,999,Organic,Phone
+C00742,37,Jaipur,North,2024-09-11,Standard,Professional,Active,999,Organic,In-app
+C00743,19,Pune,West,2023-07-09,Premium,Job Seeker,Active,1499,YouTube,WhatsApp
+C00744,51,Jaipur,North,2025-09-17,Basic,Business,Churned,499,Instagram,WhatsApp
+C00745,26,Mumbai,West,2025-11-23,Premium,Professional,Active,1499,Paid Ads,Email
+C00746,37,Bhubaneswar,East,2025-12-05,Standard,Student,Active,999,Paid Ads,Email
+C00747,60,Lucknow,North,2023-04-05,Standard,Business,Active,999,Organic,In-app
+C00748,36,Hyderabad,South,2024-10-19,Premium,Business,Active,1499,YouTube,In-app
+C00749,35,Bhubaneswar,East,2024-07-12,Standard,Student,Active,999,Organic,Email
+C00750,27,Jaipur,North,2026-01-30,Standard,Business,Active,999,YouTube,WhatsApp
+C00751,52,Ahmedabad,West,2026-06-09,Basic,Job Seeker,Churned,499,Organic,WhatsApp
+C00752,42,Pune,West,2026-10-15,Standard,Student,Active,999,Organic,Phone
+C00753,58,Kolkata,East,2026-05-05,Basic,Job Seeker,Churned,499,YouTube,In-app
+C00754,60,Delhi,North,2024-02-10,Basic,Student,Churned,499,Referral,WhatsApp
+C00755,37,Mumbai,West,2025-08-17,Premium,Job Seeker,Active,1499,Referral,WhatsApp
+C00756,41,Jaipur,North,2026-06-17,Basic,Job Seeker,Active,499,LinkedIn,In-app
+C00757,25,Lucknow,North,2023-03-03,Standard,Business,Active,999,Referral,Phone
+C00758,26,Ahmedabad,West,2024-12-14,Basic,Student,Active,499,Referral,Email
+C00759,52,Lucknow,North,2023-05-26,Standard,Job Seeker,Churned,999,Referral,Phone
+C00760,48,Jaipur,North,2026-01-27,Standard,Job Seeker,Active,999,Organic,In-app
+C00761,45,Jaipur,North,2026-04-25,Premium,Business,Active,1499,YouTube,WhatsApp
+C00762,54,Ahmedabad,West,2023-06-09,Standard,Job Seeker,Churned,999,Organic,Phone
+C00763,43,Lucknow,North,2025-06-30,Standard,Student,Active,999,YouTube,Email
+C00764,59,Hyderabad,South,2025-02-15,Premium,Student,Active,1499,Organic,WhatsApp
+C00765,27,Ahmedabad,West,2026-07-26,Premium,Professional,Churned,1499,Referral,In-app
+C00766,61,Kolkata,East,2025-07-04,Standard,Business,Active,999,Instagram,In-app
+C00767,55,Kolkata,East,2024-12-06,Standard,Student,Paused,999,YouTube,Phone
+C00768,53,Ahmedabad,West,2023-05-08,Premium,Student,Active,1499,Organic,In-app
+C00769,62,Mumbai,West,2023-03-05,Premium,Job Seeker,Active,1499,Paid Ads,In-app
+C00770,60,Kolkata,East,2025-06-10,Standard,Professional,Active,999,Referral,WhatsApp
+C00771,27,Jaipur,North,2025-01-07,Standard,Business,Churned,999,Paid Ads,WhatsApp
+C00772,49,Ahmedabad,West,2026-08-20,Basic,Job Seeker,Active,499,LinkedIn,Email
+C00773,62,Ahmedabad,West,2025-05-01,Standard,Job Seeker,Churned,999,YouTube,WhatsApp
+C00774,42,Bhubaneswar,East,2026-02-04,Standard,Business,Churned,999,LinkedIn,WhatsApp
+C00775,33,Kolkata,East,2026-03-29,Standard,Business,Active,999,Referral,In-app
+C00776,41,Pune,West,2026-03-09,Enterprise,Student,Active,2499,YouTube,Phone
+C00777,35,Mumbai,West,2025-12-14,Basic,Job Seeker,Paused,499,YouTube,Email
+C00778,58,Bengaluru,west ,2023-07-01,Premium,Student,Active,1499,Paid Ads,In-app
+C00779,18,Chennai,South,2024-12-04,Basic,Job Seeker,Active,499,Referral,Phone
+C00780,36,Chennai,South,2025-05-12,Premium,Business,Active,1499,LinkedIn,Email
+C00781,58,Chennai,South,2026-02-28,Premium,Job Seeker,Active,1499,YouTube,WhatsApp
+C00782,57,Chennai,South,2024-08-20,Basic,Student,Churned,499,Instagram,Phone
+C00783,35,Mumbai,West,2023-06-07,Basic,Business,Churned,499,LinkedIn,In-app
+C00784,56,Delhi,North,2023-01-30,Premium,Professional,Churned,1499,YouTube,WhatsApp
+C00785,62,Hyderabad,South,2023-12-26,Standard,Professional,Active,999,Referral,WhatsApp
+C00786,27,Bengaluru,South,2024-12-03,Premium,Professional,Paused,1499,Referral,Phone
+C00787,28,Kolkata,East,2025-06-20,Basic,Professional,Churned,499,YouTube,In-app
+C00788,47,Pune,West,2023-08-26,Standard,Job Seeker,Active,999,Referral,In-app
+C00789,61,Bhubaneswar,East,2025-12-26,Premium,Job Seeker,Active,1499,Referral,In-app
+C00790,46,Ahmedabad,West,2025-06-09,Standard,Job Seeker,Active,999,Paid Ads,In-app
+C00791,52,Bengaluru,South,2023-03-26,Standard,Business,Active,999,Referral,In-app
+C00792,55,Lucknow,North,2023-07-21,Basic,Job Seeker,Active,499,Referral,WhatsApp
+C00793,61,Hyderabad,South,2024-02-04,Standard,Professional,Active,999,Instagram,Email
+C00794,24,Hyderabad,South,2023-05-20,Basic,Student,Active,499,Paid Ads,Phone
+C00795,20,Lucknow,North,2024-08-03,Basic,Student,Active,499,YouTube,Email
+C00796,31,Pune,West,2026-09-06,Premium,Student,Churned,1499,Paid Ads,Email
+C00797,59,Mumbai,West,2023-09-24,Premium,Professional,Active,1499,Organic,WhatsApp
+C00798,58,Delhi,North,2026-09-14,Basic,Job Seeker,Paused,499,Instagram,Phone
+C00799,22,Hyderabad,South,2024-10-24,Premium,Business,Active,1499,Organic,Phone
+C00800,34,Kolkata,East,2023-05-04,Basic,Professional,Active,499,Referral,Email
+C00801,29,Bhubaneswar,East,2024-02-15,Enterprise,Job Seeker,Active,2499,Organic,WhatsApp
+C00802,24,Bengaluru,South,2024-03-23,Premium,Job Seeker,Active,1499,Paid Ads,In-app
+C00803,34,Mumbai,West,2023-05-25,Basic,Job Seeker,Active,499,Organic,Phone
+C00804,60,Ahmedabad,West,2023-01-02,Standard,Job Seeker,Paused,999,Instagram,WhatsApp
+C00805,49,Lucknow,North,2026-03-22,Premium,Job Seeker,Active,1499,Referral,Phone
+C00806,62,Mumbai,West,2023-01-07,Standard,Job Seeker,Active,999,Organic,In-app
+C00807,59,Lucknow,North,2025-03-31,Standard,Student,Active,999,Instagram,In-app
+C00808,29,Mumbai,West,2024-08-16,Premium,Student,Active,1499,Referral,WhatsApp
+C00809,40,Delhi,North,2023-08-07,Standard,Job Seeker,Active,999,Organic,Phone
+C00810,55,Jaipur,North,2024-01-31,Basic,Professional,Active,499,Referral,Phone
+C00811,52,Mumbai,West,2026-08-10,Premium,Job Seeker,Active,1499,Organic,Email
+C00812,31,Lucknow,North,2023-03-29,Basic,Job Seeker,Active,499,Paid Ads,WhatsApp
+C00813,27,Chennai,South,2023-05-28,Basic,Job Seeker,Active,499,Paid Ads,Email
+C00814,62,Bhubaneswar,East,2026-06-20,Premium,Professional,Active,1499,Organic,WhatsApp
+C00815,24,Hyderabad,South,2024-09-21,Basic,Job Seeker,Churned,499,YouTube,WhatsApp
+C00816,56,Chennai,South,2023-08-06,Basic,Professional,Active,499,Organic,WhatsApp
+C00817,25,Kolkata,East,2026-10-21,Basic,Professional,Active,499,Instagram,WhatsApp
+C00818,35,Pune,West,2024-11-18,Standard,Professional,Active,999,Referral,WhatsApp
+C00819,55,Lucknow,North,2025-06-17,Standard,Student,Active,999,LinkedIn,Email
+C00820,49,Hyderabad,South,2023-11-20,Standard,Student,Active,999,Organic,Email
+C00821,36,Ahmedabad,West,2026-08-27,Premium,Job Seeker,Active,1499,Paid Ads,Phone
+C00822,46,Ahmedabad,West,2026-08-03,Basic,Job Seeker,Active,499,LinkedIn,WhatsApp
+C00823,49,Chennai,South,2026-05-06,Standard,Student,Active,999,Paid Ads,In-app
+C00824,25,Lucknow,North,2026-02-16,Standard,Student,Active,999,YouTube,In-app
+C00825,60,Bengaluru,South,2025-08-08,Standard,Professional,Churned,999,Instagram,Email
+C00826,48,Jaipur,North,2023-11-02,Basic,Job Seeker,Churned,499,LinkedIn,WhatsApp
+C00827,36,Hyderabad,South,2023-04-21,Premium,Professional,Active,1499,Referral,In-app
+C00828,21,Lucknow,North,2025-07-17,Standard,Professional,Active,999,LinkedIn,Email
+C00829,46,Bhubaneswar,East,2023-05-26,Standard,Business,Churned,999,Referral,WhatsApp
+C00830,38,Hyderabad,South,2024-04-16,Premium,Professional,Churned,1499,Organic,WhatsApp
+C00831,22,Kolkata,East,2025-02-08,Premium,Job Seeker,Churned,1499,YouTube,Phone
+C00832,57,Pune,West,2023-10-24,Premium,Job Seeker,Active,1499,LinkedIn,Phone
+C00833,35,Lucknow,North,2024-02-02,Basic,Professional,Active,499,Instagram,WhatsApp
+C00834,25,Pune,West,2023-05-03,Standard,Job Seeker,Active,999,Referral,Phone
+C00835,56,Ahmedabad,West,2024-03-26,Premium,Professional,Churned,1499,Paid Ads,WhatsApp
+C00836,51,Chennai,South,2024-04-15,Enterprise,Job Seeker,Active,2499,LinkedIn,Phone
+C00837,33,Bhubaneswar,East,2025-05-26,Basic,Professional,Churned,499,Instagram,Phone
+C00838,54,Chennai,South,2026-04-26,Basic,Student,Paused,499,Referral,Email
+C00839,51,Pune,West,2025-10-29,Enterprise,Job Seeker,Active,2499,Referral,Email
+C00840,18,Bhubaneswar,East,2023-06-20,Standard,Job Seeker,Active,999,LinkedIn,WhatsApp
+C00841,19,Lucknow,North,2026-08-19,Basic,Job Seeker,Paused,499,Paid Ads,In-app
+C00842,19,Ahmedabad,West,2026-03-14,Standard,Job Seeker,Churned,999,Referral,WhatsApp
+C00843,58,Kolkata,East,2025-01-28,Basic,Student,Active,499,Paid Ads,Email
+C00844,36,Kolkata,East,2024-11-12,Premium,Job Seeker,Active,1499,Instagram,WhatsApp
+C00845,21,Hyderabad,South,2024-11-18,Basic,Business,Churned,499,Organic,Email
+C00846,41,Kolkata,East,2026-06-21,Standard,Professional,Active,999,Paid Ads,Email
+C00847,39,Bengaluru,South,2024-02-24,Standard,Professional,Active,999,YouTube,Email
+C00848,62,Hyderabad,South,2026-04-03,Standard,Professional,Churned,999,Paid Ads,WhatsApp
+C00849,45,Lucknow,North,2024-07-01,Standard,Business,Active,999,Organic,Email
+C00850,25,Lucknow,North,2025-09-22,Basic,Job Seeker,Active,499,Paid Ads,In-app
+C00851,22,Bhubaneswar,East,2026-10-10,Standard,Professional,Paused,999,Referral,Email
+C00852,22,Mumbai,West,2024-01-02,Standard,Student,Active,999,LinkedIn,In-app
+C00853,31,Mumbai,West,2025-10-13,Standard,Student,Active,999,Instagram,Phone
+C00854,44,Hyderabad,South,2023-09-28,Standard,Job Seeker,Active,999,Paid Ads,Email
+C00855,32,Delhi,North,2023-02-15,Basic,Business,Churned,499,Referral,In-app
+C00856,60,Hyderabad,South,2024-10-30,Standard,Job Seeker,Active,999,Referral,In-app
+C00857,34,Chennai,South,2024-09-19,Basic,Professional,Active,499,Referral,In-app
+C00858,36,Delhi,North,2023-04-07,Premium,Job Seeker,Active,1499,LinkedIn,WhatsApp
+C00859,62,Bengaluru,South,2023-12-26,Basic,Professional,Churned,499,LinkedIn,WhatsApp
+C00860,46,Mumbai,West,2024-10-10,Basic,Business,Active,499,Instagram,WhatsApp
+C00861,40,Jaipur,North,2023-03-13,Standard,Professional,Active,999,Instagram,Phone
+C00862,19,Bengaluru,South,2025-12-28,Enterprise,Job Seeker,Active,2499,Referral,WhatsApp
+C00863,52,Bhubaneswar,East,2023-11-16,Premium,Business,Active,1499,Paid Ads,In-app
+C00864,54,Bhubaneswar,East,2026-03-20,Premium,Job Seeker,Active,1499,Instagram,Email
+C00865,25,Bhubaneswar,East,2023-10-13,Premium,Business,Active,1499,Organic,Phone
+C00866,38,Chennai,South,2025-07-02,Premium,Student,Active,1499,YouTube,WhatsApp
+C00867,23,Chennai,South,2024-07-23,Standard,Job Seeker,Active,999,Paid Ads,Email
+C00868,56,Bengaluru,South,2025-10-01,Standard,Student,Active,999,Paid Ads,In-app
+C00869,41,Kolkata,East,2025-05-25,Basic,Student,Active,499,Instagram,In-app
+C00870,23,Lucknow,North,2025-07-01,Basic,Professional,Churned,499,Paid Ads,Phone
+C00871,45,Kolkata,East,2024-08-14,Premium,Job Seeker,Active,1499,LinkedIn,Email
+C00872,51,Ahmedabad,West,2025-08-30,Basic,Business,Paused,499,Organic,Phone
+C00873,44,Mumbai,West,2026-08-01,Basic,Professional,Paused,499,YouTube,Phone
+C00874,42,Chennai,South,2023-10-08,Premium,Business,Active,1499,YouTube,Phone
+C00875,37,Pune,West,2024-09-10,Premium,Job Seeker,Churned,1499,YouTube,Phone
+C00876,37,Jaipur,North,2023-01-06,Basic,Job Seeker,Active,499,Organic,In-app
+C00877,25,Kolkata,East,2026-08-13,Basic,Business,Active,499,Referral,Email
+C00878,45,Chennai,South,2026-04-05,Premium,Business,Active,1499,Paid Ads,Phone
+C00879,34,Mumbai,West,2026-03-24,Standard,Professional,Active,999,YouTube,Email
+C00880,21,Ahmedabad,West,2023-10-05,Basic,Business,Active,499,Instagram,Phone
+C00881,36,Hyderabad,South,2024-12-30,Premium,Student,Active,1499,YouTube,WhatsApp
+C00882,28,Hyderabad,South,2023-07-13,Basic,Business,Active,499,Instagram,In-app
+C00883,55,Delhi,North,2025-01-12,Standard,Business,Active,999,LinkedIn,Email
+C00884,44,Ahmedabad,West,2025-02-02,Standard,Business,Churned,999,LinkedIn,Email
+C00885,53,Jaipur,North,2024-03-28,Basic,Student,Churned,499,Referral,Phone
+C00886,48,Mumbai,West,2023-09-26,Basic,Business,Paused,499,Instagram,In-app
+C00887,39,Ahmedabad,West,2026-05-08,Premium,Professional,Active,1499,Paid Ads,In-app
+C00888,62,Pune,West,2023-08-31,Premium,Professional,Active,1499,Paid Ads,WhatsApp
+C00889,45,Delhi,North,2023-09-24,Basic,Student,Paused,499,Organic,Email
+C00890,20,Bhubaneswar,East,2023-03-29,Premium,Student,Active,1499,Referral,Email
+C00891,24,Delhi,North,2024-09-09,Basic,Student,Active,499,YouTube,WhatsApp
+C00892,19,Chennai,South,2024-01-14,Premium,Student,Active,1499,LinkedIn,In-app
+C00893,57,Chennai,South,2023-11-25,Basic,Professional,Churned,499,YouTube,Email
+C00894,30,Mumbai,West,2023-01-29,Premium,Business,Active,1499,LinkedIn,Email
+C00895,48,Mumbai,West,2025-10-29,Premium,Business,Churned,1499,Paid Ads,WhatsApp
+C00896,40,Bhubaneswar,East,2023-08-08,Standard,Job Seeker,Active,999,Referral,WhatsApp
+C00897,38,Bengaluru,South,2023-08-20,Basic,Student,Churned,499,Referral,Email
+C00898,53,Bengaluru,South,2025-01-09,Basic,Student,Churned,499,Organic,In-app
+C00899,37,Bhubaneswar,East,2024-08-03,Basic,Job Seeker,Active,499,LinkedIn,Phone
+C00900,22,Delhi,North,2025-05-26,Enterprise,Job Seeker,Active,2499,Paid Ads,In-app
+C00901,24,Ahmedabad,West,2026-10-12,Basic,Job Seeker,Active,499,Referral,Email
+C00902,24,Mumbai,West,2025-03-31,Basic,Professional,Churned,499,Organic,In-app
+C00903,43,Jaipur,North,2026-05-03,Basic,Student,Churned,499,LinkedIn,Phone
+C00904,59,Bhubaneswar,East,2026-04-06,Basic,Job Seeker,Active,499,Instagram,Phone
+C00905,50,Hyderabad,South,2025-04-08,Standard,Business,Paused,999,LinkedIn,Phone
+C00906,58,Mumbai,West,2025-09-29,Basic,Professional,Active,499,Organic,Email
+C00907,29,Pune,West,2025-10-17,Premium,Job Seeker,Active,1499,YouTube,In-app
+C00908,22,Ahmedabad,West,2026-06-30,Basic,Job Seeker,Active,499,Referral,WhatsApp
+C00909,52,Delhi,North,2025-10-01,Standard,Business,Active,999,YouTube,Email
+C00910,38,Pune,West,2023-09-01,Enterprise,Job Seeker,Active,2499,Referral,Phone
+C00911,37,Pune,West,2026-02-14,Basic,Professional,Active,499,Referral,Phone
+C00912,25,Ahmedabad,West,2025-03-07,Basic,Job Seeker,Active,499,Paid Ads,Phone
+C00913,43,Bhubaneswar,East,2023-11-17,Standard,Business,Active,999,Referral,Phone
+C00914,19,Chennai,South,2024-08-05,Standard,Student,Active,999,LinkedIn,In-app
+C00915,58,Lucknow,North,2026-04-10,Premium,Business,Active,1499,Referral,Email
+C00916,21,Kolkata,East,2025-01-01,Basic,Professional,Active,499,LinkedIn,WhatsApp
+C00917,22,Hyderabad,South,2023-06-23,Basic,Business,Paused,499,Organic,In-app
+C00918,60,Ahmedabad,West,2024-10-29,Basic,Job Seeker,Active,499,YouTube,Phone
+C00919,38,Delhi,North,2025-08-19,Basic,Job Seeker,Active,499,YouTube,Phone
+C00920,61,Lucknow,North,2025-09-27,Standard,Professional,Active,999,Instagram,Phone
+C00921,57,Bengaluru,South,2026-09-28,Premium,Business,Active,1499,Instagram,Phone
+C00922,52,Jaipur,North,2023-06-04,Standard,Professional,Churned,999,Instagram,In-app
+C00923,32,Pune,West,2026-03-20,Basic,Student,Active,499,Paid Ads,Email
+C00924,51,Chennai,South,2023-05-18,Basic,Job Seeker,Active,499,Referral,WhatsApp
+C00925,50,Lucknow,North,2026-08-27,Premium,Business,Churned,1499,Referral,In-app
+C00926,47,Jaipur,North,2024-05-29,Standard,Professional,Active,999,Organic,WhatsApp
+C00927,47,Chennai,South,2026-09-15,Standard,Business,Paused,999,Paid Ads,Phone
+C00928,41,Chennai,South,2023-05-03,Standard,Job Seeker,Active,999,LinkedIn,WhatsApp
+C00929,44,Ahmedabad,West,2024-09-06,Premium,Business,Churned,1499,Organic,WhatsApp
+C00930,34,Kolkata,East,2024-08-10,Basic,Professional,Active,499,Referral,WhatsApp
+C00931,37,Mumbai,West,2023-02-26,Basic,Job Seeker,Active,499,Referral,Phone
+C00932,35,Kolkata,East,2023-03-17,Standard,Professional,Active,999,Organic,In-app
+C00933,20,Delhi,North,2023-12-27,Standard,Job Seeker,Active,999,Organic,Email
+C00934,44,Mumbai,West,2024-09-02,Basic,Business,Churned,499,Paid Ads,Email
+C00935,54,Kolkata,East,2023-10-15,Premium,Student,Active,1499,YouTube,In-app
+C00936,38,Bhubaneswar,East,2024-05-02,Premium,Business,Active,1499,YouTube,Phone
+C00937,29,Jaipur,North,2024-03-22,Premium,Professional,Active,1499,Instagram,Phone
+C00938,52,Kolkata,East,2026-04-22,Basic,Business,Active,499,Paid Ads,Email
+C00939,35,Lucknow,North,2025-08-30,Standard,Professional,Churned,999,Instagram,Phone
+C00940,56,Lucknow,North,2023-02-13,Premium,Student,Active,1499,Paid Ads,Email
+C00941,58,Hyderabad,South,2026-02-05,Basic,Business,Active,499,Paid Ads,Email
+C00942,43,Bengaluru,South,2025-06-25,Premium,Business,Active,1499,Instagram,Email
+C00943,58,Jaipur,North,2023-11-25,Basic,Business,Paused,499,Paid Ads,Phone
+C00944,49,Pune,West,2023-06-14,Basic,Job Seeker,Churned,499,Paid Ads,Phone
+C00945,62,Lucknow,North,2023-07-25,Standard,Business,Churned,999,YouTube,Email
+C00946,47,Lucknow,North,2026-01-26,Standard,Student,Churned,999,Organic,WhatsApp
+C00947,43,Hyderabad,South,2026-08-05,Standard,Professional,Active,999,Paid Ads,In-app
+C00948,51,Lucknow,North,2023-08-15,Standard,Professional,Active,999,YouTube,Phone
+C00949,61,Lucknow,North,2023-10-01,Standard,Business,Active,999,Instagram,WhatsApp
+C00950,42,Mumbai,West,2024-01-08,Standard,Professional,Active,999,Organic,Email
+C00951,23,Bengaluru,South,2026-07-07,Standard,Job Seeker,Active,999,LinkedIn,In-app
+C00952,34,Ahmedabad,West,2026-06-19,Basic,Professional,Active,499,Organic,In-app
+C00953,51,Ahmedabad,West,2023-08-29,Premium,Job Seeker,Active,1499,Referral,Phone
+C00954,35,Mumbai,West,2024-02-21,Basic,Business,Active,499,Paid Ads,Phone
+C00955,36,Kolkata,East,2024-02-28,Basic,Professional,Active,499,Referral,WhatsApp
+C00956,34,Kolkata,East,2023-02-28,Premium,Professional,Active,1499,YouTube,Phone
+C00957,18,Jaipur,North,2026-08-18,Standard,Job Seeker,Active,999,LinkedIn,In-app
+C00958,56,Kolkata,East,2025-02-24,Standard,Business,Churned,999,Organic,Email
+C00959,48,Bengaluru,South,2024-11-12,Basic,Business,Paused,499,YouTube,Email
+C00960,43,Pune,West,2026-06-23,Basic,Business,Active,499,LinkedIn,Email
+C00961,39,Chennai,South,2023-12-14,Basic,Job Seeker,Active,499,LinkedIn,Email
+C00962,25,Lucknow,North,2025-06-05,Standard,Business,Active,999,Organic,WhatsApp
+C00963,45,Bhubaneswar,East,2024-07-29,Premium,Business,Churned,1499,Instagram,In-app
+C00964,49,Bengaluru,South,2023-12-04,Basic,Professional,Active,499,YouTube,Phone
+C00965,20,Pune,West,2023-04-22,Basic,Job Seeker,Active,499,Instagram,WhatsApp
+C00966,40,Bhubaneswar,East,2025-10-10,Standard,Job Seeker,Active,999,Referral,Phone
+C00967,23,Mumbai,West,2023-10-31,Premium,Professional,Active,1499,Instagram,WhatsApp
+C00968,60,Ahmedabad,West,2024-07-12,Premium,Professional,Active,1499,YouTube,Email
+C00969,22,Bengaluru,South,2024-01-05,Premium,Professional,Active,1499,Referral,Email
+C00970,25,Lucknow,North,2026-10-27,Basic,Job Seeker,Paused,499,Instagram,Email
+C00971,60,Lucknow,North,2023-06-16,Basic,Job Seeker,Active,499,Referral,In-app
+C00972,59,Chennai,South,2024-11-05,Standard,Job Seeker,Paused,999,Instagram,WhatsApp
+C00973,21,Jaipur,North,2026-08-11,Premium,Student,Active,1499,YouTube,Phone
+C00974,43,Mumbai,West,2023-12-31,Standard,Student,Active,999,Organic,WhatsApp
+C00975,59,Ahmedabad,West,2025-04-04,Standard,Professional,Active,999,Organic,In-app
+C00976,56,Bhubaneswar,East,2024-09-27,Premium,Professional,Churned,1499,Instagram,Email
+C00977,42,Lucknow,North,2025-09-29,Standard,Job Seeker,Active,999,Instagram,Phone
+C00978,45,Mumbai,West,2025-01-24,Premium,Job Seeker,Active,1499,Organic,Email
+C00979,59,Bengaluru,South,2025-08-07,Basic,Professional,Active,499,Referral,Email
+C00980,48,Delhi,North,2023-06-12,Standard,Business,Churned,999,LinkedIn,WhatsApp
+C00981,36,Hyderabad,South,2024-05-24,Premium,Student,Active,1499,YouTube,Email
+C00982,24,Pune,West,2025-11-11,Standard,Job Seeker,Active,999,Paid Ads,In-app
+C00983,19,Lucknow,North,2023-06-17,Basic,Student,Churned,499,Paid Ads,Phone
+C00984,44,Ahmedabad,West,2025-03-15,Premium,Business,Active,1499,Instagram,Phone
+C00985,29,Hyderabad,South,2024-06-26,Standard,Professional,Active,999,LinkedIn,Email
+C00986,52,Chennai,South,2026-10-11,Basic,Student,Active,499,Organic,Phone
+C00987,62,Mumbai,West,2026-09-05,Basic,Job Seeker,Active,499,Paid Ads,Phone
+C00988,61,Delhi,North,2026-06-17,Standard,Job Seeker,Active,999,Instagram,Email
+C00989,19,Ahmedabad,West,2024-01-26,Basic,Professional,Active,499,Organic,WhatsApp
+C00990,58,Bhubaneswar,East,2026-08-23,Standard,Professional,Active,999,Organic,In-app
+C00991,28,Bhubaneswar,East,2025-05-14,Basic,Professional,Active,499,Paid Ads,Phone
+C00992,30,Bhubaneswar,East,2025-07-09,Standard,Business,Active,999,YouTube,Phone
+C00993,45,Pune,West,2023-07-30,Basic,Job Seeker,Active,499,Referral,In-app
+C00994,57,Pune,West,2025-09-22,Standard,Job Seeker,Active,999,LinkedIn,Email
+C00995,22,Bengaluru,South,2026-03-26,Basic,Business,Active,499,Paid Ads,Phone
+C00996,40,Bhubaneswar,East,2026-06-29,Basic,Job Seeker,Paused,499,Paid Ads,Phone
+C00997,46,Pune,West,2024-01-29,Basic,Professional,Active,499,YouTube,WhatsApp
+C00998,60,Chennai,South,2024-11-25,Premium,Job Seeker,Paused,1499,LinkedIn,In-app
+C00999,41,Kolkata,East,2026-10-10,Enterprise,Job Seeker,Active,2499,LinkedIn,WhatsApp
+C01000,26,Delhi,North,2023-06-26,Standard,Professional,Active,999,LinkedIn,WhatsApp
+C01001,49,Chennai,South,2025-05-01,Standard,Business,Paused,999,LinkedIn,WhatsApp
+C01002,34,Bengaluru,South,2023-02-07,Basic,Business,Active,499,Paid Ads,WhatsApp
+C01003,22,Ahmedabad,West,2025-10-28,Premium,Business,Active,1499,Referral,Email
+C01004,34,Chennai,South,2026-02-24,Basic,Business,Active,499,Instagram,Email
+C01005,50,Bengaluru,South,2023-11-06,Basic,Student,Churned,499,Paid Ads,Email
+C01006,57,Bhubaneswar,East,2023-08-16,Premium,Student,Paused,1499,YouTube,Email
+C01007,31,Bengaluru,South,2026-07-14,Basic,Business,Active,499,LinkedIn,In-app
+C01008,24,Bhubaneswar,East,2025-10-17,Premium,Professional,Churned,1499,Paid Ads,In-app
+C01009,46,Lucknow,North,2023-09-09,Premium,Job Seeker,Churned,1499,Organic,WhatsApp
+C01010,35,Bhubaneswar,East,2025-10-31,Basic,Business,Active,499,Paid Ads,Phone
+C01011,51,Lucknow,North,2024-05-17,Standard,Job Seeker,Active,999,LinkedIn,WhatsApp
+C01012,51,Kolkata,East,2025-04-18,Standard,Business,Churned,999,Organic,Phone
+C01013,23,Ahmedabad,West,2025-11-25,Premium,Business,Paused,1499,Instagram,Phone
+C01014,60,Ahmedabad,West,2025-03-16,Standard,Professional,Churned,999,YouTube,Email
+C01015,36,Hyderabad,South,2026-09-14,Enterprise,Job Seeker,Churned,2499,Referral,In-app
+C01016,51,Lucknow,North,2023-01-17,Premium,Professional,Churned,1499,Paid Ads,Phone
+C01017,57,Bhubaneswar,East,2026-01-19,Standard,Job Seeker,Active,999,Paid Ads,In-app
+C01018,23,Hyderabad,South,2024-02-09,Standard,Student,Churned,999,YouTube,In-app
+C01019,52,Kolkata,East,2023-09-16,Standard,Business,Active,999,LinkedIn,Email
+C01020,58,Bengaluru,South,2025-12-03,Standard,Professional,Active,999,Organic,Email
+C01021,37,Bengaluru,South,2024-05-09,Standard,Job Seeker,Churned,999,YouTube,Email
+C01022,40,Pune,West,2024-06-15,Premium,Student,Active,1499,Organic,Email
+C01023,33,Bhubaneswar,East,2023-01-11,Basic,Professional,Active,499,Instagram,In-app
+C01024,42,Delhi,North,2026-03-19,Standard,Professional,Active,999,Organic,In-app
+C01025,27,Bengaluru,South,2025-01-09,Standard,Job Seeker,Active,999,Referral,Email
+C01026,46,Mumbai,West,2023-09-24,Basic,Student,Active,499,Instagram,Phone
+C01027,55,Chennai,South,2025-03-19,Standard,Job Seeker,Churned,999,Paid Ads,Phone
+C01028,44,Bhubaneswar,East,2025-09-29,Standard,Professional,Churned,999,LinkedIn,WhatsApp
+C01029,50,Bhubaneswar,East,2023-09-22,Standard,Student,Paused,999,Paid Ads,WhatsApp
+C01030,41,Bhubaneswar,East,2023-11-18,Standard,Student,Paused,999,YouTube,Phone
+C01031,51,Mumbai,West,2026-03-16,Basic,Professional,Active,499,Organic,In-app
+C01032,19,Delhi,North,2024-09-13,Enterprise,Professional,Active,2499,LinkedIn,Phone
+C01033,31,Pune,West,2024-09-16,Premium,Professional,Churned,1499,Paid Ads,Phone
+C01034,20,Pune,West,2024-12-15,Basic,Job Seeker,Active,499,Referral,In-app
+C01035,48,Chennai,South,2024-11-22,Standard,Professional,Churned,999,LinkedIn,Phone
+C01036,38,Bhubaneswar,East,2023-11-02,Standard,Student,Churned,999,YouTube,Phone
+C01037,20,Kolkata,East,2025-03-20,Basic,Job Seeker,Active,499,Paid Ads,In-app
+C01038,54,Hyderabad,South,2023-12-06,Basic,Business,Churned,499,YouTube,Email
+C01039,52,Hyderabad,South,2024-01-30,Standard,Student,Paused,999,YouTube,WhatsApp
+C01040,52,Bhubaneswar,East,2023-02-08,Standard,Professional,Active,999,Organic,In-app
+C01041,52,Jaipur,North,2026-04-01,Basic,Business,Active,499,Referral,Email
+C01042,29,Bhubaneswar,East,2023-02-17,Premium,Job Seeker,Active,1499,Organic,In-app
+C01043,52,Kolkata,East,2023-08-23,Basic,Professional,Paused,499,Instagram,WhatsApp
+C01044,44,Ahmedabad,West,2023-07-03,Basic,Professional,Active,499,Organic,In-app
+C01045,24,Ahmedabad,West,2023-04-30,Basic,Business,Active,499,LinkedIn,Phone
+C01046,33,Lucknow,North,2023-09-05,Basic,Professional,Active,499,Referral,Phone
+C01047,44,Mumbai,West,2024-10-13,Basic,Student,Active,499,Referral,Email
+C01048,55,Kolkata,East,2023-02-08,Standard,Student,Active,999,LinkedIn,WhatsApp
+C01049,58,Delhi,North,2025-07-02,Standard,Professional,Active,999,LinkedIn,In-app
+C01050,45,Bengaluru,South,2024-05-17,Enterprise,Job Seeker,Active,2499,Organic,Email
+C01051,28,Bhubaneswar,East,2026-06-25,Enterprise,Student,Active,2499,Organic,Phone
+C01052,40,Delhi,North,2026-10-24,Standard,Professional,Active,999,YouTube,In-app
+C01053,37,Pune,West,2025-12-29,Basic,Student,Active,499,Referral,Email
+C01054,31,Ahmedabad,West,2024-07-26,Standard,Business,Churned,999,Paid Ads,In-app
+C01055,60,Hyderabad,South,2025-07-16,Basic,Business,Active,499,Instagram,WhatsApp
+C01056,62,Bhubaneswar,East,2024-11-03,Enterprise,Professional,Active,2499,Paid Ads,Email
+C01057,44,Chennai,South,2023-01-20,Standard,Job Seeker,Active,999,Referral,Email
+C01058,60,Hyderabad,South,2026-01-08,Standard,Job Seeker,Active,999,Paid Ads,Email
+C01059,40,Lucknow,North,2025-02-09,Enterprise,Job Seeker,Churned,2499,LinkedIn,Email
+C01060,32,Mumbai,West,2024-01-31,Standard,Student,Active,999,Instagram,In-app
+C01061,32,Jaipur,North,2026-06-10,Basic,Professional,Active,499,Referral,In-app
+C01062,30,Pune,West,2026-05-26,Basic,Job Seeker,Active,499,Organic,In-app
+C01063,60,Chennai,South,2023-12-16,Standard,Professional,Active,999,Organic,WhatsApp
+C01064,51,Mumbai,West,2026-03-13,Basic,Business,Churned,499,LinkedIn,Email
+C01065,47,Hyderabad,South,2024-06-01,Standard,Student,Churned,999,Referral,Email
+C01066,61,Lucknow,North,2025-04-13,Standard,Job Seeker,Active,999,Referral,In-app
+C01067,44,Bengaluru,South,2024-04-04,Premium,Job Seeker,Active,1499,Instagram,Email
+C01068,19,Kolkata,East,2023-06-17,Basic,Professional,Churned,499,Paid Ads,Phone
+C01069,37,Mumbai,West,2024-02-08,Premium,Student,Active,1499,Paid Ads,Email
+C01070,58,Pune,West,2023-02-19,Standard,Business,Active,999,Instagram,WhatsApp
+C01071,39,Mumbai,West,2024-11-28,Standard,Professional,Churned,999,Organic,Phone
+C01072,21,Mumbai,West,2026-03-31,Standard,Student,Active,999,Referral,In-app
+C01073,46,Mumbai,West,2023-05-07,Premium,Student,Paused,1499,Instagram,Phone
+C01074,36,Mumbai,West,2023-04-25,Basic,Job Seeker,Active,499,Referral,Email
+C01075,60,Chennai,South,2024-04-22,Premium,Student,Churned,1499,Referral,Phone
+C01076,39,Bhubaneswar,East,2026-06-24,Premium,Student,Active,1499,Referral,In-app
+C01077,22,Chennai,South,2023-07-30,Basic,Professional,Active,499,YouTube,WhatsApp
+C01078,57,Hyderabad,South,2024-12-28,Standard,Job Seeker,Active,999,LinkedIn,WhatsApp
+C01079,55,Ahmedabad,West,2023-05-04,Premium,Job Seeker,Active,1499,YouTube,In-app
+C01080,27,Delhi,North,2026-01-13,Standard,Job Seeker,Churned,999,Instagram,In-app
+C01081,60,Delhi,North,2023-01-17,Standard,Professional,Active,999,Organic,WhatsApp
+C01082,45,Bengaluru,South,2026-02-19,Premium,Business,Churned,1499,LinkedIn,WhatsApp
+C01083,60,Hyderabad,South,2023-05-21,Premium,Job Seeker,Active,1499,Paid Ads,Phone
+C01084,39,Chennai,South,2026-03-30,Standard,Business,Active,999,Referral,In-app
+C01085,18,Ahmedabad,West,2023-03-28,Basic,Professional,Active,499,Paid Ads,WhatsApp
+C01086,39,Bhubaneswar,East,2024-05-04,Standard,Job Seeker,Active,999,LinkedIn,Phone
+C01087,22,Ahmedabad,West,2023-01-14,Premium,Business,Active,1499,Organic,Email
+C01088,41,Ahmedabad,West,2024-02-03,Basic,Student,Active,499,Organic,WhatsApp
+C01089,29,Jaipur,North,2024-03-24,Basic,Business,Churned,499,YouTube,WhatsApp
+C01090,24,Ahmedabad,West,2023-12-27,Basic,Student,Churned,499,Paid Ads,WhatsApp
+C01091,31,Kolkata,East,2023-08-16,Standard,Business,Active,999,Referral,WhatsApp
+C01092,51,Lucknow,North,2026-09-15,Premium,Job Seeker,Active,1499,Paid Ads,Email
+C01093,30,Mumbai,West,2023-09-25,Basic,Job Seeker,Churned,499,Paid Ads,In-app
+C01094,20,Lucknow,North,2026-07-26,Standard,Professional,Active,999,YouTube,In-app
+C01095,35,Ahmedabad,West,2023-04-20,Basic,Professional,Active,499,YouTube,Phone
+C01096,57,Jaipur,North,2025-08-21,Standard,Student,Churned,999,LinkedIn,Phone
+C01097,47,Hyderabad,South,2025-02-05,Premium,Professional,Active,1499,Instagram,In-app
+C01098,55,Bengaluru,South,2025-10-10,Standard,Job Seeker,Active,999,Paid Ads,Email
+C01099,33,Jaipur,North,2024-02-20,Basic,Job Seeker,Active,499,LinkedIn,In-app
+C01100,41,Kolkata,East,2026-03-16,Premium,Business,Active,1499,YouTube,Email
+C01101,40,Ahmedabad,West,2024-08-27,Premium,Professional,Active,1499,YouTube,Email
+C01102,47,Bhubaneswar,East,2024-11-19,Standard,Job Seeker,Active,999,Referral,In-app
+C01103,46,Bhubaneswar,East,2025-02-22,Basic,Professional,Active,499,Instagram,Email
+C01104,50,Lucknow,North,2024-08-26,Premium,Student,Churned,1499,Instagram,WhatsApp
+C01105,30,Mumbai,West,2025-01-07,Basic,Business,Active,499,LinkedIn,In-app
+C01106,30,Delhi,North,2026-10-31,Basic,Professional,Churned,499,Paid Ads,In-app
+C01107,43,Pune,West,2024-07-31,Premium,Job Seeker,Churned,1499,YouTube,Email
+C01108,32,Bhubaneswar,East,2023-11-02,Standard,Professional,Churned,999,Paid Ads,WhatsApp
+C01109,47,Bhubaneswar,East,2026-04-17,Basic,Job Seeker,Churned,499,Instagram,Email
+C01110,62,Lucknow,North,2025-05-28,Premium,Job Seeker,Churned,1499,LinkedIn,Phone
+C01111,54,Bhubaneswar,East,2023-03-03,Premium,Professional,Active,1499,Instagram,Email
+C01112,44,Bhubaneswar,East,2024-12-27,Premium,Job Seeker,Active,1499,Paid Ads,Phone
+C01113,20,Bengaluru,South,2026-04-17,Basic,Professional,Active,499,LinkedIn,In-app
+C01114,54,Chennai,South,2026-05-19,Standard,Job Seeker,Paused,999,Referral,WhatsApp
+C01115,24,Kolkata,East,2025-03-02,Basic,Business,Active,499,YouTube,Phone
+C01116,61,Hyderabad,South,2023-07-10,Premium,Professional,Active,1499,Organic,Phone
+C01117,42,Pune,West,2023-05-23,Basic,Business,Paused,499,LinkedIn,WhatsApp
+C01118,41,Delhi,North,2023-05-24,Standard,Student,Active,999,LinkedIn,In-app
+C01119,44,Kolkata,East,2023-08-15,Standard,Job Seeker,Active,999,Paid Ads,Email
+C01120,31,Kolkata,East,2024-02-27,Enterprise,Business,Active,2499,Referral,Phone
+C01121,50,Ahmedabad,West,2024-09-27,Standard,Job Seeker,Active,999,Instagram,WhatsApp
+C01122,43,Pune,West,2025-07-01,Enterprise,Professional,Active,2499,YouTube,In-app
+C01123,20,Chennai,South,2025-07-31,Premium,Student,Active,1499,Instagram,Phone
+C01124,29,Lucknow,North,2024-09-01,Standard,Job Seeker,Active,999,LinkedIn,WhatsApp
+C01125,60,Chennai,South,2025-07-26,Premium,Professional,Active,1499,Paid Ads,Email
+C01126,28,Kolkata,East,2023-03-31,Standard,Business,Active,999,Paid Ads,In-app
+C01127,44,Hyderabad,South,2024-03-20,Premium,Student,Churned,1499,Instagram,Email
+C01128,28,Mumbai,West,2024-10-29,Standard,Business,Active,999,LinkedIn,Email
+C01129,47,Bhubaneswar,East,2026-08-01,Basic,Job Seeker,Churned,499,Instagram,Phone
+C01130,26,Jaipur,North,2023-01-22,Standard,Business,Active,999,Paid Ads,Phone
+C01131,33,Bhubaneswar,East,2023-06-19,Standard,Job Seeker,Active,999,LinkedIn,Phone
+C01132,56,Delhi,North,2023-12-16,Premium,Student,Churned,1499,LinkedIn,In-app
+C01133,60,Mumbai,West,2025-03-11,Standard,Student,Active,999,Paid Ads,In-app
+C01134,20,Ahmedabad,West,2023-12-31,Standard,Professional,Active,999,Referral,Email
+C01135,60,Hyderabad,South,2026-08-05,Premium,Student,Active,1499,Referral,In-app
+C01136,42,Bhubaneswar,East,2023-01-10,Basic,Professional,Active,499,LinkedIn,In-app
+C01137,18,Jaipur,North,2023-02-02,Basic,Business,Active,499,LinkedIn,Email
+C01138,60,Jaipur,North,2023-07-17,Enterprise,Professional,Churned,2499,Paid Ads,WhatsApp
+C01139,38,Pune,West,2023-08-09,Standard,Professional,Churned,999,YouTube,WhatsApp
+C01140,31,Bengaluru,South,2025-05-26,Standard,Student,Active,999,Instagram,In-app
+C01141,42,Ahmedabad,West,2026-09-01,Basic,Professional,Active,499,Referral,WhatsApp
+C01142,41,Mumbai,West,2024-07-24,Standard,Student,Active,999,Organic,WhatsApp
+C01143,24,Kolkata,East,2026-05-11,Basic,Professional,Active,499,Instagram,Email
+C01144,61,Chennai,South,2026-07-16,Basic,Professional,Churned,499,Instagram,WhatsApp
+C01145,60,Hyderabad,South,2024-10-13,Premium,Job Seeker,Paused,1499,Organic,In-app
+C01146,50,Pune,West,2026-04-13,Standard,Professional,Active,999,YouTube,Email
+C01147,45,Jaipur,North,2023-09-12,Basic,Professional,Active,499,YouTube,Email
+C01148,27,Pune,West,2025-10-18,Basic,Job Seeker,Active,499,LinkedIn,Email
+C01149,46,Jaipur,North,2026-05-09,Premium,Business,Paused,1499,LinkedIn,In-app
+C01150,44,Lucknow,North,2023-03-23,Standard,Business,Active,999,Organic,WhatsApp
+C01151,60,Lucknow,North,2024-02-26,Basic,Professional,Active,499,Paid Ads,WhatsApp
+C01152,46,Chennai,South,2025-12-03,Premium,Student,Active,1499,Organic,Phone
+C01153,27,Mumbai,West,2023-04-17,Enterprise,Professional,Active,2499,LinkedIn,Email
+C01154,23,Ahmedabad,West,2024-02-23,Standard,Job Seeker,Active,999,Paid Ads,Phone
+C01155,29,Delhi,North,2024-02-09,Basic,Professional,Active,499,Instagram,In-app
+C01156,48,Chennai,South,2026-07-25,Standard,Student,Active,999,Instagram,Phone
+C01157,57,Kolkata,East,2025-06-22,Basic,Job Seeker,Active,499,LinkedIn,Phone
+C01158,37,Pune,West,2025-05-25,Premium,Professional,Churned,1499,YouTube,WhatsApp
+C01159,42,Delhi,North,2024-09-18,Standard,Job Seeker,Active,999,Organic,In-app
+C01160,30,Ahmedabad,West,2024-02-05,Standard,Student,Active,999,Organic,In-app
+C01161,41,Bhubaneswar,East,2025-05-01,Standard,Job Seeker,Paused,999,Referral,In-app
+C01162,20,Hyderabad,South,2023-05-26,Enterprise,Student,Active,2499,Referral,WhatsApp
+C01163,40,Jaipur,North,2024-06-06,Premium,Job Seeker,Churned,1499,Paid Ads,In-app
+C01164,33,Pune,West,2025-05-18,Standard,Job Seeker,Churned,999,Organic,In-app
+C01165,59,Hyderabad,South,2023-02-27,Standard,Professional,Churned,999,Instagram,Phone
+C01166,60,Hyderabad,South,2024-05-21,Basic,Professional,Active,499,Organic,Email
+C01167,55,Mumbai,West,2025-02-26,Standard,Student,Active,999,YouTube,WhatsApp
+C01168,37,Kolkata,East,2025-05-24,Basic,Job Seeker,Active,499,YouTube,In-app
+C01169,54,Kolkata,East,2023-07-02,Premium,Business,Active,1499,LinkedIn,In-app
+C01170,18,Jaipur,North,2025-03-26,Premium,Professional,Churned,1499,Referral,Email
+C01171,59,Mumbai,West,2025-05-05,Basic,Business,Active,499,Paid Ads,Phone
+C01172,30,Ahmedabad,West,2024-01-17,Basic,Job Seeker,Churned,499,LinkedIn,Email
+C01173,21,Bhubaneswar,East,2024-03-11,Standard,Professional,Active,999,LinkedIn,In-app
+C01174,58,Kolkata,East,2026-07-02,Standard,Professional,Active,999,Organic,In-app
+C01175,19,Mumbai,West,2024-07-20,Standard,Professional,Active,999,Referral,Phone
+C01176,18,Hyderabad,South,2023-01-20,Premium,Student,Active,1499,Organic,WhatsApp
+C01177,35,Bengaluru,South,2025-02-08,Premium,Job Seeker,Active,1499,Referral,In-app
+C01178,39,Chennai,South,2025-01-29,Standard,Business,Churned,999,LinkedIn,In-app
+C01179,40,Hyderabad,South,2026-06-04,Standard,Business,Active,999,Organic,Email
+C01180,26,Bhubaneswar,East,2025-04-02,Premium,Student,Churned,1499,YouTube,Email
+C01181,57,Bengaluru,South,2024-05-24,Basic,Job Seeker,Active,499,YouTube,Phone
+C01182,38,Hyderabad,South,2026-07-30,Basic,Student,Paused,499,Paid Ads,In-app
+C01183,32,Pune,West,2024-10-28,Enterprise,Job Seeker,Active,2499,Referral,Email
+C01184,62,Lucknow,North,2025-09-02,Standard,Student,Paused,999,Paid Ads,Phone
+C01185,54,Delhi,North,2023-10-21,Standard,Student,Churned,999,LinkedIn,Phone
+C01186,47,Mumbai,West,2026-10-10,Basic,Professional,Paused,499,Referral,Email
+C01187,28,Bhubaneswar,East,2024-05-08,Standard,Student,Active,999,Organic,Phone
+C01188,35,Pune,West,2024-10-30,Basic,Professional,Churned,499,Paid Ads,In-app
+C01189,26,Hyderabad,South,2026-10-05,Standard,Job Seeker,Active,999,Organic,In-app
+C01190,39,Jaipur,North,2026-05-15,Premium,Job Seeker,Active,1499,Paid Ads,Phone
+C01191,45,Hyderabad,South,2026-02-24,Standard,Professional,Paused,999,LinkedIn,In-app
+C01192,55,Mumbai,West,2023-08-17,Basic,Professional,Active,499,Paid Ads,Email
+C01193,54,Chennai,South,2024-10-03,Standard,Student,Paused,999,Instagram,Email
+C01194,38,Chennai,South,2025-03-05,Standard,Business,Paused,999,Paid Ads,WhatsApp
+C01195,43,Bengaluru,South,2026-04-24,Standard,Student,Active,999,YouTube,Phone
+C01196,49,Lucknow,North,2024-08-30,Basic,Job Seeker,Churned,499,LinkedIn,In-app
+C01197,37,Ahmedabad,West,2023-03-12,Premium,Student,Active,1499,Instagram,Phone
+C01198,42,Hyderabad,South,2025-10-10,Premium,Student,Active,1499,Instagram,WhatsApp
+C01199,21,Jaipur,North,2024-04-05,Premium,Professional,Churned,1499,Referral,Phone
+C01200,28,Delhi,North,2026-09-12,Enterprise,Student,Paused,2499,YouTube,Phone
+C01201,43,Lucknow,North,2025-08-27,Standard,Job Seeker,Paused,999,Organic,In-app
+C01202,53,Delhi,North,2024-02-04,Standard,Job Seeker,Churned,999,Organic,WhatsApp
+C01203,21,Lucknow,North,2026-04-03,Premium,Business,Churned,1499,Referral,WhatsApp
+C01204,27,Chennai,South,2025-09-15,Basic,Professional,Active,499,LinkedIn,WhatsApp
+C01205,27,Hyderabad,South,2026-03-24,Basic,Job Seeker,Active,499,Referral,WhatsApp
+C01206,21,Pune,West,2025-08-28,Basic,Student,Active,499,YouTube,In-app
+C01207,43,Chennai,South,2023-11-01,Standard,Professional,Active,999,Organic,Email
+C01208,29,Jaipur,North,2024-09-11,Standard,Job Seeker,Churned,999,Paid Ads,Email
+C01209,58,Bhubaneswar,East,2026-08-24,Premium,Job Seeker,Active,1499,Instagram,Email
+C01210,60,Mumbai,West,2023-09-07,Basic,Professional,Active,499,Organic,Phone
+C01211,29,Delhi,North,2023-07-13,Standard,Job Seeker,Churned,999,Referral,Phone
+C01212,52,Delhi,North,2023-07-23,Standard,Professional,Active,999,Referral,Email
+C01213,51,Kolkata,East,2026-01-03,Standard,Job Seeker,Churned,999,Organic,Email
+C01214,56,Jaipur,North,2023-08-29,Enterprise,Professional,Active,2499,Organic,Phone
+C01215,59,Lucknow,North,2023-09-21,Basic,Professional,Active,499,Organic,In-app
+C01216,41,Pune,West,2023-09-13,Basic,Professional,Active,499,Referral,Email
+C01217,36,Jaipur,North,2025-11-29,Basic,Job Seeker,Churned,499,LinkedIn,Phone
+C01218,50,Lucknow,North,2024-12-22,Standard,Professional,Active,999,Paid Ads,Email
+C01219,27,Hyderabad,South,2024-04-30,Premium,Business,Active,1499,LinkedIn,WhatsApp
+C01220,26,Chennai,South,2026-04-26,Standard,Job Seeker,Active,999,Organic,In-app
+C01221,23,Delhi,North,2023-12-01,Standard,Business,Active,999,Paid Ads,Phone
+C01222,35,Ahmedabad,West,2023-05-25,Standard,Professional,Active,999,Paid Ads,In-app
+C01223,44,Chennai,South,2025-11-13,Standard,Professional,Active,999,Instagram,Phone
+C01224,35,Kolkata,East,2026-05-21,Basic,Student,Active,499,YouTube,Email
+C01225,23,Hyderabad,South,2023-05-16,Standard,Business,Active,999,Instagram,In-app
+C01226,24,Ahmedabad,West,2024-04-07,Premium,Job Seeker,Active,1499,LinkedIn,Phone
+C01227,37,Mumbai,West,2023-09-10,Premium,Job Seeker,Active,1499,Organic,In-app
+C01228,24,Chennai,South,2026-02-03,Premium,Student,Active,1499,LinkedIn,In-app
+C01229,52,Kolkata,East,2026-10-20,Basic,Job Seeker,Paused,499,Referral,WhatsApp
+C01230,60,Delhi,North,2025-11-17,Basic,Professional,Churned,499,LinkedIn,Phone
+C01231,58,Chennai,South,2023-04-19,Premium,Business,Paused,1499,Paid Ads,WhatsApp
+C01232,40,Hyderabad,South,2025-07-26,Standard,Job Seeker,Active,999,YouTube,In-app
+C01233,32,Delhi,North,2025-12-02,Enterprise,Business,Paused,2499,Paid Ads,Email
+C01234,58,Delhi,North,2024-10-02,Standard,Student,Churned,999,Organic,WhatsApp
+C01235,36,Mumbai,West,2023-04-28,Basic,Job Seeker,Active,499,Organic,Phone
+C01236,50,Hyderabad,South,2023-10-07,Standard,Student,Active,999,Referral,Email
+C01237,62,Chennai,South,2023-01-15,Basic,Business,Churned,499,LinkedIn,Email
+C01238,51,Chennai,South,2023-12-12,Standard,Professional,Active,999,LinkedIn,Email
+C01239,21,Lucknow,North,2025-11-18,Premium,Job Seeker,Active,1499,Referral,Phone
+C01240,61,Ahmedabad,West,2023-08-20,Standard,Professional,Active,999,YouTube,Email
+C01241,18,Delhi,North,2024-08-24,Basic,Job Seeker,Active,499,LinkedIn,In-app
+C01242,57,Hyderabad,South,2023-03-14,Standard,Job Seeker,Paused,999,Organic,In-app
+C01243,24,Pune,West,2024-11-03,Standard,Student,Active,999,Instagram,WhatsApp
+C01244,30,Kolkata,East,2023-07-27,Standard,Student,Active,999,YouTube,WhatsApp
+C01245,60,Kolkata,East,2025-09-25,Basic,Business,Active,499,LinkedIn,Phone
+C01246,29,Kolkata,East,2025-01-16,Standard,Business,Active,999,Organic,Phone
+C01247,45,Hyderabad,South,2023-11-28,Premium,Student,Active,1499,Instagram,WhatsApp
+C01248,44,Mumbai,West,2023-03-24,Basic,Business,Active,499,Organic,WhatsApp
+C01249,35,Hyderabad,South,2025-09-08,Basic,Student,Paused,499,Referral,Phone
+C01250,38,Bengaluru,South,2026-10-28,Standard,Job Seeker,Churned,999,YouTube,Phone
+C01251,26,Ahmedabad,West,2023-08-09,Basic,Professional,Churned,499,Instagram,Email
+C01252,45,Hyderabad,South,2026-10-21,Basic,Student,Churned,499,Referral,Phone
+C01253,33,Delhi,North,2023-06-19,Basic,Professional,Churned,499,Paid Ads,WhatsApp
+C01254,62,Jaipur,North,2023-08-24,Basic,Professional,Churned,499,Paid Ads,Phone
+C01255,50,Jaipur,North,2023-07-31,Standard,Professional,Churned,999,LinkedIn,WhatsApp
+C01256,30,Jaipur,North,2025-04-01,Basic,Professional,Active,499,Referral,Email
+C01257,51,Chennai,South,2023-04-15,Basic,Business,Active,499,Paid Ads,WhatsApp
+C01258,45,Jaipur,North,2025-09-08,Basic,Student,Active,499,Instagram,Email
+C01259,33,Delhi,North,2024-12-19,Standard,Business,Churned,999,Organic,WhatsApp
+C01260,31,Pune,West,2026-09-14,Basic,Business,Churned,499,Referral,In-app
+C01261,49,Chennai,South,2024-01-14,Basic,Business,Active,499,Instagram,In-app
+C01262,26,Mumbai,West,2023-01-28,Basic,Business,Churned,499,Instagram,In-app
+C01263,35,Chennai,South,2025-01-31,Standard,Professional,Active,999,YouTube,Phone
+C01264,56,Mumbai,West,2023-09-25,Premium,Student,Active,1499,Organic,WhatsApp
